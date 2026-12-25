@@ -1,4 +1,6 @@
-# Indus Script — Mohenjo-daro, Harappa and the Indus Valley Civilisation
+# Indus Script Font (TTF) — Mohenjo-daro, Harappa and the Indus Valley Civilisation
+
+**Download the Indus script font: [`font/IndusScript.ttf`](font/IndusScript.ttf)** — a TrueType font (TTF) of 182 Harappan sign glyphs, traced from archival seal photographs. Install it and type the undeciphered Indus script (Unicode Private Use Area U+E000–U+E0B5).
 
 **SANYALnet Labs**
 
@@ -17,7 +19,7 @@ The Indus script is one of the world's great undeciphered writing systems. This 
 
 Each SVG carries its provenance in its `<title>`. Unit labels (P-numbers) are a catalogue grouping claim, flagged as such; no phonetic or semantic values are asserted anywhere in the atlas.
 
-## Font
+## Indus Script font (TTF) — download and use
 
 [`font/IndusScript.ttf`](font/IndusScript.ttf) — a TrueType font of all 182 glyphs, built from the SVGs in `svg/`, mapped to Unicode Private Use Area U+E000–U+E0B5 in sign-unit order (see [`font/font-index.csv`](font/font-index.csv) for codepoint, unit and provenance). SANYALnet Labs. Audited before release with successive independent audits showing no defects.
 
@@ -39,4 +41,4 @@ Each SVG carries its provenance in its `<title>`. Unit labels (P-numbers) are a 
 
 ## Keywords
 
-Indus script, Harappan script, Indus Valley Civilisation, Mohenjo-daro, Harappa, undeciphered script, ancient writing systems, Bronze Age South Asia, Indus seals, glyph atlas, SVG sign list, CISI, Mahadevan, Parpola, epigraphy, archaeology, digital humanities.
+Indus script font, Indus font, Harappan font, Indus script TTF, TrueType font, typeface, Unicode font, ancient script font, Indus script, Harappan script, Indus Valley Civilisation, Mohenjo-daro, Harappa, undeciphered script, ancient writing systems, Bronze Age South Asia, Indus seals, glyph atlas, SVG sign list, CISI, Mahadevan, Parpola, epigraphy, archaeology, digital humanities.
