@@ -1,0 +1,22 @@
+# Indus Script — Mohenjo-daro, Harappa and the Indus Valley Civilisation
+
+A faithful glyph atlas of the **Indus script** (the Harappan script of the Indus Valley Civilisation): black-and-white **SVG glyphs for each sign unit**, cropped from archival photographs of the original seals and inscriptions of Mohenjo-daro and Harappa, with full provenance for every glyph.
+
+The Indus script is one of the world's great undeciphered writing systems. This project builds its baseline from the originals themselves — photographs of seals and their impressions in the *Corpus of Indus Seals and Inscriptions* (CISI) — without modifications, deductions, or bias from decipherment attempts. Interpretation lives in separate, labelled layers; the baseline stays faithful to the script as it survives.
+
+## What is here
+
+- `svg/` — 182 clear black-and-white SVG glyphs, one per sign unit occurring in Mohenjo-daro objects M-1 to M-199, traced from exemplar crops of CISI volume 1 impression photographs (reading orientation, never the mirrored seal face).
+- `svg-index.csv` — provenance for every glyph: unit, source object and side, CISI book page, inscription position, and tracing method.
+
+Each SVG carries its provenance in its `<title>`. Unit labels (P-numbers) are a catalogue grouping claim, flagged as such; no phonetic or semantic values are asserted anywhere in the atlas.
+
+## Method
+
+1. Exemplar glyphs are cropped per sign unit from CISI photographs, boundaries set per glyph from the inscription band — not by formula.
+2. Crops are independently audited; plain failures are re-cropped or the exemplar switched, and source limits (broken seals, animal overlap, faint strokes) are flagged as source limits.
+3. SVGs are a derived display layer: adaptive thresholding to pure black on white, contour tracing, polygon simplification. Thresholding decides what counts as stroke, so the photographic crops remain the evidence and the SVGs are for use and display.
+
+## Keywords
+
+Indus script, Harappan script, Indus Valley Civilisation, Mohenjo-daro, Harappa, undeciphered script, ancient writing systems, Bronze Age South Asia, Indus seals, glyph atlas, SVG sign list, CISI, Mahadevan, Parpola, epigraphy, archaeology, digital humanities.
