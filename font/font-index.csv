@@ -91,14 +91,14 @@ P182,U+E058,pilot M-1 to M-199,"bow and arrow: bow limbs and string, arrow throu
 P186,U+E059,pilot M-1 to M-199,"A, right leg only partially formed ending mid-height with pitchfork foot (3 prongs); crossbar present. UNCERTAIN: pitchfork prong count/orientation in crop/band."
 P188,U+E05A,pilot M-1 to M-199,"Vertical line, diagonal down from top right to centre, diagonal up from bottom left to centre."
 P193,U+E05B,pilot M-1 to M-199,"Sitting person, leaf-loop head, bent knees, no back tangents. UNCERTAIN: facing/arm detail in faint crop."
-P194,U+E05C,pilot M-1 to M-199,Sitting person as P193 with four small tangent lines off the back (lower right in exemplar).
+P194,U+E05C,pilot M-1 to M-199,Sitting person as P193 with four small tangent lines off the back (lower right in exemplar).; fixed v3 audit: four small tangent lines all clearly off the back
 P195,U+E05D,pilot M-1 to M-199,Tall caret in outline (outer+inner caret) with hatching throughout. UNCERTAIN: hatch count.
 P197,U+E05E,pilot M-1 to M-199,Tall outline caret with diamond inscribed at the point.
 P201,U+E05F,pilot M-1 to M-199,"Vertical stroke, small slightly downward horizontal at left middle."
 P202,U+E060,pilot M-1 to M-199,"tall vertical with triangular wing to right at middle, three small ticks inside wing"
 P204,U+E061,pilot M-1 to M-199,"Reversed lambda: long stem slanting down-left, leg branching right-down, slight gap at join. UNCERTAIN: leg connection in crop."
 P205,U+E062,pilot M-1 to M-199,"Prismed rays: 3 top rays slanting inward, 4 bottom rays opposite slant, more below. UNCERTAIN: exact ray counts vary by exemplar."
-P206,U+E063,pilot M-1 to M-199,Prismed lines with dot decoration above and up/down caret at top right. UNCERTAIN: decoration form (dot vs jar) and pincers in exemplar.
+P206,U+E063,pilot M-1 to M-199,"Prismed lines with dot decoration above and up/down caret at top right. UNCERTAIN: decoration form (dot vs jar) and pincers in exemplar.; fixed v3 audit: 4 bottom rays vs 3 top, more rays on bottom like P205; fixed: 3 top / 4 bottom rays widely separated, count reads at specimen size"
 P207,U+E064,pilot M-1 to M-199,"plain tall triangle, no decoration per description"
 P208,U+E065,pilot M-1 to M-199,Tall triangle with vertical divider.
 P210,U+E066,pilot M-1 to M-199,"Tall isosceles triangle, horizontal stripes (3 drawn). UNCERTAIN: stripe count in crop."
@@ -113,8 +113,8 @@ P230,U+E06E,pilot M-1 to M-199,"pincer: opposed triangles, gap in middle of righ
 P231,U+E06F,pilot M-1 to M-199,pincer with vertical stroke through middle point
 P232,U+E070,pilot M-1 to M-199,"pincer gap right, two leaves from connecting point"
 P234,U+E071,pilot M-1 to M-199,"pincer mirror, gap in middle of left base"
-P237,U+E072,pilot M-1 to M-199,"X left tips connected, right tips short verticals toward each other, rays off right tips"
-P238,U+E073,pilot M-1 to M-199,as P237 with comb line and three downward lines at left
+P237,U+E072,pilot M-1 to M-199,"X left tips connected, right tips short verticals toward each other, rays off right tips; three lines off each right tip, fixed v3 audit"
+P238,U+E073,pilot M-1 to M-199,as P237 with comb line and three downward lines at left; fixed: three lines off each right tip
 P246,U+E074,pilot M-1 to M-199,"X with two verticals, caged by four short pairs of vertical lines"
 P247,U+E075,pilot M-1 to M-199,X with two verticals caged by inverted parentheses )( 
 P251,U+E076,pilot M-1 to M-199,"X on vertical stroke, decorated triangle hanging at upper right"
@@ -237,3 +237,51 @@ P371,U+E0EA,"description only, no verified exemplar","DESCRIPTION-ONLY: pointed 
 P375,U+E0EB,tranche2 verified exemplar,"leaf, central diamond with strokes out each edge to leaf edge, verticals from top/bottom vertices"
 P377,U+E0EC,tranche2 verified exemplar,verified exemplar: circle with plus fully inscribed
 P380,U+E0ED,tranche2 verified exemplar,"verified exemplar: 2x2 grid, small vertical stroke in each cell"
+P016,U+E0EE,tranche3 verified exemplar,two simple persons standing side by side
+P021,U+E0EF,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person standing on two wagon wheels; wheel spokes and stance guessed, head/arms not separable in sole exemplar"
+P033,U+E0F0,tranche3 verified exemplar,person with a tall staff in each hand; UNCERTAIN staff height/lean in exemplar
+P034,U+E0F1,tranche3 verified exemplar,"person with bow and arrow, no bowstring; bow to right as in exemplar"
+P039,U+E0F2,tranche3 verified exemplar,"person beside large leaf, dot in leaf (exemplar shows inner oval around centre)"
+P045,U+E0F3,tranche3 verified exemplar,"cow leg with horizontal hatching, hoof at bottom; UNCERTAIN hatch count and leg bend"
+P057,U+E0F4,tranche3 verified exemplar,"fish with small vertical stroke in body, caged by four small vertical strokes"
+P069,U+E0F5,tranche3 verified exemplar,"semi-realistic bird, no wings, swan neck curving back with head pointing backwards; UNCERTAIN body decoration (none drawn) and leg/tail"
+P077,U+E0F6,tranche3 verified exemplar,two stacked leaves with ladder going up and to the right from centre; UNCERTAIN rung count (4 drawn)
+P079,U+E0F7,tranche3 verified exemplar,two stacked leaves
+P080,U+E0F8,tranche3 verified exemplar,"two stacked leaves connected on left by horizontal stroke to tall vertical, as exemplar"
+P093,U+E0F9,tranche3 verified exemplar,"two pitchforks facing each other vertically, tines meeting at centre; UNCERTAIN tine count (4 each, as P092), exemplar crop unclear"
+P097,U+E0FA,tranche3 verified exemplar,"pitchfork with two stacked heads (three tines each) inside rectangular box, small tooth off right edge; UNCERTAIN: tine count and tooth presence in crop"
+P100,U+E0FB,tranche3 verified exemplar,"wheat shaft: vertical stroke with upward diagonal strokes on both sides along its length, tapering toward top"
+P104,U+E0FC,tranche3 verified exemplar,"plant curving left, small leaf at top, larger leaves either side of stem at middle, bracketed by two inward-tapered vertical lines; UNCERTAIN: crop dark, leaf shapes approximate"
+P106,U+E0FD,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: flowering plant centre (stem, paired leaves, round flower head), tree branch on left, sapling on right; arrangement and forms of branch/sapling/flower ambiguous"
+P129,U+E0FE,tranche3 verified exemplar,"nine short vertical strokes, five over four"
+P137,U+E0FF,tranche3 verified exemplar,nine short vertical strokes (five over four) capped by table hat
+P141,U+E100,tranche3 verified exemplar,"three rows of small slanted vertical strokes, four per row; UNCERTAIN: row counts in crop"
+P143,U+E101,tranche3 verified exemplar,"four small vertical strokes above four above four, bracketed by right parentheses; fixed v3 audit: left bracket redrawn as clear right parenthesis, both sides )"
+P149,U+E102,tranche3 verified exemplar,three adjacent full-height vertical strokes with caret hat
+P155,U+E103,tranche3 verified exemplar,"wavy vertical line caged by short double vertical strokes on both sides, top and bottom; UNCERTAIN: cage stroke completeness in crop"
+P161,U+E104,tranche3 verified exemplar,"right parenthesis with small leaf at middle pointing left, diagonal stroke crossing top part of paren"
+P163,U+E105,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: left parenthesis
+P164,U+E106,tranche3 verified exemplar,"left parenthesis curving left, small inward tooth near top pointing right-down"
+P183,U+E107,tranche3 verified exemplar,"U-shaped bow with central arrow pointing down, caged by pairs of small vertical strokes each side; cage placement uncertain"
+P190,U+E108,tranche3 verified exemplar,angular W
+P225,U+E109,tranche3 verified exemplar,"bowtie X with verticals connecting left and right points, small vertical stroke inside left side"
+P229,U+E10A,tranche3 verified exemplar,"bowtie X with left vertical only, no right vertical, small v off top right point"
+P245,U+E10B,tranche3 verified exemplar,X with vertical lines at each side forming two fat arrows pointed toward each other; not every connector resolvable in exemplar
+P269,U+E10C,tranche3 verified exemplar,"2x3 grid left, tall vertical stroke right, short diagonal connector between; grid count from exemplar"
+P271,U+E10D,tranche3 verified exemplar,"tall rectangle, three teeth inside top and bottom, two right parentheses inside; tooth count uncertain"
+P274,U+E10E,tranche3 verified exemplar,tall central rectangle flanked by two small boxes at bottom
+P282,U+E10F,tranche3 verified exemplar,"box top left, vertical extender down left side, horizontal extenders along right side; extender count uncertain"
+P284,U+E110,tranche3 verified exemplar,"backward capital Gamma (top bar, right vertical) with serifs, small vertical stroke inside"
+P295,U+E111,"description only, no verified exemplar","DESCRIPTION-ONLY: large H with top points connected by horizontal bar (top enclosure chosen, not settled), two vertical lines down from crossbar (count not settled)"
+P317,U+E112,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: rounded U, vertical inserted at centre with circle decoration at its bottom, four small strokes off the bottom; stroke count and decoration form ambiguous"
+P318,U+E113,tranche3 verified exemplar,"U with wagon wheel near the bottom inside; exemplar inner curve could be upward-bowed line instead, wheel chosen"
+P319,U+E114,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: U with X going from side to side near the bottom; X height/position ambiguous
+P321,U+E115,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: tall left vertical, half right vertical curving to bottom of left, top closed by horizontal, three verticals off top capped by table; table form ambiguous"
+P328,U+E116,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: classic jar, outward horizontal handles at top of each arm, four small vertical strokes in mouth"
+P339,U+E117,tranche3 verified exemplar,"upside-down U with wagon wheel within, two small vertical strokes below the wheel; drawn rotated to upright from exemplar"
+P343,U+E118,tranche3 verified exemplar,"left and right paren connected only at top, left paren swooping upward into centre from bottom, small diagonal off top-right"
+P376,U+E119,tranche3 verified exemplar,leaf with diagonal overlapping cross hatching throughout; hatch count approximate
+P388,U+E11A,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: diamond with small diamond attached to top, doubling parallel line inside lower-left edge"
+P389,U+E11B,tranche3 verified exemplar,diamond with five lines from its top outward in a sunburst; ray count approximate from exemplar
+P391,U+E11C,tranche3 verified exemplar,"diamond with small diamond at top inside, diagonal decoration off its bottom, caged by four small vertical strokes (two each side); possible smaller right diamond omitted, cage arrangement uncertain"
+P396,U+E11D,tranche3 verified exemplar,"square with small square inside top-left vertex, nine slanted vertical strokes in 3x3 pattern inside; drawn in true orientation (exemplar crop rotated)"

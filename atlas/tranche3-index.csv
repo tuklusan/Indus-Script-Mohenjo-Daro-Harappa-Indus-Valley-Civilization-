@@ -1,0 +1,49 @@
+unit,code,object,pos,n,complete,text,type,caption,book_page,final_status,note
+P016,091,H-239,4,4,Y,+390-060/740-500-091+,TAB:B,H-239 A,216,verified_manual,
+P021,118,H-212,3,3,Y,+400-156-118+,TAB:B,H-212 a,213,source_limited,"H-212 A tablet face: head/arms not separable, right wheel merges into tablet edge; sole complete occurrence"
+P033,143,K-60,2,3,Y,+390-143-033+,SEAL:R,K-60 a,310,verified_manual,
+P034,146,H-36,5,5,Y,+740-798-220-742-146+,SEAL:S,H-36 a,177,verified_manual,
+P039,117,H-94,1,1,Y,+117+,SEAL:S,H-94 a,189,verified_manual,
+P045,280,H-90,3,5,Y,+521-368-280-192-440+,SEAL:S,H-90 a,189,verified_formula,
+P057,232,H-89,1,5,Y,+232-240-741-060-920+,SEAL:S,H-89 a,189,verified_manual,
+P069,262,L-88,6,6,Y,+405-005-001-063-615-262+,SEAL:R,L-88 a,259,verified_manual,
+P077,201,H-17,5,5,Y,+520-233-240-060-201+,SEAL:S,H-17 a,170,verified_manual,
+P079,200,H-95,1,1,?,+200[,SEAL,H-95 a,190,verified_manual,
+P080,203,H-144,1,3,Y,+203-892-193+,SEAL:R,H-144 a,201,verified_manual,
+P093,417,K-69,3,6,Y,+892-890-417-002-056-091+,TAG,K-69 A,312,verified_manual,
+P097,642,H-350,3,4,Y,+740-690-642-240+,TAB:I,H-350 A,230,verified_manual,
+P100,411,B-12,1,1,Y,+411+,SEAL:S,B-12 a,345,verified_alternative,
+P104,375,C-32,1,4,Y,+375-400-390-632+,SEAL:C,C-32 a,335,verified_manual,
+P106,767,C-56,3,3,Y,+001-368-767+,SEAL:S,,,source_limited,C-56 not photographed in CISI vol.1 (Chanhu-daro ends C-50); sole occurrence
+P129,019,H-23,5,5,Y,+740-100-176-405-019+,SEAL:S,H-23 a,172,verified_manual,
+P137,051,H-4,3,3,Y,+220-063-051+,SEAL:S,H-4 a,160,verified_manual,
+P141,027,H-303,4,4,Y,+400-740-032-027+,TAB:I,H-303 A,225,verified_manual,
+P143,057,H-57,2,2,Y,+159-057+,SEAL:S,H-57 a,183,verified_manual,
+P149,044,K-29,2,2,N,]000-044+,SEAL:S,K-29 a,304,verified_manual,
+P155,926,H-325,2,2,Y,+740-926+,TAB:I,H-325 A,226,verified_manual,
+P161,922,H-145,5,5,?,]233-798-806-001-922+,SEAL:R,H-145 a,201,verified_manual,
+P163,909,C-39,1,3,Y,+909-540-540+,ROD,C-39 A (1) (33 %),337,source_limited,"rod C-39 photographs faint, left parenthesis not readable; alternative C-40 also faint"
+P164,902,H-5,8,8,Y,+920-706-193-384-032-920-140-902+,SEAL:S,H-5 a,161,verified_formula,
+P183,895,K-15,6,9,Y,+871-947/400-740-543-350-895-785-220-335+,SEAL:S,K-15 a,301,verified_manual,
+P190,452,K-113,1,1,Y,+452+,POT:T:g,K-113 A (50 %),323,verified_manual,
+P225,542,H-7,5,6,Y,+920-440-692-001-542-250+,SEAL:S,H-7 a,163,verified_manual,
+P229,554,H-133,2,7,Y,+740-554-220-415-798-060-692+,SEAL:R,H-133 a,198,verified_manual,
+P245,685,L-14,1,6,Y,+685-001-740-760-604-000+,SEAL:S,L-14 a,242,verified_alternative,"alternative L-14; not every vertical connector resolvable, draw as seen"
+P269,616,L-86,3,3,N,+000-845-616+,SEAL:R,L-86 a,258,verified_manual,
+P271,640,H-29,3,3,Y,+595-140-640+,SEAL:S,H-29 a,174,verified_manual,
+P274,610,H-74,2,4,Y,+002-610-125-032+,SEAL:S,H-74 a,185,verified_manual,
+P282,950,H-66,3,3,Y,+617-243-950+,SEAL:S,H-66 a,184,verified_manual,
+P284,443,L-122,4,6,Y,+527-550-740-443-060-820+,SEAL:R,L-122 a,268,verified_manual,
+P295,318,H-278,8,11,Y,+740-407-590-690-436-255-920-318-220-415-803+,TAB:B,H-278 A,222,source_limited,"mirrored tablet faces only (H-278 to H-284), no impression"
+P317,736,H-226,4,4,Y,+400-158-904-736+,TAB:B,H-226 A,215,source_limited,"mirrored tablet faces only (H-226 to H-228), no impression"
+P318,712,H-172,1,5,Y,+712-840-400-740-440+,TAB:B,H-172 A,207,verified_manual,
+P319,711,H-205,3,6,Y,+700-033-711-335-575-413+,TAB:B,H-205 A,213,source_limited,"H-205 A heavily worn, U arms and defining X not confirmable; sole occurrence"
+P321,719,L-93,1,4,?,+719-001-595-820[,SEAL:R,L-93 a,259,source_limited,"L-93 a blurry, table cap and top strokes not resolvable; sole incomplete occurrence"
+P328,748,B-29,1,1,?,+748[,POT:T:g,B-29 A,348,source_limited,"B-29 faint potsherd, jar with handles and four mouth strokes not confirmable; sole incomplete occurrence"
+P339,930,H-380,1,3,Y,+930-632-920+,IMPL,H-380 A (100 %),237,verified_manual,sign rotated 90 degrees as photographed; rotate crop 90 CCW for drawing
+P343,166,L-26,6,6,Y,+740-798-240-060-111-166+,SEAL:S,L-26 a,244,verified_manual,
+P376,825,C-40,5,8,Y,+390-095-909-005-825-776-220-016+,IMPL,C-40 A,338,verified_manual,
+P388,868,H-299,1,3,Y,+868-706-590+,TAB:I,H-299 A,224,source_limited,"H-299 A sole occurrence, small top diamond and doubled edge not resolvable, identity not proven"
+P389,865,L-48,1,5,Y,+865-685/226-032-741-390+,SEAL:S,L-48 a,249,verified_manual,
+P391,870,H-96,3,3,Y,+368-740-870+,SEAL:S,H-96 a,190,verified_manual,
+P396,628,K-122,2,3,Y,+266-628-817+,IMPL,K-122 A (2) (200 %),326,verified_alternative,"200% enlargement rotated; small square bottom-left here, top-left in 100% orientation"
