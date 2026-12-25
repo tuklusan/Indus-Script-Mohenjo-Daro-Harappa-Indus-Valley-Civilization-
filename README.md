@@ -17,6 +17,10 @@ The Indus script is one of the world's great undeciphered writing systems. This 
 
 Each SVG carries its provenance in its `<title>`. Unit labels (P-numbers) are a catalogue grouping claim, flagged as such; no phonetic or semantic values are asserted anywhere in the atlas.
 
+## Font
+
+[`font/IndusScript.ttf`](font/IndusScript.ttf) — a TrueType font of all 182 glyphs, built from the SVGs in `svg/`, mapped to Unicode Private Use Area U+E000–U+E0B5 in sign-unit order (see [`font/font-index.csv`](font/font-index.csv) for codepoint, unit and provenance). SANYALnet Labs. Audited before release with successive independent audits showing no defects.
+
 ## Contact sheets — all 182 glyphs
 
 ![Indus script glyph contact sheet 1](assets/bw-contact-sheet-1.svg)
