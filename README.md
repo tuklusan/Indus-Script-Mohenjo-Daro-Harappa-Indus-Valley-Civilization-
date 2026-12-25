@@ -1,5 +1,7 @@
 # Indus Script — Mohenjo-daro, Harappa and the Indus Valley Civilisation
 
+> **How these glyphs were made:** Muse (Meta's personal AI agent, powered by Muse Spark 1.3 from the Muse model family) processed existing archival photographs of the original seals and inscriptions — the impression photographs published in the *Corpus of Indus Seals and Inscriptions* (CISI), volume 1 — cropping one exemplar glyph per sign unit, refining each crop's boundaries per glyph, independently auditing the results, and tracing the crops into the clear black-and-white SVG glyphs in `svg/`. No glyph was redrawn from a sign list, and no decipherment values are asserted.
+
 A faithful glyph atlas of the **Indus script** (the Harappan script of the Indus Valley Civilisation): black-and-white **SVG glyphs for each sign unit**, cropped from archival photographs of the original seals and inscriptions of Mohenjo-daro and Harappa, with full provenance for every glyph.
 
 The Indus script is one of the world's great undeciphered writing systems. This project builds its baseline from the originals themselves — photographs of seals and their impressions in the *Corpus of Indus Seals and Inscriptions* (CISI) — without modifications, deductions, or bias from decipherment attempts. Interpretation lives in separate, labelled layers; the baseline stays faithful to the script as it survives.
