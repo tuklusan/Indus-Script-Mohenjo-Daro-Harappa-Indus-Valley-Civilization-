@@ -2,13 +2,15 @@
 
 **Download the Indus script font: [Regular](font/IndusScript-Regular.ttf) · [Bold](font/IndusScript-Bold.ttf) · [Italic](font/IndusScript-Italic.ttf) · [Bold Italic](font/IndusScript-BoldItalic.ttf)**
 
-This TrueType font (TTF) holds 238 glyphs, including a placeholder for damaged or lost signs, from the undeciphered Indus script, in Regular, Bold, Italic, and Bold Italic, so anyone can type Harappan inscriptions on a normal computer. Each glyph is drawn as a human would write it with a modern fine black pen. The glyphs run from U+E000 to U+E0ED in the Unicode Private Use Area, with the first 182 in sign-unit order and the added signs after them.
+This TrueType font (TTF) holds 286 glyphs, including a placeholder for damaged or lost signs, from the undeciphered Indus script, in Regular, Bold, Italic, and Bold Italic, so anyone can type Harappan inscriptions on a normal computer. Each glyph is drawn as a human would write it with a modern fine black pen. The glyphs run from U+E000 to U+E11D in the Unicode Private Use Area, with the first 182 in sign-unit order and the added signs after them.
 
 **SANYALnet Labs**
 
-> **How these glyphs were made:** Muse (Meta's personal AI agent, powered by Muse Spark 1.3 from the Muse model family) processed existing archival photographs to create these glyphs. The photographs are the seal impressions in volume 1 of the *Corpus of Indus Seals and Inscriptions* (CISI), the standard published record of these objects. Each character was then drawn with a fine pen from its photograph and catalogue description. Fourteen signs have no clear photograph in this range, so those fourteen were drawn from the catalogue description alone and are marked as such in the index. No sound or meaning is claimed for any sign.
+> **How these glyphs were made:** Muse (Meta's personal AI agent, powered by Muse Spark 1.3 from the Muse model family) processed existing archival photographs to create these glyphs. The photographs are the seal impressions in volume 1 of the *Corpus of Indus Seals and Inscriptions* (CISI), the standard published record of these objects.
+>
+> Each character was then drawn with a fine pen, most from its photograph and every one from its catalogue description. 23 signs have no clear photograph in this range, so those 23 were drawn from the catalogue description alone and are marked as such in the index. No sound or meaning is claimed for any sign.
 
-![Indus script pen font specimen, all 238 glyphs](font/specimen.png)
+![Indus script pen font specimen, all 286 glyphs](font/specimen.png)
 
 ## What is the Indus script font?
 
@@ -18,17 +20,17 @@ This repo publishes the undeciphered Harappan script as a working typeface, with
 
 ## Download the Indus script font and Harappan glyphs
 
-- **[`font/`](font/)** — the Indus script font: four TrueType styles (Regular, Bold, Italic, Bold Italic), 238 glyphs each, for Windows, macOS, and Linux. [`font/IndusScript.ttf`](font/IndusScript.ttf) is the Regular style.
-- **[`font/font-index.csv`](font/font-index.csv)** — the map from each codepoint to its sign unit and source, with the fourteen description-only glyphs marked.
-- **[`glyphs/`](glyphs/)** — 238 pen-drawn SVG glyphs, one file per sign unit, for print, web, and research use. Index: [`glyphs-index.csv`](glyphs-index.csv).
+- **[`font/`](font/)** — the Indus script font: four TrueType styles (Regular, Bold, Italic, Bold Italic), 286 glyphs each, for Windows, macOS, and Linux. [`font/IndusScript.ttf`](font/IndusScript.ttf) is the Regular style.
+- **[`font/font-index.csv`](font/font-index.csv)** — the map from each codepoint to its sign unit and source, with the 23 description-only glyphs marked.
+- **[`glyphs/`](glyphs/)** — 286 pen-drawn SVG glyphs, one file per sign unit, for print, web, and research use. Index: [`glyphs-index.csv`](glyphs-index.csv).
 - **[`svg/`](svg/)** — 182 black-and-white silhouette SVGs from the first pilot range, M-1 to M-199. Index: [`svg-index.csv`](svg-index.csv).
-- **[`atlas/`](atlas/)** — the M-200 to M-620 check, item by item: report and index, with 42 verified exemplars and 14 source-limited signs named.
+- **[`atlas/`](atlas/)** — the item-by-item checks: M-200 to M-620 (42 verified, 14 source-limited) and the rest of volume 1 (39 verified, 9 source-limited), reports and indexes.
 - **Contact sheets** — the pilot glyphs on four labelled sheets, shown in full below.
 
 <details>
 <summary><strong>How to install and use the Indus font</strong></summary>
 
-Download the four style files in [`font/`](font/) and install them as you would any other font; the family name is "Indus Script", with Regular, Bold, Italic, and Bold Italic styles. Each sign has its own codepoint, from P000 at U+E000 to P393 at U+E0B5 for the first range, then the added signs to U+E0ED. The full map is in [`font/font-index.csv`](font/font-index.csv).
+Download the four style files in [`font/`](font/) and install them as you would any other font; the family name is "Indus Script", with Regular, Bold, Italic, and Bold Italic styles. Each sign has its own codepoint, from P000 at U+E000 to P393 at U+E0B5 for the first range, then the added signs to U+E11D. The full map is in [`font/font-index.csv`](font/font-index.csv).
 
 These codepoints sit in the Unicode Private Use Area, which is reserved for characters that have not yet received official encoding. The Indus script has no official Unicode block, so these codepoints are labels rather than sounds, chosen for stability rather than for any supposed pronunciation. They let you type, search, cite, compare, and share inscriptions in digital form, without pretending that the language behind them has been read.
 
@@ -39,7 +41,7 @@ The font also includes an ordinary space, for separating inscriptions when you t
 <details>
 <summary><strong>Where the glyphs come from</strong></summary>
 
-Most glyphs were checked against a photograph of a real object: the seal-impression photographs in CISI volume 1, covering Mohenjo-daro objects M-1 to M-620. An impression shows the inscription in the orientation in which it was meant to be read, while the carved seal face necessarily presents a mirror image, so impressions are used wherever they exist.
+Most glyphs were checked against a photograph of a real object: the seal-impression photographs in CISI volume 1, covering Mohenjo-daro M-1 to M-620 and the Harappa, Lothal, Kalibangan, Chanhu-daro and Banawali objects in CISI volume 1. An impression shows the inscription in the orientation in which it was meant to be read, while the carved seal face necessarily presents a mirror image, so impressions are used wherever they exist.
 
 For each sign unit, one occurrence was chosen as the exemplar and checked item by item. In the M-200 to M-620 range, first cuts passed only 8 of 56 checks, so every failed item got a hand-set edge, a clearer exemplar, or a check of another side of the object. That left 42 verified exemplars and 14 signs with no clear photograph, which are named in the atlas report. Each character was then drawn as a person would write it with a fine black pen, and that drawing became the SVG glyph and the font glyph.
 
@@ -63,9 +65,9 @@ The font was checked the same way before release, in repeated independent audits
 
 This is a glyph atlas and a typeface, not a decipherment of the Indus script. No sounds, meanings, translations, or grammar are claimed in the font, the SVG set, or the index files. The baseline stays faithful to the script as it materially survives, and any interpretation belongs in separate, clearly labelled layers built above it.
 
-The pen glyphs are also one step removed from the evidence, because drawing a character means deciding what counts as a stroke. The photographs therefore remain the primary evidence against which every glyph should be judged, while the glyphs themselves serve for display, comparison, teaching, and typing. The fourteen description-only glyphs are marked in the index and should be treated with the most care.
+The pen glyphs are also one step removed from the evidence, because drawing a character means deciding what counts as a stroke. The photographs therefore remain the primary evidence against which every glyph should be judged, while the glyphs themselves serve for display, comparison, teaching, and typing. The 23 description-only glyphs are marked in the index and should be treated with the most care.
 
-Coverage in this release is partial, and it is presented that way on purpose. It covers 238 sign units found among Mohenjo-daro objects M-1 to M-620, which is a bounded range rather than anything approaching the whole surviving corpus. Extending the atlas and the font to the remaining objects, collections, and sites is the obvious next stage of the work.
+Coverage in this release is partial, and it is presented that way on purpose. It covers 286 sign units found among Mohenjo-daro M-1 to M-620 and the Harappa, Lothal, Kalibangan, Chanhu-daro and Banawali objects in CISI volume 1, which is a bounded range rather than anything approaching the whole surviving corpus. Extending the atlas and the font to the remaining objects, collections, and sites is the obvious next stage of the work.
 
 </details>
 
