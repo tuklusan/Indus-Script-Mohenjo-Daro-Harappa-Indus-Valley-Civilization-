@@ -1,0 +1,239 @@
+unit,codepoint,svg_file,source,note
+P000,U+E000,glyphs/P000.svg,pilot M-1 to M-199,damage/lost material: small open square placeholder outline
+P001,U+E001,glyphs/P001.svg,pilot M-1 to M-199,"person under a yoke: central body, splayed legs, short arms, two long hanging burdens"
+P003,U+E002,glyphs/P003.svg,pilot M-1 to M-199,"person carrying two burdens, diamond head above yoke"
+P004,U+E003,glyphs/P004.svg,pilot M-1 to M-199,"person carrying two burdens, jar-with-handles head"
+P007,U+E004,glyphs/P007.svg,pilot M-1 to M-199,person with triangular flag head on a pole
+P009,U+E005,glyphs/P009.svg,pilot M-1 to M-199,person with three diamond heads on stems
+P010,U+E006,glyphs/P010.svg,pilot M-1 to M-199,three-headed person bracketed by right parentheses
+P011,U+E007,glyphs/P011.svg,pilot M-1 to M-199,person with two round breasts and one raised arm
+P012,U+E008,glyphs/P012.svg,pilot M-1 to M-199,person with an extra raised arm
+P013,U+E009,glyphs/P013.svg,pilot M-1 to M-199,person with two raised arms and two legs
+P014,U+E00A,glyphs/P014.svg,pilot M-1 to M-199,"person, two arms and legs, small vertical stroke between legs"
+P020,U+E00B,glyphs/P020.svg,pilot M-1 to M-199,person with half-height caret coming off the right foot
+P022,U+E00C,glyphs/P022.svg,pilot M-1 to M-199,"person with pitchfork/comb across the waist, tines down"
+P023,U+E00D,glyphs/P023.svg,pilot M-1 to M-199,person holding a short stick in the right hand
+P026,U+E00E,glyphs/P026.svg,pilot M-1 to M-199,"person holding a pitchfork, tines up at right; fixed after audit"
+P031,U+E00F,glyphs/P031.svg,pilot M-1 to M-199,person with tall staff to right
+P032,U+E010,glyphs/P032.svg,pilot M-1 to M-199,"person with staff, four small vertical cage strokes at corners"
+P035,U+E011,glyphs/P035.svg,pilot M-1 to M-199,person with bow and diagonal arrow to right
+P037,U+E012,glyphs/P037.svg,pilot M-1 to M-199,person with triangular zigzag pincer to right
+P038,U+E013,glyphs/P038.svg,pilot M-1 to M-199,person connected to diamond on right; fixed after audit
+P040,U+E014,glyphs/P040.svg,pilot M-1 to M-199,person with U to right
+P041,U+E015,glyphs/P041.svg,pilot M-1 to M-199,"person with U, inserted vertical stroke and dot at its bottom"
+P043,U+E016,glyphs/P043.svg,pilot M-1 to M-199,"deer facing right, antler, four legs, raised tail"
+P044,U+E017,glyphs/P044.svg,pilot M-1 to M-199,"deer facing left, antler, four legs, raised tail"
+P047,U+E018,glyphs/P047.svg,pilot M-1 to M-199,"vertical line, caret hat, rounded hatched decoration at middle"
+P048,U+E019,glyphs/P048.svg,pilot M-1 to M-199,"fish with caret hat, diagonal hatching throughout"
+P050,U+E01A,glyphs/P050.svg,pilot M-1 to M-199,"simple fish, pointed body with crossing diagonals, no decoration"
+P051,U+E01B,glyphs/P051.svg,pilot M-1 to M-199,fish with four small vertical strokes at corners
+P053,U+E01C,glyphs/P053.svg,pilot M-1 to M-199,"simple fish inside parentheses, small tooth off top of right paren"
+P054,U+E01D,glyphs/P054.svg,pilot M-1 to M-199,fish and small bird between parentheses
+P056,U+E01E,glyphs/P056.svg,pilot M-1 to M-199,"fish, small vertical in body"
+P058,U+E01F,glyphs/P058.svg,pilot M-1 to M-199,"fish, horizontal line through body"
+P060,U+E020,glyphs/P060.svg,pilot M-1 to M-199,fish with caret hat
+P061,U+E021,glyphs/P061.svg,pilot M-1 to M-199,caret-hat fish caged by four small verticals
+P062,U+E022,glyphs/P062.svg,pilot M-1 to M-199,fish with extra whiskers on cheeks
+P065,U+E023,glyphs/P065.svg,pilot M-1 to M-199,fish with bird wings and three-feather tail
+P067,U+E024,glyphs/P067.svg,pilot M-1 to M-199,"upward bird, no wings, in large parentheses; fixed after audit"
+P070,U+E025,glyphs/P070.svg,pilot M-1 to M-199,upward bird with wings
+P071,U+E026,glyphs/P071.svg,pilot M-1 to M-199,"leftward bird, vertical tail at right"
+P073,U+E027,glyphs/P073.svg,pilot M-1 to M-199,"vertical fish body with three stripes, side fin, two crossed leg strokes below"
+P075,U+E028,glyphs/P075.svg,pilot M-1 to M-199,"leaf with pincers to right, small legs top and bottom"
+P076,U+E029,glyphs/P076.svg,pilot M-1 to M-199,"squashed spider, right legs set farther out"
+P082,U+E02A,glyphs/P082.svg,pilot M-1 to M-199,"two stacked leaves, caret legs and outward wings on each"
+P083,U+E02B,glyphs/P083.svg,pilot M-1 to M-199,"two stacked leaves, three lines to right of each"
+P084,U+E02C,glyphs/P084.svg,pilot M-1 to M-199,"oval, tiny tree above, four short strokes below"
+P086,U+E02D,glyphs/P086.svg,pilot M-1 to M-199,tree trunk with five branches at top
+P089,U+E02E,glyphs/P089.svg,pilot M-1 to M-199,three-pronged tree under caret hat
+P091,U+E02F,glyphs/P091.svg,pilot M-1 to M-199,"horizontal bar, four lines up, U and line down"
+P092,U+E030,glyphs/P092.svg,pilot M-1 to M-199,"pitchfork: stem, bar, four tines"
+P094,U+E031,glyphs/P094.svg,pilot M-1 to M-199,"pitchfork, vertical end tines, triangular middle tine"
+P095,U+E032,glyphs/P095.svg,pilot M-1 to M-199,two stacked pitchfork heads on one stem
+P096,U+E033,glyphs/P096.svg,pilot M-1 to M-199,"U, left arm double-headed pitchfork, right arm tree"
+P098,U+E034,glyphs/P098.svg,pilot M-1 to M-199,vertical with five horizontals off right side
+P099,U+E035,glyphs/P099.svg,pilot M-1 to M-199,vertical crossed by five horizontals
+P103,U+E036,glyphs/P103.svg,pilot M-1 to M-199,"stem curving left, small top leaf, two larger middle leaves"
+P108,U+E037,glyphs/P108.svg,pilot M-1 to M-199,vertical stroke through a circle with a dot in it
+P110,U+E038,glyphs/P110.svg,pilot M-1 to M-199,"upside-down heart, hatched, stem below, two top decorations; fixed after audit"
+P111,U+E039,glyphs/P111.svg,pilot M-1 to M-199,upside-down heart with stem below; fixed after audit
+P114,U+E03A,glyphs/P114.svg,pilot M-1 to M-199,"person: circle head, vertical body, two arms"
+P117,U+E03B,glyphs/P117.svg,pilot M-1 to M-199,"Pointed leaf outline; three stems meeting at bottom point, side stems ending in small leaf loops."
+P120,U+E03C,glyphs/P120.svg,pilot M-1 to M-199,"Small vertical, then taller line slanting under it at bottom (ri-like)."
+P121,U+E03D,glyphs/P121.svg,pilot M-1 to M-199,"single half-height vertical stroke, centred"
+P122,U+E03E,glyphs/P122.svg,pilot M-1 to M-199,two adjacent half-height vertical strokes
+P123,U+E03F,glyphs/P123.svg,pilot M-1 to M-199,Three half-height verticals.
+P124,U+E040,glyphs/P124.svg,pilot M-1 to M-199,Four half-height verticals.
+P125,U+E041,glyphs/P125.svg,pilot M-1 to M-199,Five verticals in one row.
+P126,U+E042,glyphs/P126.svg,pilot M-1 to M-199,"Six short verticals, three over three as in exemplar."
+P127,U+E043,glyphs/P127.svg,pilot M-1 to M-199,"Seven short verticals, four over three as in exemplar."
+P128,U+E044,glyphs/P128.svg,pilot M-1 to M-199,"Eight short verticals, four over four; no separator bar drawn."
+P136,U+E045,glyphs/P136.svg,pilot M-1 to M-199,"Parentheses around seven short verticals, four over three."
+P139,U+E046,glyphs/P139.svg,pilot M-1 to M-199,Two small verticals over one.
+P142,U+E047,glyphs/P142.svg,pilot M-1 to M-199,Three rows of four small verticals.
+P144,U+E048,glyphs/P144.svg,pilot M-1 to M-199,One full-height vertical.
+P145,U+E049,glyphs/P145.svg,pilot M-1 to M-199,Two full-height verticals.
+P147,U+E04A,glyphs/P147.svg,pilot M-1 to M-199,Three full-height verticals.
+P151,U+E04B,glyphs/P151.svg,pilot M-1 to M-199,five adjacent tall vertical strokes
+P154,U+E04C,glyphs/P154.svg,pilot M-1 to M-199,right parenthesis with backward hook at bottom
+P156,U+E04D,glyphs/P156.svg,pilot M-1 to M-199,"right parenthesis, small inward-downward line from middle"
+P160,U+E04E,glyphs/P160.svg,pilot M-1 to M-199,right parenthesis with small leaf at middle
+P166,U+E04F,glyphs/P166.svg,pilot M-1 to M-199,"left parenthesis, semicircle at middle, diagonal from its bottom past the paren"
+P170,U+E050,glyphs/P170.svg,pilot M-1 to M-199,"left parenthesis, semicircle at middle, caret from top of semicircle"
+P172,U+E051,glyphs/P172.svg,pilot M-1 to M-199,two slightly nested right parentheses
+P174,U+E052,glyphs/P174.svg,pilot M-1 to M-199,right parenthesis next to left parenthesis
+P175,U+E053,glyphs/P175.svg,pilot M-1 to M-199,right parenthesis drawn in outline (double arc)
+P177,U+E054,glyphs/P177.svg,pilot M-1 to M-199,"many (five) slightly nested right parentheses, per M-136 band"
+P178,U+E055,glyphs/P178.svg,pilot M-1 to M-199,right-facing bow: vertical with right parenthesis attached (D shape)
+P180,U+E056,glyphs/P180.svg,pilot M-1 to M-199,"leaf with small strokes radiating from top, inside capital Gamma frame"
+P181,U+E057,glyphs/P181.svg,pilot M-1 to M-199,lyre: curved frame with three vertical strings inside
+P182,U+E058,glyphs/P182.svg,pilot M-1 to M-199,"bow and arrow: bow limbs and string, arrow through centre; identity uncertain from crop"
+P186,U+E059,glyphs/P186.svg,pilot M-1 to M-199,"A, right leg only partially formed ending mid-height with pitchfork foot (3 prongs); crossbar present. UNCERTAIN: pitchfork prong count/orientation in crop/band."
+P188,U+E05A,glyphs/P188.svg,pilot M-1 to M-199,"Vertical line, diagonal down from top right to centre, diagonal up from bottom left to centre."
+P193,U+E05B,glyphs/P193.svg,pilot M-1 to M-199,"Sitting person, leaf-loop head, bent knees, no back tangents. UNCERTAIN: facing/arm detail in faint crop."
+P194,U+E05C,glyphs/P194.svg,pilot M-1 to M-199,Sitting person as P193 with four small tangent lines off the back (lower right in exemplar).
+P195,U+E05D,glyphs/P195.svg,pilot M-1 to M-199,Tall caret in outline (outer+inner caret) with hatching throughout. UNCERTAIN: hatch count.
+P197,U+E05E,glyphs/P197.svg,pilot M-1 to M-199,Tall outline caret with diamond inscribed at the point.
+P201,U+E05F,glyphs/P201.svg,pilot M-1 to M-199,"Vertical stroke, small slightly downward horizontal at left middle."
+P202,U+E060,glyphs/P202.svg,pilot M-1 to M-199,"tall vertical with triangular wing to right at middle, three small ticks inside wing"
+P204,U+E061,glyphs/P204.svg,pilot M-1 to M-199,"Reversed lambda: long stem slanting down-left, leg branching right-down, slight gap at join. UNCERTAIN: leg connection in crop."
+P205,U+E062,glyphs/P205.svg,pilot M-1 to M-199,"Prismed rays: 3 top rays slanting inward, 4 bottom rays opposite slant, more below. UNCERTAIN: exact ray counts vary by exemplar."
+P206,U+E063,glyphs/P206.svg,pilot M-1 to M-199,Prismed lines with dot decoration above and up/down caret at top right. UNCERTAIN: decoration form (dot vs jar) and pincers in exemplar.
+P207,U+E064,glyphs/P207.svg,pilot M-1 to M-199,"plain tall triangle, no decoration per description"
+P208,U+E065,glyphs/P208.svg,pilot M-1 to M-199,Tall triangle with vertical divider.
+P210,U+E066,glyphs/P210.svg,pilot M-1 to M-199,"Tall isosceles triangle, horizontal stripes (3 drawn). UNCERTAIN: stripe count in crop."
+P211,U+E067,glyphs/P211.svg,pilot M-1 to M-199,Striped triangle with serifed T on top.
+P215,U+E068,glyphs/P215.svg,pilot M-1 to M-199,Three tall thin isosceles triangles side by side.
+P217,U+E069,glyphs/P217.svg,pilot M-1 to M-199,upward triangle on vertical stem (spear)
+P221,U+E06A,glyphs/P221.svg,pilot M-1 to M-199,"large right-pointing triangle left, two small triangles right linked at its point"
+P223,U+E06B,glyphs/P223.svg,pilot M-1 to M-199,as P221 with small tree growing from lower right
+P226,U+E06C,glyphs/P226.svg,pilot M-1 to M-199,hatched bowtie with left-pointing triangle attached right
+P228,U+E06D,glyphs/P228.svg,pilot M-1 to M-199,"two stacked X, left tips connected, vertical bar joining crossings"
+P230,U+E06E,glyphs/P230.svg,pilot M-1 to M-199,"pincer: opposed triangles, gap in middle of right base"
+P231,U+E06F,glyphs/P231.svg,pilot M-1 to M-199,pincer with vertical stroke through middle point
+P232,U+E070,glyphs/P232.svg,pilot M-1 to M-199,"pincer gap right, two leaves from connecting point"
+P234,U+E071,glyphs/P234.svg,pilot M-1 to M-199,"pincer mirror, gap in middle of left base"
+P237,U+E072,glyphs/P237.svg,pilot M-1 to M-199,"X left tips connected, right tips short verticals toward each other, rays off right tips"
+P238,U+E073,glyphs/P238.svg,pilot M-1 to M-199,as P237 with comb line and three downward lines at left
+P246,U+E074,glyphs/P246.svg,pilot M-1 to M-199,"X with two verticals, caged by four short pairs of vertical lines"
+P247,U+E075,glyphs/P247.svg,pilot M-1 to M-199,X with two verticals caged by inverted parentheses )( 
+P251,U+E076,glyphs/P251.svg,pilot M-1 to M-199,"X on vertical stroke, decorated triangle hanging at upper right"
+P253,U+E077,glyphs/P253.svg,pilot M-1 to M-199,caret hat over X near top of vertical stroke
+P254,U+E078,glyphs/P254.svg,pilot M-1 to M-199,"X with small oval at each tip; crop shows looped tips, exact tip form uncertain"
+P255,U+E079,glyphs/P255.svg,pilot M-1 to M-199,"two nested greater-than touching two nested less-than, inner tips distinct and clear of centre; fixed audit 8"
+P256,U+E07A,glyphs/P256.svg,pilot M-1 to M-199,"X drawn in outline; exemplar crop is neighbour fragment, description governs"
+P258,U+E07B,glyphs/P258.svg,pilot M-1 to M-199,"outline X with tree stemming from bottom right corner; tree direction uncertain, crop fragmentary"
+P260,U+E07C,glyphs/P260.svg,pilot M-1 to M-199,"octothorpe rotated 45 degrees; crop shows neighbour, description governs"
+P265,U+E07D,glyphs/P265.svg,pilot M-1 to M-199,"tall rectangle, full-height inner vertical, horizontal bar across left area"
+P268,U+E07E,glyphs/P268.svg,pilot M-1 to M-199,grid 3 by 4 cells as in crop
+P270,U+E07F,glyphs/P270.svg,pilot M-1 to M-199,"tall rectangle, three teeth inside top and bottom"
+P272,U+E080,glyphs/P272.svg,pilot M-1 to M-199,trapezoid wider at top with inner rectangle; taper direction from crop uncertain
+P275,U+E081,glyphs/P275.svg,pilot M-1 to M-199,"square in middle with horizontal lines across, vertical lines from top and bottom; crop fragmentary"
+P276,U+E082,glyphs/P276.svg,pilot M-1 to M-199,"square at bottom, vertical bar off top middle"
+P280,U+E083,glyphs/P280.svg,pilot M-1 to M-199,"SOURCE-LIMITED in pilot: box with vertical off top centre, horizontal striping; stripe count from description only"
+P281,U+E084,glyphs/P281.svg,pilot M-1 to M-199,"vertical line with two small boxes attached at top; crop shows neighbour leaf, description governs"
+P283,U+E085,glyphs/P283.svg,pilot M-1 to M-199,"backward gamma: top bar, full right vertical, left vertical top half only, serif at top left; serif form uncertain"
+P285,U+E086,glyphs/P285.svg,pilot M-1 to M-199,"open-bottom trapezoid, bird-foot (stem with three toes) in bottom; UNCERTAIN exemplar crop shows neighbour, drawn from description"
+P288,U+E087,glyphs/P288.svg,pilot M-1 to M-199,"open-bottom trapezoid, outward ticks at both bottom corners and top centre, bird-foot in bottom"
+P289,U+E088,glyphs/P289.svg,pilot M-1 to M-199,"open-bottom trapezoid with small box resting on top middle; UNCERTAIN exemplar crop is neighbour fragment, drawn from description"
+P290,U+E089,glyphs/P290.svg,pilot M-1 to M-199,"tall table, hatched enclosed underside top, small box on top"
+P293,U+E08A,glyphs/P293.svg,pilot M-1 to M-199,large H with top points connected by horizontal bar (band M-129 shows top bar)
+P294,U+E08B,glyphs/P294.svg,pilot M-1 to M-199,"H with table hat; UNCERTAIN top connecting bar of H itself not separate, hat legs meet H tops"
+P296,U+E08C,glyphs/P296.svg,pilot M-1 to M-199,two long verticals connected by three horizontal lines; UNCERTAIN rung count (description: multiple)
+P300,U+E08D,glyphs/P300.svg,pilot M-1 to M-199,"two narrow verticals, three connecting diagonals, horizontal tail off top to left, thin triangle on right edge; UNCERTAIN tail direction"
+P301,U+E08E,glyphs/P301.svg,pilot M-1 to M-199,"small horizontally hatched box, vertical up from top-left corner, vertical down from bottom-right; UNCERTAIN exemplar crop neighbour-dominated"
+P303,U+E08F,glyphs/P303.svg,pilot M-1 to M-199,"H with two middle crossbars, three verticals dropping from lower crossbar; UNCERTAIN drop count"
+P307,U+E090,glyphs/P307.svg,pilot M-1 to M-199,"open-top box, diagonal outward from top right, small rect with vertical lines at bottom"
+P309,U+E091,glyphs/P309.svg,pilot M-1 to M-199,"M, leg bottoms connected by horizontal, three vertical decoration strokes inside bottom (exemplar M-34 clear)"
+P310,U+E092,glyphs/P310.svg,pilot M-1 to M-199,"simple U, no decoration"
+P311,U+E093,glyphs/P311.svg,pilot M-1 to M-199,U with two small vertical strokes inside top
+P313,U+E094,glyphs/P313.svg,pilot M-1 to M-199,"U with three small strokes fanning off the bottom; crop shows crossed arms/fan, count uncertain"
+P316,U+E095,glyphs/P316.svg,pilot M-1 to M-199,"U with long vertical inserted into gap, extending above arms"
+P320,U+E096,glyphs/P320.svg,pilot M-1 to M-199,"U of two tall verticals joined at base, rising diagonal, four finger ticks beneath it; fixed after audit"
+P324,U+E097,glyphs/P324.svg,pilot M-1 to M-199,"jar body tapering to a point, outward horizontal handle at top of each arm, no interior stroke; inner marks removed after audit 3 (neighbour fragment)"
+P325,U+E098,glyphs/P325.svg,pilot M-1 to M-199,"jar, outward handles, one vertical in mouth"
+P326,U+E099,glyphs/P326.svg,pilot M-1 to M-199,"jar, outward handles, two verticals in mouth"
+P327,U+E09A,glyphs/P327.svg,pilot M-1 to M-199,"jar, outward handles, three verticals in mouth"
+P332,U+E09B,glyphs/P332.svg,pilot M-1 to M-199,U with branching/trifurcation at both tips; branch count uncertain
+P335,U+E09C,glyphs/P335.svg,pilot M-1 to M-199,full-height left vertical joined by horizontal to U with trifurcated tips
+P341,U+E09D,glyphs/P341.svg,pilot M-1 to M-199,"four rounded lines curving together at top, caret hat above, two diagonal strokes across"
+P342,U+E09E,glyphs/P342.svg,pilot M-1 to M-199,"left and right paren connected only at top, left swoops up into centre from bottom; exact swoop uncertain"
+P346,U+E09F,glyphs/P346.svg,pilot M-1 to M-199,"capital T with small vertical leaf attached to both sides of top bar; crop offset, drawn from description"
+P349,U+E0A0,glyphs/P349.svg,pilot M-1 to M-199,two vertical leaves slightly overlapping
+P350,U+E0A1,glyphs/P350.svg,pilot M-1 to M-199,two overlapping leaves bracketed by two stacked vertical lines each side
+P352,U+E0A2,glyphs/P352.svg,pilot M-1 to M-199,"two overlapping leaves with diagonal hatches across midsections; cage strokes uncertain, omitted"
+P353,U+E0A3,glyphs/P353.svg,pilot M-1 to M-199,three stacked leaves with vertical stroke through centre
+P355,U+E0A4,glyphs/P355.svg,pilot M-1 to M-199,"simple diamond/leaf rotated, plain outline; crop neighbour-contaminated, description-led"
+P358,U+E0A5,glyphs/P358.svg,pilot M-1 to M-199,leaf with short diagonal stroke out on each of four diagonals
+P359,U+E0A6,glyphs/P359.svg,pilot M-1 to M-199,"diamond, two short perpendicular ticks off each of four edges (8 ticks)"
+P360,U+E0A7,glyphs/P360.svg,pilot M-1 to M-199,"leaf on vertical stem, five sun rays fanning from top; ray count from crop approx, uncertain"
+P364,U+E0A8,glyphs/P364.svg,pilot M-1 to M-199,leaf with tree (stem + two branch pairs) below/at bottom
+P366,U+E0A9,glyphs/P366.svg,pilot M-1 to M-199,leaf with small vertical stroke inside centre
+P368,U+E0AA,glyphs/P368.svg,pilot M-1 to M-199,leaf with small dot inside centre
+P369,U+E0AB,glyphs/P369.svg,pilot M-1 to M-199,leaf with small hatched square inside centre
+P372,U+E0AC,glyphs/P372.svg,pilot M-1 to M-199,"leaf with diagonal-stroke central decoration, three parallel diagonals as in crop"
+P378,U+E0AD,glyphs/P378.svg,pilot M-1 to M-199,"wheel, circle with 6 even spokes"
+P379,U+E0AE,glyphs/P379.svg,pilot M-1 to M-199,"four small cage verticals at edges, two tall verticals left, pointed-oval wheel with six spokes"
+P381,U+E0AF,glyphs/P381.svg,pilot M-1 to M-199,diamond with grid (cross + diagonals) and small stroke in cells; exact grid count uncertain; fixed after audit; cell strokes moved to cell centres after audit 2
+P382,U+E0B0,glyphs/P382.svg,pilot M-1 to M-199,diamond with small diamond at each of four vertices
+P384,U+E0B1,glyphs/P384.svg,pilot M-1 to M-199,"diamond, small diamond at each vertex, wagon wheel (6 spokes) centre"
+P385,U+E0B2,glyphs/P385.svg,pilot M-1 to M-199,large diamond with small diamond at its top inside
+P386,U+E0B3,glyphs/P386.svg,pilot M-1 to M-199,"two diamonds stacked, small diamond inside centre of each"
+P390,U+E0B4,glyphs/P390.svg,pilot M-1 to M-199,"large diamond, small diamond at top inside with short stroke off its bottom, smaller diamond at right inside; pilot crop is neighbour fragment, drawn from description - UNCERTAIN decoration/right diamond"
+P393,U+E0B5,glyphs/P393.svg,pilot M-1 to M-199,"SOURCE-LIMITED hapax: large diamond, small diamond in top vertex, two tree motifs off top right edge; pilot crop faint/fragment, drawn from description - UNCERTAIN tree count/form"
+P006,U+E0B6,glyphs/P006.svg,tranche2 verified exemplar,"two burden-carrying people flanking tall hatched triangle between them; fixed audit6: separate heads, bodies, legs, burden poles with hanging baskets each side, hatched triangle between, no merged blocks"
+P015,U+E0B7,glyphs/P015.svg,tranche2 verified exemplar,person with arms and legs bracketed by two tall vertical lines
+P019,U+E0B8,glyphs/P019.svg,tranche2 verified exemplar,"person arms raised out, splayed legs, small leaf loop at right thigh"
+P030,U+E0B9,glyphs/P030.svg,tranche2 verified exemplar,star-like person holding short stick toward comb of three tall vertical strokes; UNCERTAIN stick/comb join; fixed after audit
+P052,U+E0BA,glyphs/P052.svg,tranche2 verified exemplar,"fish with table bar and small box on top, crossed legs, four corner cage strokes; UNCERTAIN table form"
+P055,U+E0BB,glyphs/P055.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: simple bird and fish inside parentheses; arrangement (bird above fish), bird/fish details and decoration ambiguous in description"
+P059,U+E0BC,glyphs/P059.svg,tranche2 verified exemplar,"fish with horizontal line through body, crossed legs, caged by four corner strokes"
+P063,U+E0BD,glyphs/P063.svg,tranche2 verified exemplar,"fish with whisker strokes on both cheeks, crossed legs, four corner cage strokes; UNCERTAIN whisker count"
+P064,U+E0BE,glyphs/P064.svg,tranche2 verified exemplar,fish with side fin stripes and extra crossed legs below; UNCERTAIN leg count
+P066,U+E0BF,glyphs/P066.svg,tranche2 verified exemplar,"semi-realistic bird in profile, beak/head top right, curved body to tail point, rib strokes, no wings; UNCERTAIN leg/tail"
+P074,U+E0C0,glyphs/P074.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: unknown asymmetric animal, perhaps fish with asymmetric fins and legs, attached on left to tall vertical; animal form, fin/hatch counts and foot direction highly ambiguous"
+P078,U+E0C1,glyphs/P078.svg,tranche2 verified exemplar,"two stacked right half-leaves on vertical spine, long stroke up-right from centre"
+P085,U+E0C2,glyphs/P085.svg,tranche2 verified exemplar,tall vertical stroke symmetrically bifurcated at top (Y)
+P112,U+E0C3,glyphs/P112.svg,tranche2 verified exemplar,"upside-down heart, point at top, lobes below, vertical stroke descending from bottom centre; fixed after audit"
+P115,U+E0C4,glyphs/P115.svg,tranche2 verified exemplar,") person ( bracketed person, arms horizontal; fixed after audit"
+P116,U+E0C5,glyphs/P116.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: single vertical, two person arms, head crossed by horizontal; arm angle/height and head-decoration form ambiguous"
+P118,U+E0C6,glyphs/P118.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: flowering plant, two stems meeting at bottom, leaf with pincers between stems; flower form and pincer shape/position ambiguous; flower heads added at stem tops audit 8"
+P148,U+E0C7,glyphs/P148.svg,tranche2 verified exemplar,"three verticals, small tree off right; fixed after audit"
+P150,U+E0C8,glyphs/P150.svg,tranche2 verified exemplar,four verticals
+P162,U+E0C9,glyphs/P162.svg,tranche2 verified exemplar,"right parenthesis, three small ticks at top right"
+P165,U+E0CA,glyphs/P165.svg,tranche2 verified exemplar,"left parenthesis, small semicircle against middle"
+P173,U+E0CB,glyphs/P173.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: two slightly nested right parentheses, small tooth outward from top of right parenthesis; tooth angle/length ambiguous; mirrored-only source, drawn as described; fixed after audit"
+P184,U+E0CC,glyphs/P184.svg,tranche2 verified exemplar,tall narrow caret
+P185,U+E0CD,glyphs/P185.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: tall slightly narrow caret with bit of right leg removed (right leg ends high); amount removed ambiguous; mirrored-only source, drawn as described"
+P189,U+E0CE,glyphs/P189.svg,tranche2 verified exemplar,"table motif over caret, diagonal up-left from bottom left"
+P196,U+E0CF,glyphs/P196.svg,tranche2 verified exemplar,"upside-down heart, point top, lobes bottom"
+P200,U+E0D0,glyphs/P200.svg,tranche2 verified exemplar,"tall hatched box, small handle right; fixed after audit"
+P209,U+E0D1,glyphs/P209.svg,tranche2 verified exemplar,"tall triangle, vertical divider, horizontal hatching"
+P216,U+E0D2,glyphs/P216.svg,tranche2 verified exemplar,"three triangles up over bar, three down below"
+P222,U+E0D3,glyphs/P222.svg,tranche2 verified exemplar,"large right-pointing triangle linked to two small, table cap"
+P224,U+E0D4,glyphs/P224.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: bowtie, X with vertical connecting left points and same on right; proportions ambiguous"
+P227,U+E0D5,glyphs/P227.svg,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: bowtie without vertical connecting right points; proportions ambiguous
+P240,U+E0D6,glyphs/P240.svg,tranche2 verified exemplar,plain X
+P243,U+E0D7,glyphs/P243.svg,tranche2 verified exemplar,X with table hat
+P249,U+E0D8,glyphs/P249.svg,tranche2 verified exemplar,"X with verticals joining arm ends (fat arrows point to centre), pitchfork bar across centre with three prongs up; prong direction uncertain"
+P257,U+E0D9,glyphs/P257.svg,tranche2 verified exemplar,"outline X, three small triangles along top right arm"
+P262,U+E0DA,glyphs/P262.svg,tranche2 verified exemplar,tall undecorated rectangle; neighbour sliver at right ignored
+P264,U+E0DB,glyphs/P264.svg,tranche2 verified exemplar,"tall rectangle, two horizontal hatches across centre"
+P277,U+E0DC,glyphs/P277.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: square at bottom, vertical bar from top middle, caged by four small vertical strokes; cage stroke placement (drawn two each side of bar) ambiguous"
+P304,U+E0DD,glyphs/P304.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: H with two horizontal bars, vertical lines dropping from crossbar, short diagonal to tall vertical on left; number of dropping lines (drawn three) and diagonal attachment ambiguous"
+P305,U+E0DE,glyphs/P305.svg,tranche2 verified exemplar,"comb: bottom horizontal, four verticals (count from crop)"
+P306,U+E0DF,glyphs/P306.svg,tranche2 verified exemplar,"comb four verticals with V-decorated tops, base band of small rectangles"
+P308,U+E0E0,glyphs/P308.svg,tranche2 verified exemplar,M with bottom and midpoint horizontals
+P312,U+E0E1,glyphs/P312.svg,tranche2 verified exemplar,U (pointed base in crop) with three small verticals inside top
+P322,U+E0E2,glyphs/P322.svg,tranche2 verified exemplar,"D-form: left vertical, top closed with small boxes, right side curves to bottom point"
+P323,U+E0E3,glyphs/P323.svg,tranche2 verified exemplar,"wide U, tree sprouting from bottom centre with branches"
+P329,U+E0E4,glyphs/P329.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: jar, outward horizontal handles at top of each arm, three strokes in mouth, three at bottom, overlaid decorated caret; jar width/sides, caret decoration and overlay extent ambiguous"
+P337,U+E0E5,glyphs/P337.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: U with trifurcated tree handles, wagon wheel circumscribed within; spoke count (drawn eight) and handle branching ambiguous; fixed after audit"
+P344,U+E0E6,glyphs/P344.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: upside-down U (rounded arch chosen; angularity variant unknown) with a small circle at each lower end
+P347,U+E0E7,glyphs/P347.svg,tranche2 verified exemplar,"two leaves horizontally adjacent, small horizontal connector; half-height"
+P351,U+E0E8,glyphs/P351.svg,tranche2 verified exemplar,"two overlapping vertical leaves, small tree branching from right side"
+P365,U+E0E9,glyphs/P365.svg,tranche2 verified exemplar,"leaf with tree at bottom inside, caged by four small vertical strokes (two each side)"
+P371,U+E0EA,glyphs/P371.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: pointed leaf outline; small square inside upper centre with 2x3 grid hatching (decoration variant chosen, not settled); three-tine pitchfork head inside below it (tine count and left vs bottom-right position not settled by description)"
+P375,U+E0EB,glyphs/P375.svg,tranche2 verified exemplar,"leaf, central diamond with strokes out each edge to leaf edge, verticals from top/bottom vertices"
+P377,U+E0EC,glyphs/P377.svg,tranche2 verified exemplar,verified exemplar: circle with plus fully inscribed
+P380,U+E0ED,glyphs/P380.svg,tranche2 verified exemplar,"verified exemplar: 2x2 grid, small vertical stroke in each cell"

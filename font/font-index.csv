@@ -1,183 +1,239 @@
-unit,codepoint,object,side,cisi_vol1_page,source_svg
-P000,U+E000,M-19,a,13,P000_M-19-a_pos1.svg
-P001,U+E001,M-60,a,27,P001_M-60-a_pos1.svg
-P003,U+E002,M-101,a,38,P003_M-101-a_pos4.svg
-P004,U+E003,M-80,a,34,P004_M-80-a_pos1.svg
-P007,U+E004,M-35,a,19,P007_M-35-a_pos7.svg
-P009,U+E005,M-7,a,6,P009_M-7-a_pos6.svg
-P010,U+E006,M-184,a,52,P010_M-184-a_pos3.svg
-P011,U+E007,M-7,a,6,P011_M-7-a_pos3.svg
-P012,U+E008,M-79,a,33,P012_M-79-a_pos2.svg
-P013,U+E009,M-15,a,11,P013_M-15-a_pos1.svg
-P014,U+E00A,M-123,a,42,P014_M-123-a_pos2.svg
-P020,U+E00B,M-87,a,35,P020_M-87-a_pos3.svg
-P022,U+E00C,M-142,a,45,P022_M-142-a_pos1.svg
-P023,U+E00D,M-71,a,31,P023_M-71-a_pos6.svg
-P026,U+E00E,M-16,a,12,P026_M-16-a_pos2.svg
-P031,U+E00F,M-71,a,31,P031_M-71-a_pos3.svg
-P032,U+E010,M-130,a,43,P032_M-130-a_pos6.svg
-P035,U+E011,M-13,a,11,P035_M-13-a_pos3.svg
-P037,U+E012,M-161,a,48,P037_M-161-a_pos3.svg
-P038,U+E013,M-99,a,37,P038_M-99-a_pos5.svg
-P040,U+E014,M-67,a,30,P040_M-67-a_pos5.svg
-P041,U+E015,M-33,a,18,P041_M-33-a_pos7.svg
-P043,U+E016,M-78,a,33,P043_M-78-a_pos2.svg
-P044,U+E017,M-120,a,41,P044_M-120-a_pos6.svg
-P047,U+E018,M-68,a,30,P047_M-68-a_pos8.svg
-P048,U+E019,M-160,a,48,P048_M-160-a_pos2.svg
-P050,U+E01A,M-22,a,14,P050_M-22-a_pos4.svg
-P051,U+E01B,M-54,a,25,P051_M-54-a_pos1.svg
-P053,U+E01C,M-82,a,34,P053_M-82-a_pos2.svg
-P054,U+E01D,M-107,a,39,P054_M-107-a_pos5.svg
-P056,U+E01E,M-4,a,3,P056_M-4-a_pos5.svg
-P058,U+E01F,M-12,a,10,P058_M-12-a_pos4.svg
-P060,U+E020,M-5,a,4,P060_M-5-a_pos4.svg
-P061,U+E021,M-139,a,45,P061_M-139-a_pos3.svg
-P062,U+E022,M-5,a,4,P062_M-5-a_pos3.svg
-P065,U+E023,M-6,a,5,P065_M-6-a_pos4.svg
-P067,U+E024,M-10,a,9,P067_M-10-a_pos9.svg
-P070,U+E025,M-85,a,35,P070_M-85-a_pos5.svg
-P071,U+E026,M-107,a,39,P071_M-107-a_pos6.svg
-P073,U+E027,M-1,a,1,P073_M-1-a_pos4.svg
-P075,U+E028,M-92,a,36,P075_M-92-a_pos2.svg
-P076,U+E029,M-153,a,47,P076_M-153-a_pos3.svg
-P082,U+E02A,M-82,a,34,P082_M-82-a_pos4.svg
-P083,U+E02B,M-39,a,20,P083_M-39-a_pos6.svg
-P084,U+E02C,M-109,a,39,P084_M-109-a_pos6.svg
-P086,U+E02D,M-7,a,6,P086_M-7-a_pos1.svg
-P089,U+E02E,M-40,a,20,P089_M-40-a_pos1.svg
-P091,U+E02F,M-21,a,13,P091_M-21-a_pos1.svg
-P092,U+E030,M-37,a,19,P092_M-37-a_pos3.svg
-P094,U+E031,M-3,a,2,P094_M-3-a_pos3.svg
-P095,U+E032,M-28,a,16,P095_M-28-a_pos6.svg
-P096,U+E033,M-5,a,4,P096_M-5-a_pos2.svg
-P098,U+E034,M-73,a,32,P098_M-73-a_pos1.svg
-P099,U+E035,M-108,a,39,P099_M-108-a_pos1.svg
-P103,U+E036,M-28,a,16,P103_M-28-a_pos2.svg
-P108,U+E037,M-1,a,1,P108_M-1-a_pos5.svg
-P110,U+E038,M-88,a,35,P110_M-88-a_pos2.svg
-P111,U+E039,M-33,a,18,P111_M-33-a_pos4.svg
-P114,U+E03A,M-10,a,9,P114_M-10-a_pos3.svg
-P117,U+E03B,M-14,a,11,P117_M-14-a_pos2.svg
-P120,U+E03C,M-5,a,4,P120_M-5-a_pos5.svg
-P121,U+E03D,M-1,a,1,P121_M-1-a_pos1.svg
-P122,U+E03E,M-4,a,3,P122_M-4-a_pos6.svg
-P123,U+E03F,M-27,a,16,P123_M-27-a_pos7.svg
-P124,U+E040,M-64,a,29,P124_M-64-a_pos6.svg
-P125,U+E041,M-20,a,13,P125_M-20-a_pos2.svg
-P126,U+E042,M-17,a,12,P126_M-17-a_pos2.svg
-P127,U+E043,M-30,a,17,P127_M-30-a_pos3.svg
-P128,U+E044,M-83,a,34,P128_M-83-a_pos2.svg
-P136,U+E045,M-159,a,48,P136_M-159-a_pos2.svg
-P139,U+E046,M-39,a,20,P139_M-39-a_pos5.svg
-P142,U+E047,M-18,a,12,P142_M-18-a_pos3.svg
-P144,U+E048,M-9,a,8,P144_M-9-a_pos1.svg
-P145,U+E049,M-3,a,2,P145_M-3-a_pos2.svg
-P147,U+E04A,M-4,a,3,P147_M-4-a_pos3.svg
-P151,U+E04B,M-10,a,9,P151_M-10-a_pos4.svg
-P154,U+E04C,M-7,a,6,P154_M-7-a_pos5.svg
-P156,U+E04D,M-113,a,40,P156_M-113-a_pos6.svg
-P160,U+E04E,M-23,a,14,P160_M-23-a_pos9.svg
-P166,U+E04F,M-159,a,48,P166_M-159-a_pos4.svg
-P170,U+E050,M-143,a,45,P170_M-143-a_pos5.svg
-P172,U+E051,M-22,a,14,P172_M-22-a_pos2.svg
-P174,U+E052,M-24,a,14,P174_M-24-a_pos6.svg
-P175,U+E053,M-7,a,6,P175_M-7-a_pos8.svg
-P177,U+E054,M-136,a,44,P177_M-136-a_pos6.svg
-P178,U+E055,M-87,a,35,P178_M-87-a_pos2.svg
-P180,U+E056,M-83,a,34,P180_M-83-a_pos3.svg
-P181,U+E057,M-73,a,32,P181_M-73-a_pos3.svg
-P182,U+E058,M-12,a,10,P182_M-12-a_pos8.svg
-P186,U+E059,M-4,a,3,P186_M-4-a_pos2.svg
-P188,U+E05A,M-38,a,20,P188_M-38-a_pos3.svg
-P193,U+E05B,M-181,a,52,P193_M-181-a_pos2.svg
-P194,U+E05C,M-15,a,11,P194_M-15-a_pos3.svg
-P195,U+E05D,M-119,a,41,P195_M-119-a_pos3.svg
-P197,U+E05E,M-23,a,14,P197_M-23-a_pos2.svg
-P201,U+E05F,M-6,a,5,P201_M-6-a_pos3.svg
-P202,U+E060,M-1,a,1,P202_M-1-a_pos2.svg
-P204,U+E061,M-10,a,9,P204_M-10-a_pos2.svg
-P205,U+E062,M-4,a,3,P205_M-4-a_pos1.svg
-P206,U+E063,M-66,a,29,P206_M-66-a_pos6.svg
-P207,U+E064,M-181,a,52,P207_M-181-a_pos5.svg
-P208,U+E065,M-128,a,43,P208_M-128-a_pos5.svg
-P210,U+E066,M-14,a,11,P210_M-14-a_pos3.svg
-P211,U+E067,M-52,a,24,P211_M-52-a_pos9.svg
-P215,U+E068,M-20,a,13,P215_M-20-a_pos7.svg
-P217,U+E069,M-23,a,14,P217_M-23-a_pos5.svg
-P221,U+E06A,M-10,a,9,P221_M-10-a_pos10.svg
-P223,U+E06B,M-67,a,30,P223_M-67-a_pos7.svg
-P226,U+E06C,M-78,a,33,P226_M-78-a_pos4.svg
-P228,U+E06D,M-26,a,15,P228_M-26-a_pos3.svg
-P230,U+E06E,M-22,a,14,P230_M-22-a_pos6.svg
-P231,U+E06F,M-148,a,46,P231_M-148-a_pos3.svg
-P232,U+E070,M-17,a,12,P232_M-17-a_pos5.svg
-P234,U+E071,M-62,a,28,P234_M-62-a_pos6.svg
-P237,U+E072,M-4,a,3,P237_M-4-a_pos7.svg
-P238,U+E073,M-27,a,16,P238_M-27-a_pos1.svg
-P246,U+E074,M-61,a,28,P246_M-61-a_pos7.svg
-P247,U+E075,M-79,a,33,P247_M-79-a_pos7.svg
-P251,U+E076,M-61,a,28,P251_M-61-a_pos2.svg
-P253,U+E077,M-92,a,36,P253_M-92-a_pos7.svg
-P254,U+E078,M-112,a,40,P254_M-112-a_pos8.svg
-P255,U+E079,M-176,a,51,P255_M-176-a_pos2.svg
-P256,U+E07A,M-5,a,4,P256_M-5-a_pos6.svg
-P258,U+E07B,M-57,a,26,P258_M-57-a_pos6.svg
-P260,U+E07C,M-68,a,30,P260_M-68-a_pos7.svg
-P265,U+E07D,M-180,a,52,P265_M-180-a_pos2.svg
-P268,U+E07E,M-4,a,3,P268_M-4-a_pos8.svg
-P270,U+E07F,M-8,a,7,P270_M-8-a_pos3.svg
-P272,U+E080,M-21,a,13,P272_M-21-a_pos4.svg
-P275,U+E081,M-20,a,13,P275_M-20-a_pos8.svg
-P276,U+E082,M-12,a,10,P276_M-12-a_pos3.svg
-P280,U+E083,M-74,a,32,P280_M-74-a_pos1.svg
-P281,U+E084,M-56,a,26,P281_M-56-a_pos7.svg
-P283,U+E085,M-114,a,40,P283_M-114-a_pos3.svg
-P285,U+E086,M-112,a,40,P285_M-112-a_pos7.svg
-P288,U+E087,M-50,a,24,P288_M-50-a_pos2.svg
-P289,U+E088,M-65,a,29,P289_M-65-a_pos6.svg
-P290,U+E089,M-159,a,48,P290_M-159-a_pos5.svg
-P293,U+E08A,M-129,a,43,P293_M-129-a_pos6.svg
-P294,U+E08B,M-139,a,45,P294_M-139-a_pos5.svg
-P296,U+E08C,M-44,a,22,P296_M-44-a_pos8.svg
-P300,U+E08D,M-154,a,47,P300_M-154-a_pos5.svg
-P301,U+E08E,M-40,a,20,P301_M-40-a_pos3.svg
-P303,U+E08F,M-39,a,20,P303_M-39-a_pos7.svg
-P307,U+E090,M-36,a,19,P307_M-36-a_pos9.svg
-P309,U+E091,M-34,a,18,P309_M-34-a_pos2.svg
-P310,U+E092,M-62,a,28,P310_M-62-a_pos5.svg
-P311,U+E093,M-27,a,16,P311_M-27-a_pos5.svg
-P313,U+E094,M-89,a,36,P313_M-89-a_pos3.svg
-P316,U+E095,M-4,a,3,P316_M-4-a_pos4.svg
-P320,U+E096,M-3,a,2,P320_M-3-a_pos1.svg
-P324,U+E097,M-5,a,4,P324_M-5-a_pos1.svg
-P325,U+E098,M-27,a,16,P325_M-27-a_pos4.svg
-P326,U+E099,M-59,a,27,P326_M-59-a_pos3.svg
-P327,U+E09A,M-9,a,8,P327_M-9-a_pos3.svg
-P332,U+E09B,M-28,a,16,P332_M-28-a_pos4.svg
-P335,U+E09C,M-84,a,35,P335_M-84-a_pos2.svg
-P341,U+E09D,M-18,a,12,P341_M-18-a_pos1.svg
-P342,U+E09E,M-67,a,30,P342_M-67-a_pos2.svg
-P346,U+E09F,M-16,a,12,P346_M-16-a_pos4.svg
-P349,U+E0A0,M-28,a,16,P349_M-28-a_pos5.svg
-P350,U+E0A1,M-23,a,14,P350_M-23-a_pos10.svg
-P352,U+E0A2,M-7,a,6,P352_M-7-a_pos2.svg
-P353,U+E0A3,M-46,a,22,P353_M-46-a_pos8.svg
-P355,U+E0A4,M-121,a,41,P355_M-121-a_pos3.svg
-P358,U+E0A5,M-36,a,19,P358_M-36-a_pos2.svg
-P359,U+E0A6,M-104,a,38,P359_M-104-a_pos5.svg
-P360,U+E0A7,M-43,a,21,P360_M-43-a_pos6.svg
-P364,U+E0A8,M-10,a,9,P364_M-10-a_pos7.svg
-P366,U+E0A9,M-77,a,33,P366_M-77-a_pos1.svg
-P368,U+E0AA,M-139,a,45,P368_M-139-a_pos2.svg
-P369,U+E0AB,M-17,a,12,P369_M-17-a_pos4.svg
-P372,U+E0AC,M-45,a,22,P372_M-45-a_pos3.svg
-P378,U+E0AD,M-6,a,5,P378_M-6-a_pos1.svg
-P379,U+E0AE,M-137,a,44,P379_M-137-a_pos1.svg
-P381,U+E0AF,M-109,a,39,P381_M-109-a_pos2.svg
-P382,U+E0B0,M-56,a,26,P382_M-56-a_pos2.svg
-P384,U+E0B1,M-6,a,5,P384_M-6-a_pos2.svg
-P385,U+E0B2,M-1,a,1,P385_M-1-a_pos3.svg
-P386,U+E0B3,M-12,a,10,P386_M-12-a_pos7.svg
-P390,U+E0B4,M-23,a,14,P390_M-23-a_pos11.svg
-P393,U+E0B5,M-151,a,47,P393_M-151-a_pos3.svg
+unit,codepoint,source,note
+P000,U+E000,pilot M-1 to M-199,damage/lost material: small open square placeholder outline
+P001,U+E001,pilot M-1 to M-199,"person under a yoke: central body, splayed legs, short arms, two long hanging burdens"
+P003,U+E002,pilot M-1 to M-199,"person carrying two burdens, diamond head above yoke"
+P004,U+E003,pilot M-1 to M-199,"person carrying two burdens, jar-with-handles head"
+P007,U+E004,pilot M-1 to M-199,person with triangular flag head on a pole
+P009,U+E005,pilot M-1 to M-199,person with three diamond heads on stems
+P010,U+E006,pilot M-1 to M-199,three-headed person bracketed by right parentheses
+P011,U+E007,pilot M-1 to M-199,person with two round breasts and one raised arm
+P012,U+E008,pilot M-1 to M-199,person with an extra raised arm
+P013,U+E009,pilot M-1 to M-199,person with two raised arms and two legs
+P014,U+E00A,pilot M-1 to M-199,"person, two arms and legs, small vertical stroke between legs"
+P020,U+E00B,pilot M-1 to M-199,person with half-height caret coming off the right foot
+P022,U+E00C,pilot M-1 to M-199,"person with pitchfork/comb across the waist, tines down"
+P023,U+E00D,pilot M-1 to M-199,person holding a short stick in the right hand
+P026,U+E00E,pilot M-1 to M-199,"person holding a pitchfork, tines up at right; fixed after audit"
+P031,U+E00F,pilot M-1 to M-199,person with tall staff to right
+P032,U+E010,pilot M-1 to M-199,"person with staff, four small vertical cage strokes at corners"
+P035,U+E011,pilot M-1 to M-199,person with bow and diagonal arrow to right
+P037,U+E012,pilot M-1 to M-199,person with triangular zigzag pincer to right
+P038,U+E013,pilot M-1 to M-199,person connected to diamond on right; fixed after audit
+P040,U+E014,pilot M-1 to M-199,person with U to right
+P041,U+E015,pilot M-1 to M-199,"person with U, inserted vertical stroke and dot at its bottom"
+P043,U+E016,pilot M-1 to M-199,"deer facing right, antler, four legs, raised tail"
+P044,U+E017,pilot M-1 to M-199,"deer facing left, antler, four legs, raised tail"
+P047,U+E018,pilot M-1 to M-199,"vertical line, caret hat, rounded hatched decoration at middle"
+P048,U+E019,pilot M-1 to M-199,"fish with caret hat, diagonal hatching throughout"
+P050,U+E01A,pilot M-1 to M-199,"simple fish, pointed body with crossing diagonals, no decoration"
+P051,U+E01B,pilot M-1 to M-199,fish with four small vertical strokes at corners
+P053,U+E01C,pilot M-1 to M-199,"simple fish inside parentheses, small tooth off top of right paren"
+P054,U+E01D,pilot M-1 to M-199,fish and small bird between parentheses
+P056,U+E01E,pilot M-1 to M-199,"fish, small vertical in body"
+P058,U+E01F,pilot M-1 to M-199,"fish, horizontal line through body"
+P060,U+E020,pilot M-1 to M-199,fish with caret hat
+P061,U+E021,pilot M-1 to M-199,caret-hat fish caged by four small verticals
+P062,U+E022,pilot M-1 to M-199,fish with extra whiskers on cheeks
+P065,U+E023,pilot M-1 to M-199,fish with bird wings and three-feather tail
+P067,U+E024,pilot M-1 to M-199,"upward bird, no wings, in large parentheses; fixed after audit"
+P070,U+E025,pilot M-1 to M-199,upward bird with wings
+P071,U+E026,pilot M-1 to M-199,"leftward bird, vertical tail at right"
+P073,U+E027,pilot M-1 to M-199,"vertical fish body with three stripes, side fin, two crossed leg strokes below"
+P075,U+E028,pilot M-1 to M-199,"leaf with pincers to right, small legs top and bottom"
+P076,U+E029,pilot M-1 to M-199,"squashed spider, right legs set farther out"
+P082,U+E02A,pilot M-1 to M-199,"two stacked leaves, caret legs and outward wings on each"
+P083,U+E02B,pilot M-1 to M-199,"two stacked leaves, three lines to right of each"
+P084,U+E02C,pilot M-1 to M-199,"oval, tiny tree above, four short strokes below"
+P086,U+E02D,pilot M-1 to M-199,tree trunk with five branches at top
+P089,U+E02E,pilot M-1 to M-199,three-pronged tree under caret hat
+P091,U+E02F,pilot M-1 to M-199,"horizontal bar, four lines up, U and line down"
+P092,U+E030,pilot M-1 to M-199,"pitchfork: stem, bar, four tines"
+P094,U+E031,pilot M-1 to M-199,"pitchfork, vertical end tines, triangular middle tine"
+P095,U+E032,pilot M-1 to M-199,two stacked pitchfork heads on one stem
+P096,U+E033,pilot M-1 to M-199,"U, left arm double-headed pitchfork, right arm tree"
+P098,U+E034,pilot M-1 to M-199,vertical with five horizontals off right side
+P099,U+E035,pilot M-1 to M-199,vertical crossed by five horizontals
+P103,U+E036,pilot M-1 to M-199,"stem curving left, small top leaf, two larger middle leaves"
+P108,U+E037,pilot M-1 to M-199,vertical stroke through a circle with a dot in it
+P110,U+E038,pilot M-1 to M-199,"upside-down heart, hatched, stem below, two top decorations; fixed after audit"
+P111,U+E039,pilot M-1 to M-199,upside-down heart with stem below; fixed after audit
+P114,U+E03A,pilot M-1 to M-199,"person: circle head, vertical body, two arms"
+P117,U+E03B,pilot M-1 to M-199,"Pointed leaf outline; three stems meeting at bottom point, side stems ending in small leaf loops."
+P120,U+E03C,pilot M-1 to M-199,"Small vertical, then taller line slanting under it at bottom (ri-like)."
+P121,U+E03D,pilot M-1 to M-199,"single half-height vertical stroke, centred"
+P122,U+E03E,pilot M-1 to M-199,two adjacent half-height vertical strokes
+P123,U+E03F,pilot M-1 to M-199,Three half-height verticals.
+P124,U+E040,pilot M-1 to M-199,Four half-height verticals.
+P125,U+E041,pilot M-1 to M-199,Five verticals in one row.
+P126,U+E042,pilot M-1 to M-199,"Six short verticals, three over three as in exemplar."
+P127,U+E043,pilot M-1 to M-199,"Seven short verticals, four over three as in exemplar."
+P128,U+E044,pilot M-1 to M-199,"Eight short verticals, four over four; no separator bar drawn."
+P136,U+E045,pilot M-1 to M-199,"Parentheses around seven short verticals, four over three."
+P139,U+E046,pilot M-1 to M-199,Two small verticals over one.
+P142,U+E047,pilot M-1 to M-199,Three rows of four small verticals.
+P144,U+E048,pilot M-1 to M-199,One full-height vertical.
+P145,U+E049,pilot M-1 to M-199,Two full-height verticals.
+P147,U+E04A,pilot M-1 to M-199,Three full-height verticals.
+P151,U+E04B,pilot M-1 to M-199,five adjacent tall vertical strokes
+P154,U+E04C,pilot M-1 to M-199,right parenthesis with backward hook at bottom
+P156,U+E04D,pilot M-1 to M-199,"right parenthesis, small inward-downward line from middle"
+P160,U+E04E,pilot M-1 to M-199,right parenthesis with small leaf at middle
+P166,U+E04F,pilot M-1 to M-199,"left parenthesis, semicircle at middle, diagonal from its bottom past the paren"
+P170,U+E050,pilot M-1 to M-199,"left parenthesis, semicircle at middle, caret from top of semicircle"
+P172,U+E051,pilot M-1 to M-199,two slightly nested right parentheses
+P174,U+E052,pilot M-1 to M-199,right parenthesis next to left parenthesis
+P175,U+E053,pilot M-1 to M-199,right parenthesis drawn in outline (double arc)
+P177,U+E054,pilot M-1 to M-199,"many (five) slightly nested right parentheses, per M-136 band"
+P178,U+E055,pilot M-1 to M-199,right-facing bow: vertical with right parenthesis attached (D shape)
+P180,U+E056,pilot M-1 to M-199,"leaf with small strokes radiating from top, inside capital Gamma frame"
+P181,U+E057,pilot M-1 to M-199,lyre: curved frame with three vertical strings inside
+P182,U+E058,pilot M-1 to M-199,"bow and arrow: bow limbs and string, arrow through centre; identity uncertain from crop"
+P186,U+E059,pilot M-1 to M-199,"A, right leg only partially formed ending mid-height with pitchfork foot (3 prongs); crossbar present. UNCERTAIN: pitchfork prong count/orientation in crop/band."
+P188,U+E05A,pilot M-1 to M-199,"Vertical line, diagonal down from top right to centre, diagonal up from bottom left to centre."
+P193,U+E05B,pilot M-1 to M-199,"Sitting person, leaf-loop head, bent knees, no back tangents. UNCERTAIN: facing/arm detail in faint crop."
+P194,U+E05C,pilot M-1 to M-199,Sitting person as P193 with four small tangent lines off the back (lower right in exemplar).
+P195,U+E05D,pilot M-1 to M-199,Tall caret in outline (outer+inner caret) with hatching throughout. UNCERTAIN: hatch count.
+P197,U+E05E,pilot M-1 to M-199,Tall outline caret with diamond inscribed at the point.
+P201,U+E05F,pilot M-1 to M-199,"Vertical stroke, small slightly downward horizontal at left middle."
+P202,U+E060,pilot M-1 to M-199,"tall vertical with triangular wing to right at middle, three small ticks inside wing"
+P204,U+E061,pilot M-1 to M-199,"Reversed lambda: long stem slanting down-left, leg branching right-down, slight gap at join. UNCERTAIN: leg connection in crop."
+P205,U+E062,pilot M-1 to M-199,"Prismed rays: 3 top rays slanting inward, 4 bottom rays opposite slant, more below. UNCERTAIN: exact ray counts vary by exemplar."
+P206,U+E063,pilot M-1 to M-199,Prismed lines with dot decoration above and up/down caret at top right. UNCERTAIN: decoration form (dot vs jar) and pincers in exemplar.
+P207,U+E064,pilot M-1 to M-199,"plain tall triangle, no decoration per description"
+P208,U+E065,pilot M-1 to M-199,Tall triangle with vertical divider.
+P210,U+E066,pilot M-1 to M-199,"Tall isosceles triangle, horizontal stripes (3 drawn). UNCERTAIN: stripe count in crop."
+P211,U+E067,pilot M-1 to M-199,Striped triangle with serifed T on top.
+P215,U+E068,pilot M-1 to M-199,Three tall thin isosceles triangles side by side.
+P217,U+E069,pilot M-1 to M-199,upward triangle on vertical stem (spear)
+P221,U+E06A,pilot M-1 to M-199,"large right-pointing triangle left, two small triangles right linked at its point"
+P223,U+E06B,pilot M-1 to M-199,as P221 with small tree growing from lower right
+P226,U+E06C,pilot M-1 to M-199,hatched bowtie with left-pointing triangle attached right
+P228,U+E06D,pilot M-1 to M-199,"two stacked X, left tips connected, vertical bar joining crossings"
+P230,U+E06E,pilot M-1 to M-199,"pincer: opposed triangles, gap in middle of right base"
+P231,U+E06F,pilot M-1 to M-199,pincer with vertical stroke through middle point
+P232,U+E070,pilot M-1 to M-199,"pincer gap right, two leaves from connecting point"
+P234,U+E071,pilot M-1 to M-199,"pincer mirror, gap in middle of left base"
+P237,U+E072,pilot M-1 to M-199,"X left tips connected, right tips short verticals toward each other, rays off right tips"
+P238,U+E073,pilot M-1 to M-199,as P237 with comb line and three downward lines at left
+P246,U+E074,pilot M-1 to M-199,"X with two verticals, caged by four short pairs of vertical lines"
+P247,U+E075,pilot M-1 to M-199,X with two verticals caged by inverted parentheses )( 
+P251,U+E076,pilot M-1 to M-199,"X on vertical stroke, decorated triangle hanging at upper right"
+P253,U+E077,pilot M-1 to M-199,caret hat over X near top of vertical stroke
+P254,U+E078,pilot M-1 to M-199,"X with small oval at each tip; crop shows looped tips, exact tip form uncertain"
+P255,U+E079,pilot M-1 to M-199,"two nested greater-than touching two nested less-than, inner tips distinct and clear of centre; fixed audit 8"
+P256,U+E07A,pilot M-1 to M-199,"X drawn in outline; exemplar crop is neighbour fragment, description governs"
+P258,U+E07B,pilot M-1 to M-199,"outline X with tree stemming from bottom right corner; tree direction uncertain, crop fragmentary"
+P260,U+E07C,pilot M-1 to M-199,"octothorpe rotated 45 degrees; crop shows neighbour, description governs"
+P265,U+E07D,pilot M-1 to M-199,"tall rectangle, full-height inner vertical, horizontal bar across left area"
+P268,U+E07E,pilot M-1 to M-199,grid 3 by 4 cells as in crop
+P270,U+E07F,pilot M-1 to M-199,"tall rectangle, three teeth inside top and bottom"
+P272,U+E080,pilot M-1 to M-199,trapezoid wider at top with inner rectangle; taper direction from crop uncertain
+P275,U+E081,pilot M-1 to M-199,"square in middle with horizontal lines across, vertical lines from top and bottom; crop fragmentary"
+P276,U+E082,pilot M-1 to M-199,"square at bottom, vertical bar off top middle"
+P280,U+E083,pilot M-1 to M-199,"SOURCE-LIMITED in pilot: box with vertical off top centre, horizontal striping; stripe count from description only"
+P281,U+E084,pilot M-1 to M-199,"vertical line with two small boxes attached at top; crop shows neighbour leaf, description governs"
+P283,U+E085,pilot M-1 to M-199,"backward gamma: top bar, full right vertical, left vertical top half only, serif at top left; serif form uncertain"
+P285,U+E086,pilot M-1 to M-199,"open-bottom trapezoid, bird-foot (stem with three toes) in bottom; UNCERTAIN exemplar crop shows neighbour, drawn from description"
+P288,U+E087,pilot M-1 to M-199,"open-bottom trapezoid, outward ticks at both bottom corners and top centre, bird-foot in bottom"
+P289,U+E088,pilot M-1 to M-199,"open-bottom trapezoid with small box resting on top middle; UNCERTAIN exemplar crop is neighbour fragment, drawn from description"
+P290,U+E089,pilot M-1 to M-199,"tall table, hatched enclosed underside top, small box on top"
+P293,U+E08A,pilot M-1 to M-199,large H with top points connected by horizontal bar (band M-129 shows top bar)
+P294,U+E08B,pilot M-1 to M-199,"H with table hat; UNCERTAIN top connecting bar of H itself not separate, hat legs meet H tops"
+P296,U+E08C,pilot M-1 to M-199,two long verticals connected by three horizontal lines; UNCERTAIN rung count (description: multiple)
+P300,U+E08D,pilot M-1 to M-199,"two narrow verticals, three connecting diagonals, horizontal tail off top to left, thin triangle on right edge; UNCERTAIN tail direction"
+P301,U+E08E,pilot M-1 to M-199,"small horizontally hatched box, vertical up from top-left corner, vertical down from bottom-right; UNCERTAIN exemplar crop neighbour-dominated"
+P303,U+E08F,pilot M-1 to M-199,"H with two middle crossbars, three verticals dropping from lower crossbar; UNCERTAIN drop count"
+P307,U+E090,pilot M-1 to M-199,"open-top box, diagonal outward from top right, small rect with vertical lines at bottom"
+P309,U+E091,pilot M-1 to M-199,"M, leg bottoms connected by horizontal, three vertical decoration strokes inside bottom (exemplar M-34 clear)"
+P310,U+E092,pilot M-1 to M-199,"simple U, no decoration"
+P311,U+E093,pilot M-1 to M-199,U with two small vertical strokes inside top
+P313,U+E094,pilot M-1 to M-199,"U with three small strokes fanning off the bottom; crop shows crossed arms/fan, count uncertain"
+P316,U+E095,pilot M-1 to M-199,"U with long vertical inserted into gap, extending above arms"
+P320,U+E096,pilot M-1 to M-199,"U of two tall verticals joined at base, rising diagonal, four finger ticks beneath it; fixed after audit"
+P324,U+E097,pilot M-1 to M-199,"jar body tapering to a point, outward horizontal handle at top of each arm, no interior stroke; inner marks removed after audit 3 (neighbour fragment)"
+P325,U+E098,pilot M-1 to M-199,"jar, outward handles, one vertical in mouth"
+P326,U+E099,pilot M-1 to M-199,"jar, outward handles, two verticals in mouth"
+P327,U+E09A,pilot M-1 to M-199,"jar, outward handles, three verticals in mouth"
+P332,U+E09B,pilot M-1 to M-199,U with branching/trifurcation at both tips; branch count uncertain
+P335,U+E09C,pilot M-1 to M-199,full-height left vertical joined by horizontal to U with trifurcated tips
+P341,U+E09D,pilot M-1 to M-199,"four rounded lines curving together at top, caret hat above, two diagonal strokes across"
+P342,U+E09E,pilot M-1 to M-199,"left and right paren connected only at top, left swoops up into centre from bottom; exact swoop uncertain"
+P346,U+E09F,pilot M-1 to M-199,"capital T with small vertical leaf attached to both sides of top bar; crop offset, drawn from description"
+P349,U+E0A0,pilot M-1 to M-199,two vertical leaves slightly overlapping
+P350,U+E0A1,pilot M-1 to M-199,two overlapping leaves bracketed by two stacked vertical lines each side
+P352,U+E0A2,pilot M-1 to M-199,"two overlapping leaves with diagonal hatches across midsections; cage strokes uncertain, omitted"
+P353,U+E0A3,pilot M-1 to M-199,three stacked leaves with vertical stroke through centre
+P355,U+E0A4,pilot M-1 to M-199,"simple diamond/leaf rotated, plain outline; crop neighbour-contaminated, description-led"
+P358,U+E0A5,pilot M-1 to M-199,leaf with short diagonal stroke out on each of four diagonals
+P359,U+E0A6,pilot M-1 to M-199,"diamond, two short perpendicular ticks off each of four edges (8 ticks)"
+P360,U+E0A7,pilot M-1 to M-199,"leaf on vertical stem, five sun rays fanning from top; ray count from crop approx, uncertain"
+P364,U+E0A8,pilot M-1 to M-199,leaf with tree (stem + two branch pairs) below/at bottom
+P366,U+E0A9,pilot M-1 to M-199,leaf with small vertical stroke inside centre
+P368,U+E0AA,pilot M-1 to M-199,leaf with small dot inside centre
+P369,U+E0AB,pilot M-1 to M-199,leaf with small hatched square inside centre
+P372,U+E0AC,pilot M-1 to M-199,"leaf with diagonal-stroke central decoration, three parallel diagonals as in crop"
+P378,U+E0AD,pilot M-1 to M-199,"wheel, circle with 6 even spokes"
+P379,U+E0AE,pilot M-1 to M-199,"four small cage verticals at edges, two tall verticals left, pointed-oval wheel with six spokes"
+P381,U+E0AF,pilot M-1 to M-199,diamond with grid (cross + diagonals) and small stroke in cells; exact grid count uncertain; fixed after audit; cell strokes moved to cell centres after audit 2
+P382,U+E0B0,pilot M-1 to M-199,diamond with small diamond at each of four vertices
+P384,U+E0B1,pilot M-1 to M-199,"diamond, small diamond at each vertex, wagon wheel (6 spokes) centre"
+P385,U+E0B2,pilot M-1 to M-199,large diamond with small diamond at its top inside
+P386,U+E0B3,pilot M-1 to M-199,"two diamonds stacked, small diamond inside centre of each"
+P390,U+E0B4,pilot M-1 to M-199,"large diamond, small diamond at top inside with short stroke off its bottom, smaller diamond at right inside; pilot crop is neighbour fragment, drawn from description - UNCERTAIN decoration/right diamond"
+P393,U+E0B5,pilot M-1 to M-199,"SOURCE-LIMITED hapax: large diamond, small diamond in top vertex, two tree motifs off top right edge; pilot crop faint/fragment, drawn from description - UNCERTAIN tree count/form"
+P006,U+E0B6,tranche2 verified exemplar,"two burden-carrying people flanking tall hatched triangle between them; fixed audit6: separate heads, bodies, legs, burden poles with hanging baskets each side, hatched triangle between, no merged blocks"
+P015,U+E0B7,tranche2 verified exemplar,person with arms and legs bracketed by two tall vertical lines
+P019,U+E0B8,tranche2 verified exemplar,"person arms raised out, splayed legs, small leaf loop at right thigh"
+P030,U+E0B9,tranche2 verified exemplar,star-like person holding short stick toward comb of three tall vertical strokes; UNCERTAIN stick/comb join; fixed after audit
+P052,U+E0BA,tranche2 verified exemplar,"fish with table bar and small box on top, crossed legs, four corner cage strokes; UNCERTAIN table form"
+P055,U+E0BB,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: simple bird and fish inside parentheses; arrangement (bird above fish), bird/fish details and decoration ambiguous in description"
+P059,U+E0BC,tranche2 verified exemplar,"fish with horizontal line through body, crossed legs, caged by four corner strokes"
+P063,U+E0BD,tranche2 verified exemplar,"fish with whisker strokes on both cheeks, crossed legs, four corner cage strokes; UNCERTAIN whisker count"
+P064,U+E0BE,tranche2 verified exemplar,fish with side fin stripes and extra crossed legs below; UNCERTAIN leg count
+P066,U+E0BF,tranche2 verified exemplar,"semi-realistic bird in profile, beak/head top right, curved body to tail point, rib strokes, no wings; UNCERTAIN leg/tail"
+P074,U+E0C0,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: unknown asymmetric animal, perhaps fish with asymmetric fins and legs, attached on left to tall vertical; animal form, fin/hatch counts and foot direction highly ambiguous"
+P078,U+E0C1,tranche2 verified exemplar,"two stacked right half-leaves on vertical spine, long stroke up-right from centre"
+P085,U+E0C2,tranche2 verified exemplar,tall vertical stroke symmetrically bifurcated at top (Y)
+P112,U+E0C3,tranche2 verified exemplar,"upside-down heart, point at top, lobes below, vertical stroke descending from bottom centre; fixed after audit"
+P115,U+E0C4,tranche2 verified exemplar,") person ( bracketed person, arms horizontal; fixed after audit"
+P116,U+E0C5,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: single vertical, two person arms, head crossed by horizontal; arm angle/height and head-decoration form ambiguous"
+P118,U+E0C6,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: flowering plant, two stems meeting at bottom, leaf with pincers between stems; flower form and pincer shape/position ambiguous; flower heads added at stem tops audit 8"
+P148,U+E0C7,tranche2 verified exemplar,"three verticals, small tree off right; fixed after audit"
+P150,U+E0C8,tranche2 verified exemplar,four verticals
+P162,U+E0C9,tranche2 verified exemplar,"right parenthesis, three small ticks at top right"
+P165,U+E0CA,tranche2 verified exemplar,"left parenthesis, small semicircle against middle"
+P173,U+E0CB,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: two slightly nested right parentheses, small tooth outward from top of right parenthesis; tooth angle/length ambiguous; mirrored-only source, drawn as described; fixed after audit"
+P184,U+E0CC,tranche2 verified exemplar,tall narrow caret
+P185,U+E0CD,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: tall slightly narrow caret with bit of right leg removed (right leg ends high); amount removed ambiguous; mirrored-only source, drawn as described"
+P189,U+E0CE,tranche2 verified exemplar,"table motif over caret, diagonal up-left from bottom left"
+P196,U+E0CF,tranche2 verified exemplar,"upside-down heart, point top, lobes bottom"
+P200,U+E0D0,tranche2 verified exemplar,"tall hatched box, small handle right; fixed after audit"
+P209,U+E0D1,tranche2 verified exemplar,"tall triangle, vertical divider, horizontal hatching"
+P216,U+E0D2,tranche2 verified exemplar,"three triangles up over bar, three down below"
+P222,U+E0D3,tranche2 verified exemplar,"large right-pointing triangle linked to two small, table cap"
+P224,U+E0D4,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: bowtie, X with vertical connecting left points and same on right; proportions ambiguous"
+P227,U+E0D5,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: bowtie without vertical connecting right points; proportions ambiguous
+P240,U+E0D6,tranche2 verified exemplar,plain X
+P243,U+E0D7,tranche2 verified exemplar,X with table hat
+P249,U+E0D8,tranche2 verified exemplar,"X with verticals joining arm ends (fat arrows point to centre), pitchfork bar across centre with three prongs up; prong direction uncertain"
+P257,U+E0D9,tranche2 verified exemplar,"outline X, three small triangles along top right arm"
+P262,U+E0DA,tranche2 verified exemplar,tall undecorated rectangle; neighbour sliver at right ignored
+P264,U+E0DB,tranche2 verified exemplar,"tall rectangle, two horizontal hatches across centre"
+P277,U+E0DC,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: square at bottom, vertical bar from top middle, caged by four small vertical strokes; cage stroke placement (drawn two each side of bar) ambiguous"
+P304,U+E0DD,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: H with two horizontal bars, vertical lines dropping from crossbar, short diagonal to tall vertical on left; number of dropping lines (drawn three) and diagonal attachment ambiguous"
+P305,U+E0DE,tranche2 verified exemplar,"comb: bottom horizontal, four verticals (count from crop)"
+P306,U+E0DF,tranche2 verified exemplar,"comb four verticals with V-decorated tops, base band of small rectangles"
+P308,U+E0E0,tranche2 verified exemplar,M with bottom and midpoint horizontals
+P312,U+E0E1,tranche2 verified exemplar,U (pointed base in crop) with three small verticals inside top
+P322,U+E0E2,tranche2 verified exemplar,"D-form: left vertical, top closed with small boxes, right side curves to bottom point"
+P323,U+E0E3,tranche2 verified exemplar,"wide U, tree sprouting from bottom centre with branches"
+P329,U+E0E4,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: jar, outward horizontal handles at top of each arm, three strokes in mouth, three at bottom, overlaid decorated caret; jar width/sides, caret decoration and overlay extent ambiguous"
+P337,U+E0E5,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: U with trifurcated tree handles, wagon wheel circumscribed within; spoke count (drawn eight) and handle branching ambiguous; fixed after audit"
+P344,U+E0E6,"description only, no verified exemplar",DESCRIPTION-ONLY: upside-down U (rounded arch chosen; angularity variant unknown) with a small circle at each lower end
+P347,U+E0E7,tranche2 verified exemplar,"two leaves horizontally adjacent, small horizontal connector; half-height"
+P351,U+E0E8,tranche2 verified exemplar,"two overlapping vertical leaves, small tree branching from right side"
+P365,U+E0E9,tranche2 verified exemplar,"leaf with tree at bottom inside, caged by four small vertical strokes (two each side)"
+P371,U+E0EA,"description only, no verified exemplar","DESCRIPTION-ONLY: pointed leaf outline; small square inside upper centre with 2x3 grid hatching (decoration variant chosen, not settled); three-tine pitchfork head inside below it (tine count and left vs bottom-right position not settled by description)"
+P375,U+E0EB,tranche2 verified exemplar,"leaf, central diamond with strokes out each edge to leaf edge, verticals from top/bottom vertices"
+P377,U+E0EC,tranche2 verified exemplar,verified exemplar: circle with plus fully inscribed
+P380,U+E0ED,tranche2 verified exemplar,"verified exemplar: 2x2 grid, small vertical stroke in each cell"

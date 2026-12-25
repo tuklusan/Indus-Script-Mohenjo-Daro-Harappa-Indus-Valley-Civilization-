@@ -1,0 +1,57 @@
+unit,code,object,pos,n,complete,text,type,caption,book_page,final_status,note
+P006,123,M-288,6,6,Y,+820/090-740-176-741-065-123+,SEAL:S,M-288 a,70,verified_manual,
+P015,097,M-478,2,4,Y,+400-097-700-004+,TAB:B,M-478 A,115,verified_manual,
+P019,137,M-380,1,6,Y,+137-003-001-740-920-322+,SEAL:R,M-380 a,94,verified_manual,
+P030,145,M-383,2,2,Y,+617-145+,SEAL:R,M-383 a,95,verified_manual,
+P052,944,M-280,5,7,Y,+740-482-240-002-944-920-140+,SEAL:S,M-280 a,68,verified_manual,
+P055,943,M-446,1,1,Y,+943+,TAB:B,M-446 A,110,source_limited,"parentheses/worn centre only, bird/fish not verifiable"
+P059,234,M-227,1,1,Y,+234+,SEAL:S,M-227 a,57,verified_manual,
+P063,241,M-202,2,5,Y,+400-241-031-060-820+,SEAL:S,M-202 a,54,verified_formula,
+P064,228,M-315,5,6,Y,+390-034-002-374-228-741+,SEAL:S,M-315 a,78,verified_manual,
+P066,264,M-274,3,7,Y,+740-760-264-231-742-315-032+,SEAL:S,M-274 a,67,verified_formula,
+P074,256,M-415,1,2,Y,+256-832+,SEAL:C,M-415 a,100,source_limited,"clipped by seal edge, catalogue identity uncertain"
+P078,894,M-243,3,5,Y,+892-590-894-140-545+,SEAL:S,M-243 a,61,verified_manual,
+P085,064,M-361,2,3,Y,+820-064-104+,SEAL:R,M-361 a,90,verified_manual,
+P112,384,M-504,2,4,Y,+740-384-233-806+,TAB:C,M 213-a,126,verified_alternative,alternative/other-side exemplar
+P115,073,M-331,5,5,Y,+004-492-015/600-251-073+,SEAL:S,M-331 a,84,verified_manual,
+P116,071,M-523,2,3,Y,+407-071-032+,TAB:C,M-523 A,131,source_limited,"worn tablet, arms/head not verifiable"
+P118,777,M-603,1,1,Y,+777+,TAB:C,M-603 A,151,source_limited,"faint face, flowering plant not verifiable"
+P148,045,M-409,1,3,Y,+045-740-806+,SEAL:R,M-409 a,98,verified_manual,
+P150,034,M-315,2,6,Y,+390-034-002-374-228-741+,SEAL:S,M-315 a,78,verified_manual,
+P162,903,M-210,3,3,Y,+368-861-903+,SEAL:S,M-210 a,55,verified_manual,
+P165,921,M-239,3,6,Y,+740-760-921-235-002-112+,SEAL:S,M-239 a,59,verified_formula,
+P173,905,M-575,5,5,Y,+617-142-597-032-905+,TAB:C,M-575 A,144,source_limited,"mirrored seal face only, no impression"
+P184,480,M-268,3,5,Y,+215-001-480-090-820+,SEAL:S,M-268 a,65,verified_formula,
+P185,066,M-483,3,6,N,+000-455-066-942-090-000+,TAB:B,M-483 A,116,source_limited,"mirrored face only, defining shortened leg swapped"
+P189,454,M-367,5,5,N,+001-226-032-002-454+,SEAL:R,M-367 a,92,verified_manual,
+P196,380,M-331,3,4,Y,+899-484-380-899+,SEAL:S,M 407-a,84,verified_alternative,alternative/other-side exemplar
+P200,605,M-390,2,5,Y,+250-605-626-060-820+,SEAL:R,M-390 a,95,verified_manual,
+P209,502,M-358,7,8,Y,+003-001-520-240-806-002-502-031+,SEAL:R,M-358 a,90,verified_manual,
+P216,461,M-326,1,2,Y,+461-840+,SEAL:S,M 326-e-bis,82,verified_alternative,alternative/other-side exemplar
+P222,456,M-219,2,2,Y,+527-456+,SEAL:S,M-219 a,56,verified_manual,
+P224,540,M-481,5,5,Y,+103-740-803-060-540+,TAB:B,M-481 a,115,source_limited,"faint X, bowtie connectors not discernible"
+P227,530,M-426,3,4,N,+000-000-530-000+,TAG:W,M-426 A 1-2,105,source_limited,"sole incomplete occurrence, bowtie not identifiable"
+P240,645,M-326,3,3,Y,+820-003-645+,SEAL:S,M 326-b,82,verified_alternative,alternative/other-side exemplar
+P243,679,M-267,5,5,Y,+740-630-155-002-679+,SEAL:S,M-267 a,65,verified_formula,
+P249,686,M-391,3,12,Y,+405-845-686-740-793-003-233-805-002-861-533-717+,SEAL:R,M-391 a,96,verified_manual,
+P257,694,M-261,4,4,Y,+740-061-001-694+,SEAL:S,M-261 a,64,verified_manual,
+P262,600,M-257,1,4,Y,+600-740-060-920+,SEAL:S,M-257 a,63,verified_formula,
+P264,603,M-240,7,7,Y,+520-240-220-032-002-861-603+,SEAL:S,M-240 a,60,verified_manual,
+P277,592,M-500,2,8,Y,+400-592-140-003-900-692-003-700+,SEAL:C,M-500 a,125,source_limited,"circular seal, character not locatable"
+P304,321,M-534,2,7,Y,+407-321-407-845-033-705-235+,TAB:C,M-534 A,134,source_limited,"tablet faces only, mirrored"
+P305,420,M-356,3,8,Y,+400-595-420-125-032-820-920-140+,SEAL:R,M-356 a,89,verified_manual,
+P306,428,M-218,3,3,Y,+400-220-428+,SEAL:S,M-218 a,56,verified_manual,
+P308,335,M-221,3,7,Y,+740-760-335-220-032-002-820+,SEAL:S,M-221 a,56,verified_formula,
+P312,703,M-297,5,6,Y,+090-740-240-575-703-060+,SEAL:S,M-297 a,73,verified_manual,
+P322,721,M-242,2,5,Y,+740-721-002-301-350+,SEAL:S,M-242 a,60,verified_formula,
+P323,710,M-316,3,5,Y,+367-390-710-002-861+,SEAL:S,M-316 a,78,verified_manual,
+P329,749,M-597,1,1,Y,+749+,TAB:C,M-597 A,150,source_limited,"single-sign side too faint, jar not identifiable"
+P337,753,M-593,1,1,Y,+753+,TAB:C,M-593 A,150,source_limited,"worn tablet B, U/tree/wheel not identifiable"
+P344,167,M-449,1,2,Y,+167-706+,TAB:B,M-449 A,110,source_limited,headphones motif absent/clipped
+P347,169,M-326,1,1,Y,+169+,SEAL:S,M 326-d,82,verified_alternative,alternative/other-side exemplar
+P351,841,M-605,1,1,Y,+841+,TAB:C,M 605-B,152,verified_alternative,alternative/other-side exemplar
+P365,804,M-250,1,3,Y,+804-233-231+,SEAL:S,M-250 a,62,verified_manual,
+P371,815,M-481,2,2,Y,+718-815+,TAB:B,M-481 a,115,source_limited,"blurred, hatched square/pitchfork not discernible"
+P375,823,M-373,2,5,N,+401-823-381-920-000+,SEAL:R,M-373 a,93,verified_manual,
+P377,818,M-272,2,2,Y,+002-818+,SEAL:S,M-272 a,66,verified_manual,
+P380,626,M-390,3,5,Y,+250-605-626-060-820+,SEAL:R,M-390 a,95,verified_manual,
