@@ -149,7 +149,7 @@ P310,U+E092,pilot M-1 to M-199,"simple U, no decoration"
 P311,U+E093,pilot M-1 to M-199,U with two small vertical strokes inside top
 P313,U+E094,pilot M-1 to M-199,"U with three small strokes fanning off the bottom; crop shows crossed arms/fan, count uncertain"
 P316,U+E095,pilot M-1 to M-199,"U with long vertical inserted into gap, extending above arms"
-P320,U+E096,pilot M-1 to M-199,"U of two tall verticals joined at base, rising diagonal, four finger ticks beneath it; fixed after audit"
+P320,U+E096,pilot M-1 to M-199,"U of two tall verticals joined at base, rising diagonal, four finger ticks beneath it; fixed v6 audit"
 P324,U+E097,pilot M-1 to M-199,"jar body tapering to a point, outward horizontal handle at top of each arm, no interior stroke; inner marks removed after audit 3 (neighbour fragment)"
 P325,U+E098,pilot M-1 to M-199,"jar, outward handles, one vertical in mouth"
 P326,U+E099,pilot M-1 to M-199,"jar, outward handles, two verticals in mouth"
@@ -174,7 +174,7 @@ P369,U+E0AB,pilot M-1 to M-199,leaf with small hatched square inside centre
 P372,U+E0AC,pilot M-1 to M-199,"leaf with diagonal-stroke central decoration, three parallel diagonals as in crop"
 P378,U+E0AD,pilot M-1 to M-199,"wheel, circle with 6 even spokes"
 P379,U+E0AE,pilot M-1 to M-199,"four small cage verticals at edges, two tall verticals left, pointed-oval wheel with six spokes"
-P381,U+E0AF,pilot M-1 to M-199,diamond with grid (cross + diagonals) and small stroke in cells; exact grid count uncertain; fixed after audit; cell strokes moved to cell centres after audit 2
+P381,U+E0AF,pilot M-1 to M-199,diamond with grid (cross + diagonals) and small stroke in cells; exact grid count uncertain; fixed after audit; cell strokes moved to cell centres after audit 2; diagonals added v6 audit
 P382,U+E0B0,pilot M-1 to M-199,diamond with small diamond at each of four vertices
 P384,U+E0B1,pilot M-1 to M-199,"diamond, small diamond at each vertex, wagon wheel (6 spokes) centre"
 P385,U+E0B2,pilot M-1 to M-199,large diamond with small diamond at its top inside
@@ -186,18 +186,18 @@ P015,U+E0B7,tranche2 verified exemplar,person with arms and legs bracketed by tw
 P019,U+E0B8,tranche2 verified exemplar,"person arms raised out, splayed legs, small leaf loop at right thigh"
 P030,U+E0B9,tranche2 verified exemplar,star-like person holding short stick toward comb of three tall vertical strokes; UNCERTAIN stick/comb join; fixed after audit
 P052,U+E0BA,tranche2 verified exemplar,"fish with table bar and small box on top, crossed legs, four corner cage strokes; UNCERTAIN table form"
-P055,U+E0BB,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: simple bird and fish inside parentheses; arrangement (bird above fish), bird/fish details and decoration ambiguous in description"
+P055,U+E0BB,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M064: bird left, fish vertical right, inside parentheses"
 P059,U+E0BC,tranche2 verified exemplar,"fish with horizontal line through body, crossed legs, caged by four corner strokes"
 P063,U+E0BD,tranche2 verified exemplar,"fish with whisker strokes on both cheeks, crossed legs, four corner cage strokes; UNCERTAIN whisker count"
 P064,U+E0BE,tranche2 verified exemplar,fish with side fin stripes and extra crossed legs below; UNCERTAIN leg count
 P066,U+E0BF,tranche2 verified exemplar,"semi-realistic bird in profile, beak/head top right, curved body to tail point, rib strokes, no wings; UNCERTAIN leg/tail"
-P074,U+E0C0,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: unknown asymmetric animal, perhaps fish with asymmetric fins and legs, attached on left to tall vertical; animal form, fin/hatch counts and foot direction highly ambiguous"
+P074,U+E0C0,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M052: asymmetric animal stacked vertically, attached left to tall vertical"
 P078,U+E0C1,tranche2 verified exemplar,"two stacked right half-leaves on vertical spine, long stroke up-right from centre"
 P085,U+E0C2,tranche2 verified exemplar,tall vertical stroke symmetrically bifurcated at top (Y)
 P112,U+E0C3,tranche2 verified exemplar,"upside-down heart, point at top, lobes below, vertical stroke descending from bottom centre; fixed after audit"
 P115,U+E0C4,tranche2 verified exemplar,") person ( bracketed person, arms horizontal; fixed after audit"
 P116,U+E0C5,tranche5 photograph-checked exemplar,"tranche5 photo-checked (M-633 a): single vertical, two person arms diagonal down-out, head crossed by horizontal"
-P118,U+E0C6,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: flowering plant, two stems meeting at bottom, leaf with pincers between stems; flower form and pincer shape/position ambiguous; flower heads added at stem tops audit 8"
+P118,U+E0C6,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M362: U stems, tree tops, central loop with pincers between stems"
 P148,U+E0C7,tranche2 verified exemplar,"three verticals, small tree off right; fixed after audit"
 P150,U+E0C8,tranche2 verified exemplar,four verticals
 P162,U+E0C9,tranche2 verified exemplar,"right parenthesis, three small ticks at top right"
@@ -252,7 +252,7 @@ P093,U+E0F9,tranche3 verified exemplar,"two pitchforks facing each other vertica
 P097,U+E0FA,tranche3 verified exemplar,"pitchfork with two stacked heads (three tines each) inside rectangular box, small tooth off right edge; UNCERTAIN: tine count and tooth presence in crop"
 P100,U+E0FB,tranche3 verified exemplar,"wheat shaft: vertical stroke with upward-pointing diagonal strokes on both sides going the full length of the shaft, like P101 but full-length; fixed: seven evenly spaced pairs bottom to top"
 P104,U+E0FC,tranche3 verified exemplar,"plant curving left, small leaf at top, larger leaves either side of stem at middle, bracketed by two inward-tapered vertical lines; UNCERTAIN: crop dark, leaf shapes approximate"
-P106,U+E0FD,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: flowering plant centre (stem, paired leaves, round flower head), tree branch on left, sapling on right; arrangement and forms of branch/sapling/flower ambiguous"
+P106,U+E0FD,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M351: U container, tree branch left, sapling right, central stem"
 P129,U+E0FE,tranche3 verified exemplar,"nine short vertical strokes, five over four"
 P137,U+E0FF,tranche3 verified exemplar,nine short vertical strokes (five over four) capped by table hat
 P141,U+E100,tranche3 verified exemplar,"three rows of small slanted vertical strokes, four per row; UNCERTAIN: row counts in crop"
@@ -286,9 +286,9 @@ P389,U+E11B,tranche3 verified exemplar,diamond with five lines from its top outw
 P391,U+E11C,tranche3 verified exemplar,"diamond with small diamond at top inside, diagonal decoration off its bottom, caged by four small vertical strokes (two each side); possible smaller right diamond omitted, cage arrangement uncertain"
 P396,U+E11D,tranche3 verified exemplar,"square with small square inside top-left vertex, nine slanted vertical strokes in 3x3 pattern inside; drawn in true orientation (exemplar crop rotated)"
 P008,U+E11E,tranche4 verified exemplar,"person with two small triangular flags on poles for a head, arms down-out, splayed legs; flag shape simplified from crop"
-P024,U+E11F,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person at left with a large animal leg at right, hoof at bottom; side/placement of leg, hatching (none drawn), and hoof form uncertain"
+P024,U+E11F,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M037: person, hatched comb/large animal leg at right"
 P027,U+E120,tranche4 verified exemplar,"person holding tilted pitchfork at top right with four tines pointing up-right, small vertical stroke between feet"
-P028,U+E121,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person with one tined antenna rising from the head, three tine branches drawn; tine count, antenna form and arm pose uncertain"
+P028,U+E121,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M023: person, antenna ticks on raised right arm"
 P029,U+E122,tranche5 photograph-checked exemplar,"tranche5 photo-checked (H-951 A bis): person with two tined antennae leaning upper-left, two tine branches on each drawn"
 P036,U+E123,tranche4 verified exemplar,"person between two bows, one each side, each with string and a diagonal arrow pointing up-outward; bow/arrow detail simplified from crop"
 P042,U+E124,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person at left with a cat's paw at right drawn as a palm with four fingers and a thumb stroke; paw form, finger count and placement uncertain"
@@ -297,7 +297,7 @@ P068,U+E126,tranche5 photograph-checked exemplar,"tranche5 photo-checked (Marsha
 P087,U+E127,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: simple tree with five branches at the top, caged in four pairs of small vertical strokes (an upper and a lower pair on each side, eight strokes total); cage arrangement and branch count uncertain"
 P090,U+E128,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: tall vertical stroke with an M-shaped diagonal wiggle through its middle; wiggle orientation, width and height uncertain"
 P102,U+E129,tranche4 verified exemplar,"curved wheat shaft between two long vertical strokes, five pairs of upward diagonal strokes on both sides along the shaft; pair count from crop approximate"
-P107,U+E12A,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: sapling on left (stem, paired leaves, round bud), garlic in centre (vertical through circle with dot, as P108), tree branch on right (diagonal branch with twigs, as P106 mirrored); whether a separate flowering-plant stem is also present, and exact sapling/branch forms, ambiguous; fixed: centre dot as small circle on vertical, like P108"
+P107,U+E12A,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M372: U base, sapling left, garlic centre, tree branch right"
 P109,U+E12B,tranche4 verified exemplar,"leaf with small vertical centre decoration next to garlic motif (vertical through circle with dot), caged by four small vertical strokes (two stacked each side), per verified crop; fixed: centre dot as small circle on vertical, like P108"
 P130,U+E12C,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: ten short vertical strokes in a row; arrangement (single row assumed) and stroke length ambiguous
 P140,U+E12D,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: two stacked small vertical strokes; exact length/gap ambiguous
@@ -333,11 +333,11 @@ P362,U+E14A,"description only, no verified exemplar","DESCRIPTION-ONLY source-li
 P367,U+E14B,tranche4 verified exemplar,"leaf with small vertical stroke inside centre, small tooth coming off top right"
 P383,U+E14C,tranche4 verified exemplar,"diamond with four small diamonds at its vertices (inside), caged by four small vertical strokes at the corners"
 P392,U+E14D,tranche4 verified exemplar,"diamond with small diamond in top vertex, bird-foot/tree coming off top left edge with three branches"
-P002,U+E14E,"description only, no verified exemplar","DESCRIPTION-ONLY: person carrying two burdens (as P001: yoke, two long hanging burdens, arms, splayed legs), small vertical stroke between legs; burden shape/ropes not settled by description"
+P002,U+E14E,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M013: person carrying two oval burdens, small vertical between legs"
 P005,U+E14F,"description only, no verified exemplar","DESCRIPTION-ONLY: person carrying two burdens with jar-handles head (as P004), pitchfork off right shoulder (short stem, bar, three tines up); pitchfork side and tine count not settled by description"
 P017,U+E150,"description only, no verified exemplar","DESCRIPTION-ONLY: person with two arms and two legs (head tick, trunk, splayed arms/legs) standing on a long horizontal stroke, feet on the line"
 P018,U+E151,"description only, no verified exemplar","DESCRIPTION-ONLY: person with two arms and two legs standing on a long horizontal stroke (as P017), bracketed by tall vertical strokes either side spanning full height"
-P025,U+E152,"description only, no verified exemplar","DESCRIPTION-ONLY: person at left holding a tree at right, right arm reaching to trunk; tree with five branches at top (as P086 form); branch count not settled by description"
+P025,U+E152,"description only, no verified exemplar",DESCRIPTION-ONLY redrawn tranche6 Mahadevan M021: person holding branched twig in raised right hand
 P049,U+E153,"description only, no verified exemplar",DESCRIPTION-ONLY: fish with no arms and no other decoration - plain pointed vertical fish outline only (P050 form without its crossing diagonals)
 P072,U+E154,"description only, no verified exemplar","DESCRIPTION-ONLY: leftward-pointing bird (as P071: beak left, wing, two legs) with rooster tail - three curved arcs sweeping up and out at right instead of P071 straight tail; tail arc count not settled"
 P081,U+E155,"description only, no verified exemplar","DESCRIPTION-ONLY: serif'd three-sided hat (top and two sides, open below, serif ticks at feet of sides) over two small dots connected by a diagonal line; fixed: dots drawn as small circles at diagonal ends so they read; serif placement and diagonal direction not settled"
@@ -384,7 +384,7 @@ P291,U+E17D,"description only, no verified exemplar","DESCRIPTION-ONLY: tall tab
 P297,U+E17E,"description only, no verified exemplar","DESCRIPTION-ONLY: ladder motif, two nearby verticals with horizontal rungs across the middle along their length; rung count not settled, six drawn"
 P299,U+E17F,"description only, no verified exemplar","DESCRIPTION-ONLY: two H's sharing one vertical (three verticals), crossbars made of multiple small boxes; box count not settled, three boxes per side drawn"
 P315,U+E180,"description only, no verified exemplar","DESCRIPTION-ONLY: large V with a tall vertical coming from the vertex, making a large bird foot; proportions ambiguous"
-P334,U+E181,"description only, no verified exemplar","DESCRIPTION-ONLY: U with trifurcated tree handles at both top ends, very low caret inside with small diamond at its tip; caret/diamond placement ambiguous"
+P334,U+E181,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M356: U trifurcated handles, diamond lattice filling lower half"
 P340,U+E182,"description only, no verified exemplar",DESCRIPTION-ONLY: upside-down U (arch) with small H inside
 P348,U+E183,tranche5 photograph-checked exemplar,"tranche5 photo-checked mirrored (Ad-6 A, flipped): two leaves horizontally adjacent joined by small horizontal line, caged by two inward-sloping vertical lines"
 P357,U+E184,"description only, no verified exemplar","DESCRIPTION-ONLY: simple leaf, two small inverted carets (V shapes) off the right, diagonal on left with orthogonal upward strokes; exact attachment/angles ambiguous"
@@ -393,5 +393,5 @@ P370,U+E186,"description only, no verified exemplar","DESCRIPTION-ONLY: leaf wit
 P373,U+E187,"description only, no verified exemplar",DESCRIPTION-ONLY: leaf with tooth off top-right and tooth off bottom-left
 P374,U+E188,"description only, no verified exemplar","DESCRIPTION-ONLY: leaf with stretched (elongated, slightly leaning) diamond overlapping it from top right down to the bottom; 'top bottom' wording ambiguous"
 P387,U+E189,"description only, no verified exemplar","DESCRIPTION-ONLY: diamond with small diamond attached to its top vertex, two orthogonal strokes crossing through the bottom-left edge"
-P394,U+E18A,"description only, no verified exemplar","DESCRIPTION-ONLY: diamond with small diamond in top vertex, jar handles (style variant chosen over trees) coming from top vertex, one on each side"
-P395,U+E18B,"description only, no verified exemplar","DESCRIPTION-ONLY: diamond with small diamond in top vertex, rakes (3 teeth each, count ambiguous) coming from top vertex, one on each side"
+P394,U+E18A,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M274: diamond, small diamond top vertex, raked trees rising diagonally each side"
+P395,U+E18B,"description only, no verified exemplar","DESCRIPTION-ONLY redrawn tranche6 Mahadevan M273: diamond, small diamond top, rakes teeth up/outward each side"

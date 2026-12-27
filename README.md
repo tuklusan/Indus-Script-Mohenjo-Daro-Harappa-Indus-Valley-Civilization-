@@ -24,7 +24,7 @@ This repo publishes the undeciphered Harappan script as a working typeface, with
 - **[`font/font-index.csv`](font/font-index.csv)** — the map from each codepoint to its sign unit and source, with the 88 description-only glyphs marked.
 - **[`glyphs/`](glyphs/)** — 396 pen-drawn SVG glyphs, one file per sign unit, for print, web, and research use. Index: [`glyphs-index.csv`](glyphs-index.csv).
 - **[`svg/`](svg/)** — 182 black-and-white silhouette SVGs from the first pilot range, M-1 to M-199. Index: [`svg-index.csv`](svg-index.csv).
-- **[`atlas/`](atlas/)** — the item-by-item checks: M-200 to M-620 (42 verified, 14 source-limited), the rest of volume 1 (39 verified, 9 source-limited), volume 2 (30 verified, 18 source-limited), and the photo hunt for the description-only signs (15 upgraded, 88 remain), reports and indexes.
+- **[`atlas/`](atlas/)** — the item-by-item checks: M-200 to M-620 (42 verified, 14 source-limited), the rest of volume 1 (39 verified, 9 source-limited), volume 2 (30 verified, 18 source-limited), the photo hunt for the description-only signs (15 upgraded, 88 remain), and a Mahadevan 1977 sign-list cross-check of those 88 (12 redrawn), reports and indexes.
 - **Contact sheets** — the pilot glyphs on four labelled sheets, shown in full below.
 
 <details>
