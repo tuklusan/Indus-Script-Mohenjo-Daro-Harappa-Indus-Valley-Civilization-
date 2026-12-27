@@ -52,3 +52,35 @@ Full table: `tranche6-reconciliation.csv`, one row per unit, no blanks.
 - Final codes: 30 VERIFIED_MATCH, 37 EXPECTED_UNMAPPED,
   21 CONFLICT_HOLD (16 mismatches + 3 uncertain + P319 + P328),
   0 KEY_DRIFT_FIXED. No mapping was forced.
+
+## Five Wells-anchored candidates: merge vs omission
+
+Baseline occurrences pulled per unit (site, object class, material):
+
+- **P319** (W711): 21 occurrences, all Harappa tablets (clay,
+  faience, steatite). Common sign, not a stray. Near M357 =
+  Mahadevan **merged** it into the M357 family. Join table unchanged;
+  CONFLICT_HOLD stands.
+- **P328** (W748): 3 occurrences, pottery graffiti, Banawali and
+  Harappa, clay. Near M345 = **merge / allograph drift** on pottery.
+  Join unchanged; CONFLICT_HOLD.
+- **P090** (W956): 3 pottery occurrences, Karanpura and Mohenjo-daro
+  M-2000/M-2065 (CISI vol.3 range). No Mahadevan counterpart =
+  **omission / outside 1977 scope**. EXPECTED_UNMAPPED.
+- **P259** (W528): 2 steatite seals, Harappa H-513 and Ur. No
+  counterpart = **omission / taxonomy delta**. EXPECTED_UNMAPPED.
+- **P362** (W859): 1 steatite seal, Mohenjo-daro M-1771 (vol.3
+  range). **Omission / outside scope**. EXPECTED_UNMAPPED.
+
+No KEY_DRIFT_FIXED: none of the five is an exact shape match with a
+missing concordance link, so the baseline join table is not altered.
+
+## Split records locked
+
+Parent = Mahadevan sign(s), child = P unit. Count occurrences once
+in the P view; in a Mahadevan view assign to the parent set, never
+count the same occurrence under each parent sign.
+
+- P088 -> M165, M166 (1 baseline occurrence, Desalpur tag)
+- P118 -> M362, M363, M364 (11 occurrences; also Wells W777/W778/W782)
+- P152 -> M093, M094 (0 baseline occurrences, catalogue-only)
