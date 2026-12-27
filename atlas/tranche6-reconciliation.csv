@@ -1,7 +1,7 @@
 unit,mahadevan,wells,parpola,baseline_occurrences,sites,object_types,materials,cisi_examples,status,note
 P055,M064,W942 W943,V558,11,Harappa;Mohenjo-daro,TAB:B,-;Clay,H-1955;M-2017;M-2018;M-2030,CONFLICT_HOLD,Mahadevan M064 sign-list (417 core); verdict mismatch; action redrawn
 P074,M052,W256,V368,1,Mohenjo-daro,SEAL:C,Steatite,M-415,CONFLICT_HOLD,Mahadevan M052 sign-list (417 core); verdict mismatch; action redrawn
-P118,M362 M363 M364,W777 W778 W782,V497 V724,11,Harappa;Lothal;Mohenjo-daro,SEAL:S;TAB:C,-;Copper;Steatite,H-598;L-11;M-1555;M-1556,CONFLICT_HOLD,Mahadevan M362 M363 M364 sign-list (417 core); verdict mismatch; action redrawn
+P118,M362 M363 M364,W777 W778 W782,V497 V724,11,Harappa;Lothal;Mohenjo-daro,SEAL:S;TAB:C,-;Copper;Steatite,H-598;L-11;M-1555;M-1556,CONFLICT_HOLD,"Mahadevan M362 M363 M364 sign-list (417 core); verdict mismatch; action redrawn SPLIT locked: parent M362-M364, count once"
 P329,M346,W749,V494 V774,6,Mohenjo-daro,TAB:C,Copper,-;M-1548;M-1549;M-1550,VERIFIED_MATCH,Mahadevan M346 sign-list (417 core); verdict match; action kept
 P337,M355,W753,V213 V281,2,Mohenjo-daro,TAB:C,Copper,M-1547;M-593,VERIFIED_MATCH,Mahadevan M355 sign-list (417 core); verdict match; action kept
 P344,M321,W167,V239,19,Chanhu-daro;Harappa;Mohenjo-daro,TAB:B;TAB:I,Clay;Faience;Steatite,C-35;C-88;H-1166;H-175,VERIFIED_MATCH,Mahadevan M321 sign-list (417 core); verdict match; action kept
@@ -10,25 +10,25 @@ P106,M351,W767,V238,2,Chanhu-daro;Harappa,SEAL:S;TAB:I,Steatite,C-56;H-1192,CONF
 P163,M299,W909,V152 V332,3,Chanhu-daro,IMPL;MISC;ROD,Copper,C-39;C-40;C-94,VERIFIED_MATCH,Mahadevan M299 sign-list (417 core); verdict match; action kept
 P295,M188,W318,V279,13,Harappa,TAB:B;TAB:I,-;Clay;Steatite,-;H-1968;H-2135;H-278,VERIFIED_MATCH,Mahadevan M188 sign-list (417 core); verdict match; action kept
 P317,M335,W735 W736,V407 V322,5,Harappa;Mohenjo-daro,SEAL:S;TAB:B,Clay;Steatite,H-226;H-227;H-228;H-810,CONFLICT_HOLD,Mahadevan M335 sign-list (417 core); verdict mismatch; action kept
-P319,,W711,V714 V746,21,Harappa,TAB:B;TAB:I,-;Clay;Faience;Steatite,-;H-1121;H-1798;H-1810,CONFLICT_HOLD,"Wells W711; shape near M357 (forked tops, contained X) not exact; CONFLICT_HOLD"
+P319,,W711,V714 V746,21,Harappa,TAB:B;TAB:I,-;Clay;Faience;Steatite,-;H-1121;H-1798;H-1810,CONFLICT_HOLD,"Wells W711; shape near M357 (forked tops, contained X) not exact; CONFLICT_HOLD MERGE into M357 family (21 Harappa tablets); join unchanged"
 P321,M339,W719,V751,1,Lothal,SEAL:R,Steatite,L-93,CONFLICT_HOLD,Mahadevan M339 sign-list (417 core); verdict uncertain; action kept
-P328,,W748,V749,3,Banawali;Harappa,POT:T:g,Clay,B-29;H-1005;H-2405,CONFLICT_HOLD,Wells W748; shape near M345 (two handle bars vs one) not exact; CONFLICT_HOLD
+P328,,W748,V749,3,Banawali;Harappa,POT:T:g,Clay,B-29;H-1005;H-2405,CONFLICT_HOLD,Wells W748; shape near M345 (two handle bars vs one) not exact; CONFLICT_HOLD MERGE/allograph drift M345 family (3 pottery graffiti); join unchanged
 P388,M275,W868,V430 V802,13,Harappa,TAB:I,-;Steatite,-;H-1179;H-1181;H-2061,CONFLICT_HOLD,Mahadevan M275 sign-list (417 core); verdict mismatch; action kept
 P024,M037,W121,V449,2,Janabiyah;Mohenjo-daro,SEAL:C;SEAL:S,-;Steatite,-;M-1910,CONFLICT_HOLD,Mahadevan M037 sign-list (417 core); verdict mismatch; action redrawn
 P028,M023,W133,V336,2,Mohenjo-daro;Unknown,SEAL:C;SEAL:S,-;Steatite,-;M-991,CONFLICT_HOLD,Mahadevan M023 sign-list (417 core); verdict mismatch; action redrawn
 P042,M035,W113,V142 V780,1,Mohenjo-daro,SEAL:S,Steatite,M-1858,VERIFIED_MATCH,Mahadevan M035 sign-list (417 core); verdict match; action kept
 P087,M164,W393,V748,1,Mohenjo-daro,SEAL:S,Steatite,M-1730,VERIFIED_MATCH,Mahadevan M164 sign-list (417 core); verdict match; action kept
-P090,,W956,V592,3,Karanpura;Mohenjo-daro,POT:T:g;POT:T:p;POT:T:s,Ceramic;Clay,-;M-2000;M-2065,EXPECTED_UNMAPPED,Wells W956; no Mahadevan composite vertical+M; EXPECTED_UNMAPPED post-417 split
+P090,,W956,V592,3,Karanpura;Mohenjo-daro,POT:T:g;POT:T:p;POT:T:s,Ceramic;Clay,-;M-2000;M-2065,EXPECTED_UNMAPPED,"Wells W956; no Mahadevan composite vertical+M; EXPECTED_UNMAPPED post-417 split OMISSION/outside 1977 scope (pottery, vol.3 range)"
 P107,M372,W768,V342,1,Mohenjo-daro,SEAL:S,Steatite,M-1759,CONFLICT_HOLD,Mahadevan M372 sign-list (417 core); verdict mismatch; action redrawn
 P130,M118,W020,V022,2,Harappa,POT:T:s;TAB:I,Clay;Steatite,H-1088;H-2045,CONFLICT_HOLD,Mahadevan M118 sign-list (417 core); verdict mismatch; action kept
 P140,M101,W012,V014,3,Mohenjo-daro,POT:T:g;SEAL:S,Clay;Steatite,M-1677;M-1688;M-2069,VERIFIED_MATCH,Mahadevan M101 sign-list (417 core); verdict match; action kept
 P179,M305,W891,V330 V789,2,Mohenjo-daro,SEAL:S,Steatite,M-1695;M-1793,VERIFIED_MATCH,Mahadevan M305 sign-list (417 core); verdict match; action kept
 P213,M208,W505,V324,1,Mohenjo-daro,SEAL:S,Steatite,M-896,VERIFIED_MATCH,Mahadevan M208 sign-list (417 core); verdict match; action kept
 P235,M227,W532,V117,1,Mohenjo-daro,SEAL:S,Steatite,M-1919,VERIFIED_MATCH,Mahadevan M227 sign-list (417 core); verdict match; action kept
-P259,,W528,V453,2,Harappa;Ur,SEAL:C;SEAL:S,Steatite,-;H-513,EXPECTED_UNMAPPED,Wells W528; no Mahadevan central-box pinwheel (M148 analogue only); EXPECTED_UNMAPPED
+P259,,W528,V453,2,Harappa;Ur,SEAL:C;SEAL:S,Steatite,-;H-513,EXPECTED_UNMAPPED,Wells W528; no Mahadevan central-box pinwheel (M148 analogue only); EXPECTED_UNMAPPED OMISSION/taxonomy delta (2 steatite seals)
 P331,M352,W750,V386,1,Mohenjo-daro,SEAL,Steatite,M-1921,VERIFIED_MATCH,Mahadevan M352 sign-list (417 core); verdict match; action kept
 P333,M357,W761,V364,1,Mohenjo-daro,SEAL:S,Steatite,M-1707,VERIFIED_MATCH,Mahadevan M357 sign-list (417 core); verdict match; action kept
-P362,,W859,V525,1,Mohenjo-daro,SEAL:S,Steatite,M-1771,EXPECTED_UNMAPPED,Wells W859; no Mahadevan diamond+bottom flag; EXPECTED_UNMAPPED
+P362,,W859,V525,1,Mohenjo-daro,SEAL:S,Steatite,M-1771,EXPECTED_UNMAPPED,Wells W859; no Mahadevan diamond+bottom flag; EXPECTED_UNMAPPED OMISSION/outside scope (M-1771 vol.3 range)
 P002,M013,,V586,0,,,,,CONFLICT_HOLD,Mahadevan M013 sign-list (417 core); verdict mismatch; action redrawn
 P005,,,V750,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V750, no Wells/Mahadevan; finer split than Mahadevan 417"
 P017,M043,,V391,0,,,,,VERIFIED_MATCH,Mahadevan M043 sign-list (417 core); verdict match; action kept
@@ -37,7 +37,7 @@ P025,M021,,V388 V237,0,,,,,CONFLICT_HOLD,Mahadevan M021 sign-list (417 core); ve
 P049,,,V354,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V354, no Wells/Mahadevan; finer split than Mahadevan 417"
 P072,,,V527,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V527, no Wells/Mahadevan; finer split than Mahadevan 417"
 P081,,,V722,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V722, no Wells/Mahadevan; finer split than Mahadevan 417"
-P088,M165 M166,W394,V466 V547,1,Desalpur,TAG,-,Dlp-3,VERIFIED_MATCH,Mahadevan M165 M166 sign-list (417 core); verdict match; action kept
+P088,M165 M166,W394,V466 V547,1,Desalpur,TAG,-,Dlp-3,VERIFIED_MATCH,"Mahadevan M165 M166 sign-list (417 core); verdict match; action kept SPLIT locked: parent M165/M166, count once"
 P101,M167,,V795,0,,,,,VERIFIED_MATCH,Mahadevan M167 sign-list (417 core); verdict match; action kept
 P105,,,V272,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V272, no Wells/Mahadevan; finer split than Mahadevan 417"
 P113,,,V745,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V745, no Wells/Mahadevan; finer split than Mahadevan 417"
@@ -49,7 +49,7 @@ P134,,,V499,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V499, no Wells/Mahadev
 P135,,,V500,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V500, no Wells/Mahadevan; finer split than Mahadevan 417"
 P138,M153,,V082 V459,0,,,,,VERIFIED_MATCH,Mahadevan M153 sign-list (417 core); verdict match; action kept
 P146,M088,,V756,0,,,,,VERIFIED_MATCH,Mahadevan M088 sign-list (417 core); verdict match; action kept
-P152,M093 M094,,V250,0,,,,,VERIFIED_MATCH,Mahadevan M093 M094 sign-list (417 core); verdict match; action kept
+P152,M093 M094,,V250,0,,,,,VERIFIED_MATCH,"Mahadevan M093 M094 sign-list (417 core); verdict match; action kept SPLIT locked: parent M093/M094, count once"
 P153,,,V383,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V383, no Wells/Mahadevan; finer split than Mahadevan 417"
 P157,,,V495,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V495, no Wells/Mahadevan; finer split than Mahadevan 417"
 P158,,,V319,0,,,,,EXPECTED_UNMAPPED,"Parpola-only variant V319, no Wells/Mahadevan; finer split than Mahadevan 417"
