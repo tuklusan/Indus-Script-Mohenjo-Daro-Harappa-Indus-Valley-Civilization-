@@ -196,31 +196,31 @@ P078,U+E0C1,glyphs/P078.svg,tranche2 verified exemplar,"two stacked right half-l
 P085,U+E0C2,glyphs/P085.svg,tranche2 verified exemplar,tall vertical stroke symmetrically bifurcated at top (Y)
 P112,U+E0C3,glyphs/P112.svg,tranche2 verified exemplar,"upside-down heart, point at top, lobes below, vertical stroke descending from bottom centre; fixed after audit"
 P115,U+E0C4,glyphs/P115.svg,tranche2 verified exemplar,") person ( bracketed person, arms horizontal; fixed after audit"
-P116,U+E0C5,glyphs/P116.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: single vertical, two person arms, head crossed by horizontal; arm angle/height and head-decoration form ambiguous"
+P116,U+E0C5,glyphs/P116.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (M-633 a): single vertical, two person arms diagonal down-out, head crossed by horizontal"
 P118,U+E0C6,glyphs/P118.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: flowering plant, two stems meeting at bottom, leaf with pincers between stems; flower form and pincer shape/position ambiguous; flower heads added at stem tops audit 8"
 P148,U+E0C7,glyphs/P148.svg,tranche2 verified exemplar,"three verticals, small tree off right; fixed after audit"
 P150,U+E0C8,glyphs/P150.svg,tranche2 verified exemplar,four verticals
 P162,U+E0C9,glyphs/P162.svg,tranche2 verified exemplar,"right parenthesis, three small ticks at top right"
 P165,U+E0CA,glyphs/P165.svg,tranche2 verified exemplar,"left parenthesis, small semicircle against middle"
-P173,U+E0CB,glyphs/P173.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: two slightly nested right parentheses, small tooth outward from top of right parenthesis; tooth angle/length ambiguous; mirrored-only source, drawn as described; fixed after audit"
+P173,U+E0CB,glyphs/P173.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (M-1274 a): two nested right parentheses, forked tooth at top of right parenthesis"
 P184,U+E0CC,glyphs/P184.svg,tranche2 verified exemplar,tall narrow caret
-P185,U+E0CD,glyphs/P185.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: tall slightly narrow caret with bit of right leg removed (right leg ends high); amount removed ambiguous; mirrored-only source, drawn as described"
+P185,U+E0CD,glyphs/P185.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked mirrored (Ad-4 A, flipped): tall slightly narrow caret with bit of right leg removed, right leg ends high"
 P189,U+E0CE,glyphs/P189.svg,tranche2 verified exemplar,"table motif over caret, diagonal up-left from bottom left"
 P196,U+E0CF,glyphs/P196.svg,tranche2 verified exemplar,"upside-down heart, point top, lobes bottom"
 P200,U+E0D0,glyphs/P200.svg,tranche2 verified exemplar,"tall hatched box, small handle right; fixed after audit"
 P209,U+E0D1,glyphs/P209.svg,tranche2 verified exemplar,"tall triangle, vertical divider, horizontal hatching"
 P216,U+E0D2,glyphs/P216.svg,tranche2 verified exemplar,"three triangles up over bar, three down below"
 P222,U+E0D3,glyphs/P222.svg,tranche2 verified exemplar,"large right-pointing triangle linked to two small, table cap"
-P224,U+E0D4,glyphs/P224.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: bowtie, X with vertical connecting left points and same on right; proportions ambiguous"
-P227,U+E0D5,glyphs/P227.svg,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: bowtie without vertical connecting right points; proportions ambiguous
+P224,U+E0D4,glyphs/P224.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (M-618 A): bowtie, X with vertical connecting left points and same on right"
+P227,U+E0D5,glyphs/P227.svg,tranche5 photograph-checked exemplar,tranche5 photo-checked (K-7 a): bowtie without vertical connecting right points
 P240,U+E0D6,glyphs/P240.svg,tranche2 verified exemplar,plain X
 P243,U+E0D7,glyphs/P243.svg,tranche2 verified exemplar,X with table hat
 P249,U+E0D8,glyphs/P249.svg,tranche2 verified exemplar,"X with verticals joining arm ends (fat arrows point to centre), pitchfork bar across centre with three prongs up; prong direction uncertain"
 P257,U+E0D9,glyphs/P257.svg,tranche2 verified exemplar,"outline X, three small triangles along top right arm"
 P262,U+E0DA,glyphs/P262.svg,tranche2 verified exemplar,tall undecorated rectangle; neighbour sliver at right ignored
 P264,U+E0DB,glyphs/P264.svg,tranche2 verified exemplar,"tall rectangle, two horizontal hatches across centre"
-P277,U+E0DC,glyphs/P277.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: square at bottom, vertical bar from top middle, caged by four small vertical strokes; cage stroke placement (drawn two each side of bar) ambiguous"
-P304,U+E0DD,glyphs/P304.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: H with two horizontal bars, vertical lines dropping from crossbar, short diagonal to tall vertical on left; number of dropping lines (drawn three) and diagonal attachment ambiguous"
+P277,U+E0DC,glyphs/P277.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (H-67 a): square at bottom, vertical bar from top middle, caged by four small vertical strokes, two stacked each side"
+P304,U+E0DD,glyphs/P304.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (H-22 a): H with two horizontal bars, three vertical lines dropping from lower bar, short diagonal to tall vertical on left"
 P305,U+E0DE,glyphs/P305.svg,tranche2 verified exemplar,"comb: bottom horizontal, four verticals (count from crop)"
 P306,U+E0DF,glyphs/P306.svg,tranche2 verified exemplar,"comb four verticals with V-decorated tops, base band of small rectangles"
 P308,U+E0E0,glyphs/P308.svg,tranche2 verified exemplar,M with bottom and midpoint horizontals
@@ -233,7 +233,7 @@ P344,U+E0E6,glyphs/P344.svg,"description only, no verified exemplar",DESCRIPTION
 P347,U+E0E7,glyphs/P347.svg,tranche2 verified exemplar,"two leaves horizontally adjacent, small horizontal connector; half-height"
 P351,U+E0E8,glyphs/P351.svg,tranche2 verified exemplar,"two overlapping vertical leaves, small tree branching from right side"
 P365,U+E0E9,glyphs/P365.svg,tranche2 verified exemplar,"leaf with tree at bottom inside, caged by four small vertical strokes (two each side)"
-P371,U+E0EA,glyphs/P371.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: pointed leaf outline; small square inside upper centre with 2x3 grid hatching (decoration variant chosen, not settled); three-tine pitchfork head inside below it (tine count and left vs bottom-right position not settled by description)"
+P371,U+E0EA,glyphs/P371.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (H-558 a): pointed leaf, small square with vertical hatching inside upper centre, comb/pitchfork head with teeth down below it"
 P375,U+E0EB,glyphs/P375.svg,tranche2 verified exemplar,"leaf, central diamond with strokes out each edge to leaf edge, verticals from top/bottom vertices"
 P377,U+E0EC,glyphs/P377.svg,tranche2 verified exemplar,verified exemplar: circle with plus fully inscribed
 P380,U+E0ED,glyphs/P380.svg,tranche2 verified exemplar,"verified exemplar: 2x2 grid, small vertical stroke in each cell"
@@ -289,11 +289,11 @@ P008,U+E11E,glyphs/P008.svg,tranche4 verified exemplar,"person with two small tr
 P024,U+E11F,glyphs/P024.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person at left with a large animal leg at right, hoof at bottom; side/placement of leg, hatching (none drawn), and hoof form uncertain"
 P027,U+E120,glyphs/P027.svg,tranche4 verified exemplar,"person holding tilted pitchfork at top right with four tines pointing up-right, small vertical stroke between feet"
 P028,U+E121,glyphs/P028.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person with one tined antenna rising from the head, three tine branches drawn; tine count, antenna form and arm pose uncertain"
-P029,U+E122,glyphs/P029.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person with two tined antennae from the head leaning to the upper right, two tine branches on each drawn; tine counts, antenna form/placement and arm pose uncertain"
+P029,U+E122,glyphs/P029.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (H-951 A bis): person with two tined antennae leaning upper-left, two tine branches on each drawn"
 P036,U+E123,glyphs/P036.svg,tranche4 verified exemplar,"person between two bows, one each side, each with string and a diagonal arrow pointing up-outward; bow/arrow detail simplified from crop"
 P042,U+E124,glyphs/P042.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person at left with a cat's paw at right drawn as a palm with four fingers and a thumb stroke; paw form, finger count and placement uncertain"
 P046,U+E125,glyphs/P046.svg,tranche4 verified exemplar,"cow's leg with five horizontal hatching strokes, bracketed by two angled vertical lines leaning the same way; hatch count from crop approximate"
-P068,U+E126,glyphs/P068.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: duck in profile inside a circular pond, head and beak at left, tail raised at right, wing line and water wiggle; facing direction and duck/pond detail uncertain"
+P068,U+E126,glyphs/P068.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (Marshall 1931, M-1792): duck facing right inside circular pond, wing line and water wiggle"
 P087,U+E127,glyphs/P087.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: simple tree with five branches at the top, caged in four pairs of small vertical strokes (an upper and a lower pair on each side, eight strokes total); cage arrangement and branch count uncertain"
 P090,U+E128,glyphs/P090.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: tall vertical stroke with an M-shaped diagonal wiggle through its middle; wiggle orientation, width and height uncertain"
 P102,U+E129,glyphs/P102.svg,tranche4 verified exemplar,"curved wheat shaft between two long vertical strokes, five pairs of upward diagonal strokes on both sides along the shaft; pair count from crop approximate"
@@ -324,7 +324,7 @@ P330,U+E141,glyphs/P330.svg,tranche4 verified exemplar,"classic jar, outward hor
 P331,U+E142,glyphs/P331.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: U with outward jar handle at top of left arm, trifurcated tree at top of right arm; 'handles' plural ambiguous, one left handle drawn"
 P333,U+E143,glyphs/P333.svg,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: U with trifurcated trees for handles, very low X connecting the U legs near the bottom; exact X height ambiguous"
 P336,U+E144,glyphs/P336.svg,tranche4 verified exemplar,"U with trifurcated tree tops on both arms, small check-mark on right side; neighbour strokes at right of crop excluded"
-P338,U+E145,glyphs/P338.svg,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: pointed upside-down U with five small vertical strokes inside; stroke length/height inside ambiguous
+P338,U+E145,glyphs/P338.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked mirrored (H-413 A, flipped): pointed upside-down U with five small vertical strokes inside in two rows, three above two below"
 P345,U+E146,glyphs/P345.svg,tranche4 verified exemplar,"headphones: pointed upside-down U with small circle at each lower end, tall Y inscribed inside with fork arms reaching toward arch and stem down centre"
 P354,U+E147,glyphs/P354.svg,tranche4 verified exemplar,three stacked leaves caged by two tall vertical strokes
 P356,U+E148,glyphs/P356.svg,tranche4 verified exemplar,"simple leaf with small tree on right-hand side, trunk rising inside right edge to three branches at top"
@@ -362,7 +362,7 @@ P167,U+E167,glyphs/P167.svg,"description only, no verified exemplar","DESCRIPTIO
 P168,U+E168,glyphs/P168.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: left parenthesis, small semicircle against very middle, diagonal from bottom of semicircle, caret over all; caret span/height ambiguous"
 P169,U+E169,glyphs/P169.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: left parenthesis, small semicircle against very middle, diagonal from bottom of semicircle, caret over all, some damage (damage not drawn, same form as P168); caret span/height ambiguous"
 P171,U+E16A,glyphs/P171.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: left parenthesis, two perpendiculars coming away from top and bottom (drawn rightward), caged by four small vertical strokes; perpendicular direction/length and cage placement ambiguous"
-P187,U+E16B,glyphs/P187.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: A with right leg only partially formed (ends above baseline), caged by pairs of small vertical strokes; extent of partial leg and cage placement ambiguous"
+P187,U+E16B,glyphs/P187.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked (M-314 a): A with right leg only partially formed, no crossbar, caged by pairs of small vertical strokes"
 P203,U+E16C,glyphs/P203.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: upside down Y motif (stem up, fork down); proportions ambiguous"
 P212,U+E16D,glyphs/P212.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: horizontally striped isosceles triangle, serifed T on top (stem to apex, end serifs), caged by four small vertical strokes; stripe count and T/triangle junction ambiguous"
 P214,U+E16E,glyphs/P214.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: two adjacent carets side by side
@@ -371,7 +371,7 @@ P219,U+E170,glyphs/P219.svg,"description only, no verified exemplar",DESCRIPTION
 P236,U+E171,glyphs/P236.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: pincer (opposed triangles) with rake coming from lower left: long diagonal stroke with short perpendicular teeth on one side; rake attachment point, tooth side/count ambiguous"
 P239,U+E172,glyphs/P239.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: X where each arm is decorated with wheat sheaves (drawn as three pairs of grain barbs per arm pointing toward the tip); sheaf count/form ambiguous
 P241,U+E173,glyphs/P241.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: plain X inside a cage of four small vertical strokes
-P244,U+E174,glyphs/P244.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: X with a caret hat above
+P244,U+E174,glyphs/P244.svg,tranche5 photograph-checked exemplar,tranche5 photo-checked (H-1319 A): X with caret hat meeting its top points
 P248,U+E175,glyphs/P248.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: X with vertical lines connected to each arm forming two fat arrows pointed toward each other (left/right verticals closing bowtie triangles), all under a table hat"
 P250,U+E176,glyphs/P250.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: vertical stroke with a smallish X centered on the top (stem from X centre down)
 P252,U+E177,glyphs/P252.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: full-height vertical stroke with a smallish X near the top, X centred on the vertical; X size/height ambiguous"
@@ -386,9 +386,9 @@ P299,U+E17F,glyphs/P299.svg,"description only, no verified exemplar","DESCRIPTIO
 P315,U+E180,glyphs/P315.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: large V with a tall vertical coming from the vertex, making a large bird foot; proportions ambiguous"
 P334,U+E181,glyphs/P334.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: U with trifurcated tree handles at both top ends, very low caret inside with small diamond at its tip; caret/diamond placement ambiguous"
 P340,U+E182,glyphs/P340.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: upside-down U (arch) with small H inside
-P348,U+E183,glyphs/P348.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: two leaves horizontally adjacent joined by small horizontal line, caged by two inward-sloping (tops leaning in) vertical lines; slope direction ambiguous"
+P348,U+E183,glyphs/P348.svg,tranche5 photograph-checked exemplar,"tranche5 photo-checked mirrored (Ad-6 A, flipped): two leaves horizontally adjacent joined by small horizontal line, caged by two inward-sloping vertical lines"
 P357,U+E184,glyphs/P357.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: simple leaf, two small inverted carets (V shapes) off the right, diagonal on left with orthogonal upward strokes; exact attachment/angles ambiguous"
-P363,U+E185,glyphs/P363.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: diamond with two horizontally adjacent boxes on a short vertical stick inside near the bottom
+P363,U+E185,glyphs/P363.svg,tranche5 photograph-checked exemplar,tranche5 photo-checked (M-120 a): diamond with two horizontally adjacent boxes on a short vertical stick inside near the bottom
 P370,U+E186,glyphs/P370.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: leaf with small square hatched (2x3 grid variant chosen) decoration inside, small tooth off top right; hatch variant ambiguous"
 P373,U+E187,glyphs/P373.svg,"description only, no verified exemplar",DESCRIPTION-ONLY: leaf with tooth off top-right and tooth off bottom-left
 P374,U+E188,glyphs/P374.svg,"description only, no verified exemplar","DESCRIPTION-ONLY: leaf with stretched (elongated, slightly leaning) diamond overlapping it from top right down to the bottom; 'top bottom' wording ambiguous"

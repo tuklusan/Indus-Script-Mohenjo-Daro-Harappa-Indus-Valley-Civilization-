@@ -6,9 +6,9 @@ This TrueType font (TTF) holds 396 glyphs, including a placeholder for damaged o
 
 **SANYALnet Labs**
 
-> **How these glyphs were made:** Muse (Meta's personal AI agent, powered by Muse Spark 1.3 from the Muse model family) processed existing archival photographs to create these glyphs. The photographs are the seal impressions in volumes 1 and 2 of the *Corpus of Indus Seals and Inscriptions* (CISI), the standard published record of these objects.
+> **How these glyphs were made:** Muse (Meta's personal AI agent, powered by Muse Spark 1.3 from the Muse model family) processed existing archival photographs to create these glyphs. The photographs are mostly the seal impressions in volumes 1 and 2 of the *Corpus of Indus Seals and Inscriptions* (CISI), the standard published record of these objects, plus 15 found in a later photo hunt.
 >
-> Each character was then drawn with a fine pen, most from its photograph and every one from its catalogue description. 103 signs have no clear photograph in the available volumes, so those 103 were drawn from the catalogue description alone and are marked as such in the index. No sound or meaning is claimed for any sign.
+> Each character was then drawn with a fine pen, most from its photograph and every one from its catalogue description. 88 signs have no clear photograph in the available volumes, so those 88 were drawn from the catalogue description alone and are marked as such in the index. No sound or meaning is claimed for any sign.
 
 ![Indus script pen font specimen, all 396 glyphs](font/specimen.png)
 
@@ -21,10 +21,10 @@ This repo publishes the undeciphered Harappan script as a working typeface, with
 ## Download the Indus script font and Harappan glyphs
 
 - **[`font/`](font/)** — the Indus script font: four TrueType styles (Regular, Bold, Italic, Bold Italic), 396 glyphs each, for Windows, macOS, and Linux. [`font/IndusScript.ttf`](font/IndusScript.ttf) is the Regular style.
-- **[`font/font-index.csv`](font/font-index.csv)** — the map from each codepoint to its sign unit and source, with the 103 description-only glyphs marked.
+- **[`font/font-index.csv`](font/font-index.csv)** — the map from each codepoint to its sign unit and source, with the 88 description-only glyphs marked.
 - **[`glyphs/`](glyphs/)** — 396 pen-drawn SVG glyphs, one file per sign unit, for print, web, and research use. Index: [`glyphs-index.csv`](glyphs-index.csv).
 - **[`svg/`](svg/)** — 182 black-and-white silhouette SVGs from the first pilot range, M-1 to M-199. Index: [`svg-index.csv`](svg-index.csv).
-- **[`atlas/`](atlas/)** — the item-by-item checks: M-200 to M-620 (42 verified, 14 source-limited), the rest of volume 1 (39 verified, 9 source-limited), and volume 2 (30 verified, 18 source-limited), reports and indexes.
+- **[`atlas/`](atlas/)** — the item-by-item checks: M-200 to M-620 (42 verified, 14 source-limited), the rest of volume 1 (39 verified, 9 source-limited), volume 2 (30 verified, 18 source-limited), and the photo hunt for the description-only signs (15 upgraded, 88 remain), reports and indexes.
 - **Contact sheets** — the pilot glyphs on four labelled sheets, shown in full below.
 
 <details>
@@ -41,7 +41,7 @@ The font also includes an ordinary space, for separating inscriptions when you t
 <details>
 <summary><strong>Where the glyphs come from</strong></summary>
 
-Most glyphs were checked against a photograph of a real object: the seal-impression photographs in CISI volumes 1 and 2, covering Mohenjo-daro, Harappa, Lothal, Kalibangan, Chanhu-daro, Banawali and the Pakistan collections. An impression shows the inscription in the orientation in which it was meant to be read, while the carved seal face necessarily presents a mirror image, so impressions are used wherever they exist.
+Most glyphs were checked against a photograph of a real object: the seal-impression photographs in CISI volumes 1 and 2, covering Mohenjo-daro, Harappa, Lothal, Kalibangan, Chanhu-daro, Banawali and the Pakistan collections, plus 15 from a later photo hunt (a Marshall 1931 plate, a web tablet photograph, three mirrored faces, and alternative CISI occurrences). An impression shows the inscription in the orientation in which it was meant to be read, while the carved seal face necessarily presents a mirror image, so impressions are used wherever they exist.
 
 For each sign unit in the checked ranges, one occurrence was chosen as the exemplar and checked item by item. In the M-200 to M-620 range, first cuts passed only 8 of 56 checks, so every failed item got a hand-set edge, a clearer exemplar, or a check of another side of the object. That left 42 verified exemplars and 14 signs with no clear photograph, which are named in the atlas report. Each character was then drawn as a person would write it with a fine black pen, and that drawing became the SVG glyph and the font glyph.
 
@@ -65,9 +65,9 @@ The font was checked the same way before release, in repeated independent audits
 
 This is a glyph atlas and a typeface, not a decipherment of the Indus script. No sounds, meanings, translations, or grammar are claimed in the font, the SVG set, or the index files. The baseline stays faithful to the script as it materially survives, and any interpretation belongs in separate, clearly labelled layers built above it.
 
-The pen glyphs are also one step removed from the evidence, because drawing a character means deciding what counts as a stroke. The photographs therefore remain the primary evidence against which every glyph should be judged, while the glyphs themselves serve for display, comparison, teaching, and typing. The 103 description-only glyphs are marked in the index and should be treated with the most care.
+The pen glyphs are also one step removed from the evidence, because drawing a character means deciding what counts as a stroke. The photographs therefore remain the primary evidence against which every glyph should be judged, while the glyphs themselves serve for display, comparison, teaching, and typing. The 88 description-only glyphs are marked in the index and should be treated with the most care.
 
-This release covers the full 396-unit sign catalogue. 293 glyphs were checked against photographs in CISI volumes 1 and 2; 103 had no clear photograph in the available volumes and were drawn from the catalogue description alone, marked in the index. CISI volume 3 is print-only, so replacing those 103 with photograph-checked drawings is the obvious next stage.
+This release covers the full 396-unit sign catalogue. 308 glyphs were checked against photographs: 293 in CISI volumes 1 and 2, plus 15 found in a later photo hunt (including one Marshall 1931 plate, one web tablet photograph, and three mirrored faces); 88 had no clear photograph in the available volumes and were drawn from the catalogue description alone, marked in the index. CISI volume 3 is print-only, so replacing those 88 with photograph-checked drawings is the obvious next stage.
 
 </details>
 
