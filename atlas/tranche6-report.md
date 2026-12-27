@@ -84,3 +84,17 @@ count the same occurrence under each parent sign.
 - P088 -> M165, M166 (1 baseline occurrence, Desalpur tag)
 - P118 -> M362, M363, M364 (11 occurrences; also Wells W777/W778/W782)
 - P152 -> M093, M094 (0 baseline occurrences, catalogue-only)
+
+## Guardrails checked (2026-12-28)
+
+- Ledger correction: mapped 49 is not all VERIFIED_MATCH.
+  30 VERIFIED_MATCH + 19 CONFLICT_HOLD (16 mismatches, 3 uncertain);
+  with P319/P328 that is 21 CONFLICT_HOLD in total.
+- Count-once enforcement tested: frequency counts deduplicate by
+  inscription + P unit. P118 = 11 distinct inscriptions (a naive
+  expanded join over M362-M364 would report 33, a 3x inflation);
+  P088 = 1 (naive join 2); P152 = 0.
+- P090 anchor check: baseline rows are real and in range —
+  M-2065 pottery graffito, text `+956+`; M-2000 pottery,
+  `+790-005-956+`; Karanpura pottery, `]411-956[`, no CISI number.
+  No out-of-range legacy ID; the 1977-scope note stands.
