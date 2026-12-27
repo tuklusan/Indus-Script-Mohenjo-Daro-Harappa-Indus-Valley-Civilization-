@@ -21,8 +21,8 @@ P037,U+E012,pilot M-1 to M-199,person with triangular zigzag pincer to right
 P038,U+E013,pilot M-1 to M-199,person connected to diamond on right; fixed after audit
 P040,U+E014,pilot M-1 to M-199,person with U to right
 P041,U+E015,pilot M-1 to M-199,"person with U, inserted vertical stroke and dot at its bottom"
-P043,U+E016,pilot M-1 to M-199,"deer facing right, antler, four legs, raised tail"
-P044,U+E017,pilot M-1 to M-199,"deer facing left, antler, four legs, raised tail"
+P043,U+E016,pilot M-1 to M-199,"deer facing right, antler, four legs, raised tail; fixed: four evenly spaced vertical legs, all from belly to same foot line"
+P044,U+E017,pilot M-1 to M-199,"deer facing left, antler, four legs, raised tail; fixed: four evenly spaced vertical legs, all from belly to same foot line"
 P047,U+E018,pilot M-1 to M-199,"vertical line, caret hat, rounded hatched decoration at middle"
 P048,U+E019,pilot M-1 to M-199,"fish with caret hat, diagonal hatching throughout"
 P050,U+E01A,pilot M-1 to M-199,"simple fish, pointed body with crossing diagonals, no decoration"
@@ -95,7 +95,7 @@ P194,U+E05C,pilot M-1 to M-199,Sitting person as P193 with four small tangent li
 P195,U+E05D,pilot M-1 to M-199,Tall caret in outline (outer+inner caret) with hatching throughout. UNCERTAIN: hatch count.
 P197,U+E05E,pilot M-1 to M-199,Tall outline caret with diamond inscribed at the point.
 P201,U+E05F,pilot M-1 to M-199,"Vertical stroke, small slightly downward horizontal at left middle."
-P202,U+E060,pilot M-1 to M-199,"tall vertical with triangular wing to right at middle, three small ticks inside wing"
+P202,U+E060,pilot M-1 to M-199,"tall vertical with triangular wing to right at middle, three small ticks inside wing; fixed: three ticks clearly inside wing, separated from tip"
 P204,U+E061,pilot M-1 to M-199,"Reversed lambda: long stem slanting down-left, leg branching right-down, slight gap at join. UNCERTAIN: leg connection in crop."
 P205,U+E062,pilot M-1 to M-199,"Prismed rays: 3 top rays slanting inward, 4 bottom rays opposite slant, more below. UNCERTAIN: exact ray counts vary by exemplar."
 P206,U+E063,pilot M-1 to M-199,"Prismed lines with dot decoration above and up/down caret at top right. UNCERTAIN: decoration form (dot vs jar) and pincers in exemplar.; fixed v3 audit: 4 bottom rays vs 3 top, more rays on bottom like P205; fixed: 3 top / 4 bottom rays widely separated, count reads at specimen size"
@@ -250,7 +250,7 @@ P079,U+E0F7,tranche3 verified exemplar,two stacked leaves
 P080,U+E0F8,tranche3 verified exemplar,"two stacked leaves connected on left by horizontal stroke to tall vertical, as exemplar"
 P093,U+E0F9,tranche3 verified exemplar,"two pitchforks facing each other vertically, tines meeting at centre; UNCERTAIN tine count (4 each, as P092), exemplar crop unclear"
 P097,U+E0FA,tranche3 verified exemplar,"pitchfork with two stacked heads (three tines each) inside rectangular box, small tooth off right edge; UNCERTAIN: tine count and tooth presence in crop"
-P100,U+E0FB,tranche3 verified exemplar,"wheat shaft: vertical stroke with upward diagonal strokes on both sides along its length, tapering toward top"
+P100,U+E0FB,tranche3 verified exemplar,"wheat shaft: vertical stroke with upward-pointing diagonal strokes on both sides going the full length of the shaft, like P101 but full-length; fixed: seven evenly spaced pairs bottom to top"
 P104,U+E0FC,tranche3 verified exemplar,"plant curving left, small leaf at top, larger leaves either side of stem at middle, bracketed by two inward-tapered vertical lines; UNCERTAIN: crop dark, leaf shapes approximate"
 P106,U+E0FD,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: flowering plant centre (stem, paired leaves, round flower head), tree branch on left, sapling on right; arrangement and forms of branch/sapling/flower ambiguous"
 P129,U+E0FE,tranche3 verified exemplar,"nine short vertical strokes, five over four"
@@ -259,7 +259,7 @@ P141,U+E100,tranche3 verified exemplar,"three rows of small slanted vertical str
 P143,U+E101,tranche3 verified exemplar,"four small vertical strokes above four above four, bracketed by right parentheses; fixed v3 audit: left bracket redrawn as clear right parenthesis, both sides )"
 P149,U+E102,tranche3 verified exemplar,three adjacent full-height vertical strokes with caret hat
 P155,U+E103,tranche3 verified exemplar,"wavy vertical line caged by short double vertical strokes on both sides, top and bottom; UNCERTAIN: cage stroke completeness in crop"
-P161,U+E104,tranche3 verified exemplar,"right parenthesis with small leaf at middle pointing left, diagonal stroke crossing top part of paren"
+P161,U+E104,tranche3 verified exemplar,"right parenthesis with small leaf at middle pointing left, diagonal stroke crossing top part of paren; fixed: leaf tip points left"
 P163,U+E105,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: left parenthesis
 P164,U+E106,tranche3 verified exemplar,"left parenthesis curving left, small inward tooth near top pointing right-down"
 P183,U+E107,tranche3 verified exemplar,"U-shaped bow with central arrow pointing down, caged by pairs of small vertical strokes each side; cage placement uncertain"
@@ -285,3 +285,113 @@ P388,U+E11A,"description only, no verified exemplar","DESCRIPTION-ONLY source-li
 P389,U+E11B,tranche3 verified exemplar,diamond with five lines from its top outward in a sunburst; ray count approximate from exemplar
 P391,U+E11C,tranche3 verified exemplar,"diamond with small diamond at top inside, diagonal decoration off its bottom, caged by four small vertical strokes (two each side); possible smaller right diamond omitted, cage arrangement uncertain"
 P396,U+E11D,tranche3 verified exemplar,"square with small square inside top-left vertex, nine slanted vertical strokes in 3x3 pattern inside; drawn in true orientation (exemplar crop rotated)"
+P008,U+E11E,tranche4 verified exemplar,"person with two small triangular flags on poles for a head, arms down-out, splayed legs; flag shape simplified from crop"
+P024,U+E11F,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person at left with a large animal leg at right, hoof at bottom; side/placement of leg, hatching (none drawn), and hoof form uncertain"
+P027,U+E120,tranche4 verified exemplar,"person holding tilted pitchfork at top right with four tines pointing up-right, small vertical stroke between feet"
+P028,U+E121,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person with one tined antenna rising from the head, three tine branches drawn; tine count, antenna form and arm pose uncertain"
+P029,U+E122,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person with two tined antennae from the head leaning to the upper right, two tine branches on each drawn; tine counts, antenna form/placement and arm pose uncertain"
+P036,U+E123,tranche4 verified exemplar,"person between two bows, one each side, each with string and a diagonal arrow pointing up-outward; bow/arrow detail simplified from crop"
+P042,U+E124,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: person at left with a cat's paw at right drawn as a palm with four fingers and a thumb stroke; paw form, finger count and placement uncertain"
+P046,U+E125,tranche4 verified exemplar,"cow's leg with five horizontal hatching strokes, bracketed by two angled vertical lines leaning the same way; hatch count from crop approximate"
+P068,U+E126,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: duck in profile inside a circular pond, head and beak at left, tail raised at right, wing line and water wiggle; facing direction and duck/pond detail uncertain"
+P087,U+E127,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: simple tree with five branches at the top, caged in four pairs of small vertical strokes (an upper and a lower pair on each side, eight strokes total); cage arrangement and branch count uncertain"
+P090,U+E128,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: tall vertical stroke with an M-shaped diagonal wiggle through its middle; wiggle orientation, width and height uncertain"
+P102,U+E129,tranche4 verified exemplar,"curved wheat shaft between two long vertical strokes, five pairs of upward diagonal strokes on both sides along the shaft; pair count from crop approximate"
+P107,U+E12A,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: sapling on left (stem, paired leaves, round bud), garlic in centre (vertical through circle with dot, as P108), tree branch on right (diagonal branch with twigs, as P106 mirrored); whether a separate flowering-plant stem is also present, and exact sapling/branch forms, ambiguous; fixed: centre dot as small circle on vertical, like P108"
+P109,U+E12B,tranche4 verified exemplar,"leaf with small vertical centre decoration next to garlic motif (vertical through circle with dot), caged by four small vertical strokes (two stacked each side), per verified crop; fixed: centre dot as small circle on vertical, like P108"
+P130,U+E12C,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: ten short vertical strokes in a row; arrangement (single row assumed) and stroke length ambiguous
+P140,U+E12D,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: two stacked small vertical strokes; exact length/gap ambiguous
+P176,U+E12E,tranche4 verified exemplar,"right parenthesis drawn in outline (double arc, capped top and bottom) with horizontal hatching throughout, per verified crop; hatch count approximate"
+P179,U+E12F,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: right-facing bow (vertical with right parenthesis fully attached on right, as P178) with three small perpendiculars coming off the top arc; count, direction and placement of perpendiculars ambiguous"
+P191,U+E130,tranche4 verified exemplar,"wave motif: W with extra stroke down-left from the left tip, per verified crop"
+P192,U+E131,tranche4 verified exemplar,"two vertically stacked wave motifs (each a W with extra stroke down-left from left tip), per verified crop"
+P198,U+E132,tranche4 verified exemplar,"tall lambda drawn in outline (outer and inner inverted-V) with horizontal connector and diamond inscribed at the connector, left of centre, per verified crop"
+P199,U+E133,tranche4 verified exemplar,"three tall vertical strokes (crop shows three) with small box off the right centre of the second stroke, per verified crop"
+P213,U+E134,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: horizontally striped isosceles triangle with serifed T on top capped by table motif; stripe count, T serif form and table form ambiguous, striping not legible in source crop"
+P233,U+E135,tranche4 verified exemplar,"pincer motif of two vertically stacked leaves intersecting at the middle, caged by four small vertical strokes (two stacked each side), per verified crop; leaf outline simplified from interlaced crop; fixed: cage strokes brought in close to leaves, two stacked each side"
+P235,U+E136,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: pincer (opposed triangles) with rake coming from lower left, long diagonal with four short perpendicular teeth on one side; pincer missing a tooth, drawn as gap in lower half of right base (as P236 rake convention)"
+P242,U+E137,tranche4 verified exemplar,X with two vertical strokes inside each of the four angles (eight small verticals in all)
+P259,U+E138,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: central box with orthogonal lines coming off in pinwheel manner, one bent arm from each face, all turning the same rotational way"
+P266,U+E139,tranche4 verified exemplar,"tall rectangle, full-height vertical divider inside, horizontal bar across left area, small U in right area"
+P267,U+E13A,tranche4 verified exemplar,"tall rectangle, box affixed to left interior at middle height, horizontal crossbar across the inner box"
+P278,U+E13B,tranche4 verified exemplar,"square at bottom, vertical bar off top middle, pincer interior as two leaves side by side meeting at centre"
+P286,U+E13C,tranche4 verified exemplar,"open-bottom trapezoid with table hat above, bird-foot (stem with three toes) in bottom"
+P292,U+E13D,tranche4 verified exemplar,"tall table, small forked decoration on top centre"
+P298,U+E13E,tranche4 verified exemplar,H whose crossbar is a band divided into four small boxes
+P302,U+E13F,tranche4 verified exemplar,"two verticals from top left and right, central box formed between them by two horizontal bars, bottom horizontal extension at foot of right vertical extending left"
+P314,U+E140,tranche4 verified exemplar,"U with caret hat above, three small strokes off the bottom (diagonal, centre vertical, diagonal)"
+P330,U+E141,tranche4 verified exemplar,"classic jar, outward horizontal handles at top of each arm, double-headed pitchfork inside top (three tines over four) attached by stem to lattice wagon wheel at bottom"
+P331,U+E142,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: U with outward jar handle at top of left arm, trifurcated tree at top of right arm; 'handles' plural ambiguous, one left handle drawn"
+P333,U+E143,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: U with trifurcated trees for handles, very low X connecting the U legs near the bottom; exact X height ambiguous"
+P336,U+E144,tranche4 verified exemplar,"U with trifurcated tree tops on both arms, small check-mark on right side; neighbour strokes at right of crop excluded"
+P338,U+E145,"description only, no verified exemplar",DESCRIPTION-ONLY source-limited: pointed upside-down U with five small vertical strokes inside; stroke length/height inside ambiguous
+P345,U+E146,tranche4 verified exemplar,"headphones: pointed upside-down U with small circle at each lower end, tall Y inscribed inside with fork arms reaching toward arch and stem down centre"
+P354,U+E147,tranche4 verified exemplar,three stacked leaves caged by two tall vertical strokes
+P356,U+E148,tranche4 verified exemplar,"simple leaf with small tree on right-hand side, trunk rising inside right edge to three branches at top"
+P361,U+E149,tranche4 verified exemplar,tall diamond with diagonal line crossing lower right edge
+P362,U+E14A,"description only, no verified exemplar","DESCRIPTION-ONLY source-limited: diamond with small triangular flag coming from bottom on a short pole; flag direction/form ambiguous, drawn flying right"
+P367,U+E14B,tranche4 verified exemplar,"leaf with small vertical stroke inside centre, small tooth coming off top right"
+P383,U+E14C,tranche4 verified exemplar,"diamond with four small diamonds at its vertices (inside), caged by four small vertical strokes at the corners"
+P392,U+E14D,tranche4 verified exemplar,"diamond with small diamond in top vertex, bird-foot/tree coming off top left edge with three branches"
+P002,U+E14E,"description only, no verified exemplar","DESCRIPTION-ONLY: person carrying two burdens (as P001: yoke, two long hanging burdens, arms, splayed legs), small vertical stroke between legs; burden shape/ropes not settled by description"
+P005,U+E14F,"description only, no verified exemplar","DESCRIPTION-ONLY: person carrying two burdens with jar-handles head (as P004), pitchfork off right shoulder (short stem, bar, three tines up); pitchfork side and tine count not settled by description"
+P017,U+E150,"description only, no verified exemplar","DESCRIPTION-ONLY: person with two arms and two legs (head tick, trunk, splayed arms/legs) standing on a long horizontal stroke, feet on the line"
+P018,U+E151,"description only, no verified exemplar","DESCRIPTION-ONLY: person with two arms and two legs standing on a long horizontal stroke (as P017), bracketed by tall vertical strokes either side spanning full height"
+P025,U+E152,"description only, no verified exemplar","DESCRIPTION-ONLY: person at left holding a tree at right, right arm reaching to trunk; tree with five branches at top (as P086 form); branch count not settled by description"
+P049,U+E153,"description only, no verified exemplar",DESCRIPTION-ONLY: fish with no arms and no other decoration - plain pointed vertical fish outline only (P050 form without its crossing diagonals)
+P072,U+E154,"description only, no verified exemplar","DESCRIPTION-ONLY: leftward-pointing bird (as P071: beak left, wing, two legs) with rooster tail - three curved arcs sweeping up and out at right instead of P071 straight tail; tail arc count not settled"
+P081,U+E155,"description only, no verified exemplar","DESCRIPTION-ONLY: serif'd three-sided hat (top and two sides, open below, serif ticks at feet of sides) over two small dots connected by a diagonal line; fixed: dots drawn as small circles at diagonal ends so they read; serif placement and diagonal direction not settled"
+P088,U+E156,"description only, no verified exemplar","DESCRIPTION-ONLY: simple tree with five branches at top (as P086), pitchfork head at bottom (bar with three tines down); description allows pitchfork at either top or bottom - bottom variant drawn, branch/tine counts not settled"
+P101,U+E157,"description only, no verified exemplar","DESCRIPTION-ONLY: wheat shaft, vertical stroke with upward-pointing diagonal strokes on both sides but leaves only at the top - three diagonal pairs in upper section, bare shaft below (contrast P100 full-length); pair count not settled"
+P105,U+E158,"description only, no verified exemplar","DESCRIPTION-ONLY: plant curving left (as P103), small leaf at top, larger leaf at middle forming two leaves either side of stem, standing on top of a horizontal pedestal, stem foot on pedestal line"
+P113,U+E159,"description only, no verified exemplar","DESCRIPTION-ONLY: upside-down heart outline (point top, lobes below, hollow) with vertical stroke decoration inside, clear of outline, and vertical stroke from bottom centre, on top of three horizontally adjacent triangles; fixed: heart is outline not solid, interior decoration visible; interior span and bottom stem ambiguous in description"
+P119,U+E15A,"description only, no verified exemplar","DESCRIPTION-ONLY: two top-aligned small vertical strokes (prefer P122); drawn shorter than P122 half-height verticals and aligned to glyph top, exact length ambiguous"
+P131,U+E15B,"description only, no verified exemplar","DESCRIPTION-ONLY: one tiny caret; 1 caret(s) drawn, same tiny size, group centred"
+P132,U+E15C,"description only, no verified exemplar","DESCRIPTION-ONLY: two tiny stacked carets; 2 caret(s) drawn, same tiny size, group centred"
+P133,U+E15D,"description only, no verified exemplar","DESCRIPTION-ONLY: three tiny stacked carets; 3 caret(s) drawn, same tiny size, group centred"
+P134,U+E15E,"description only, no verified exemplar","DESCRIPTION-ONLY: four tiny stacked carets; 4 caret(s) drawn, same tiny size, group centred"
+P135,U+E15F,"description only, no verified exemplar","DESCRIPTION-ONLY: many tiny stacked carets; fixed: six small stacked carets, separated so count reads; count drawn as 6 for 'many'"
+P138,U+E160,"description only, no verified exemplar",DESCRIPTION-ONLY: caret above a small vertical stroke; caret and stroke sizes/gap ambiguous
+P146,U+E161,"description only, no verified exemplar","DESCRIPTION-ONLY: two adjacent full-height vertical strokes in centre, surrounded on either side by a vertical bar over another vertical bar (6 strokes); side-bar lengths and gap ambiguous"
+P152,U+E162,"description only, no verified exemplar","DESCRIPTION-ONLY: three adjacent full-height vertical strokes, third angled away slightly (bottom further right); second drawn vertical, its angle ambiguous in description"
+P153,U+E163,"description only, no verified exemplar","DESCRIPTION-ONLY: three adjacent full-height vertical strokes, first angled away slightly (top leaning away from the others); angle/direction ambiguous"
+P157,U+E164,"description only, no verified exemplar","DESCRIPTION-ONLY: right parenthesis with small diagonal stroke through it; drawn through middle (line_location unknown), diagonal angle/length ambiguous"
+P158,U+E165,"description only, no verified exemplar","DESCRIPTION-ONLY: right parenthesis with small tooth on it facing right; drawn at middle (line_location unknown), tooth form ambiguous"
+P159,U+E166,"description only, no verified exemplar","DESCRIPTION-ONLY: right parenthesis with small inward strokes on top (two, pointing in/down-left) and a tooth outward on top; counts/angles ambiguous"
+P167,U+E167,"description only, no verified exemplar","DESCRIPTION-ONLY: left parenthesis, small semicircle against very middle, diagonal past paren from bottom of semicircle, T-bar diagonally against top of parenthesis; T-bar form/angle ambiguous"
+P168,U+E168,"description only, no verified exemplar","DESCRIPTION-ONLY: left parenthesis, small semicircle against very middle, diagonal from bottom of semicircle, caret over all; caret span/height ambiguous"
+P169,U+E169,"description only, no verified exemplar","DESCRIPTION-ONLY: left parenthesis, small semicircle against very middle, diagonal from bottom of semicircle, caret over all, some damage (damage not drawn, same form as P168); caret span/height ambiguous"
+P171,U+E16A,"description only, no verified exemplar","DESCRIPTION-ONLY: left parenthesis, two perpendiculars coming away from top and bottom (drawn rightward), caged by four small vertical strokes; perpendicular direction/length and cage placement ambiguous"
+P187,U+E16B,"description only, no verified exemplar","DESCRIPTION-ONLY: A with right leg only partially formed (ends above baseline), caged by pairs of small vertical strokes; extent of partial leg and cage placement ambiguous"
+P203,U+E16C,"description only, no verified exemplar","DESCRIPTION-ONLY: upside down Y motif (stem up, fork down); proportions ambiguous"
+P212,U+E16D,"description only, no verified exemplar","DESCRIPTION-ONLY: horizontally striped isosceles triangle, serifed T on top (stem to apex, end serifs), caged by four small vertical strokes; stripe count and T/triangle junction ambiguous"
+P214,U+E16E,"description only, no verified exemplar",DESCRIPTION-ONLY: two adjacent carets side by side
+P218,U+E16F,"description only, no verified exemplar","DESCRIPTION-ONLY: five-pointed star, lines completely connecting point to point (single pentagram stroke)"
+P219,U+E170,"description only, no verified exemplar",DESCRIPTION-ONLY: K with vertical line connecting the bottom point (drawn up to top arm end) and top right arm as a (tilted) rectangle; rectangle orientation and vertical extent ambiguous
+P236,U+E171,"description only, no verified exemplar","DESCRIPTION-ONLY: pincer (opposed triangles) with rake coming from lower left: long diagonal stroke with short perpendicular teeth on one side; rake attachment point, tooth side/count ambiguous"
+P239,U+E172,"description only, no verified exemplar",DESCRIPTION-ONLY: X where each arm is decorated with wheat sheaves (drawn as three pairs of grain barbs per arm pointing toward the tip); sheaf count/form ambiguous
+P241,U+E173,"description only, no verified exemplar",DESCRIPTION-ONLY: plain X inside a cage of four small vertical strokes
+P244,U+E174,"description only, no verified exemplar",DESCRIPTION-ONLY: X with a caret hat above
+P248,U+E175,"description only, no verified exemplar","DESCRIPTION-ONLY: X with vertical lines connected to each arm forming two fat arrows pointed toward each other (left/right verticals closing bowtie triangles), all under a table hat"
+P250,U+E176,"description only, no verified exemplar",DESCRIPTION-ONLY: vertical stroke with a smallish X centered on the top (stem from X centre down)
+P252,U+E177,"description only, no verified exemplar","DESCRIPTION-ONLY: full-height vertical stroke with a smallish X near the top, X centred on the vertical; X size/height ambiguous"
+P261,U+E178,"description only, no verified exemplar","DESCRIPTION-ONLY: box with inward-facing triangles on each corner, filled with small U's and X's (three of each drawn in two rows); triangle form and U/X count/arrangement ambiguous"
+P263,U+E179,"description only, no verified exemplar",DESCRIPTION-ONLY: tall undecorated rectangle connected to a tall vertical stroke on the left by a short diagonal; diagonal height/slope ambiguous
+P273,U+E17A,"description only, no verified exemplar",DESCRIPTION-ONLY: wide rectangle with an X from corner to corner; aspect ratio ambiguous
+P279,U+E17B,"description only, no verified exemplar","DESCRIPTION-ONLY: square at bottom, vertical bar off its top middle, two diagonals from the bottom of the vertical bar fanning up-outward; diagonal length/angle ambiguous"
+P287,U+E17C,"description only, no verified exemplar","DESCRIPTION-ONLY: trapezoid with no bottom line (wider at top, as P285), bird-foot in bottom, two small vertical strokes on top; taper direction and tick positions ambiguous"
+P291,U+E17D,"description only, no verified exemplar","DESCRIPTION-ONLY: tall table (as P290) with hatched enclosed underside top and small box on top; left paren attached to left side crossing the table top, small semicircle at paren centre, diagonal from semicircle continuing down-left through the paren; paren attachment, semicircle side and diagonal direction ambiguous"
+P297,U+E17E,"description only, no verified exemplar","DESCRIPTION-ONLY: ladder motif, two nearby verticals with horizontal rungs across the middle along their length; rung count not settled, six drawn"
+P299,U+E17F,"description only, no verified exemplar","DESCRIPTION-ONLY: two H's sharing one vertical (three verticals), crossbars made of multiple small boxes; box count not settled, three boxes per side drawn"
+P315,U+E180,"description only, no verified exemplar","DESCRIPTION-ONLY: large V with a tall vertical coming from the vertex, making a large bird foot; proportions ambiguous"
+P334,U+E181,"description only, no verified exemplar","DESCRIPTION-ONLY: U with trifurcated tree handles at both top ends, very low caret inside with small diamond at its tip; caret/diamond placement ambiguous"
+P340,U+E182,"description only, no verified exemplar",DESCRIPTION-ONLY: upside-down U (arch) with small H inside
+P348,U+E183,"description only, no verified exemplar","DESCRIPTION-ONLY: two leaves horizontally adjacent joined by small horizontal line, caged by two inward-sloping (tops leaning in) vertical lines; slope direction ambiguous"
+P357,U+E184,"description only, no verified exemplar","DESCRIPTION-ONLY: simple leaf, two small inverted carets (V shapes) off the right, diagonal on left with orthogonal upward strokes; exact attachment/angles ambiguous"
+P363,U+E185,"description only, no verified exemplar",DESCRIPTION-ONLY: diamond with two horizontally adjacent boxes on a short vertical stick inside near the bottom
+P370,U+E186,"description only, no verified exemplar","DESCRIPTION-ONLY: leaf with small square hatched (2x3 grid variant chosen) decoration inside, small tooth off top right; hatch variant ambiguous"
+P373,U+E187,"description only, no verified exemplar",DESCRIPTION-ONLY: leaf with tooth off top-right and tooth off bottom-left
+P374,U+E188,"description only, no verified exemplar","DESCRIPTION-ONLY: leaf with stretched (elongated, slightly leaning) diamond overlapping it from top right down to the bottom; 'top bottom' wording ambiguous"
+P387,U+E189,"description only, no verified exemplar","DESCRIPTION-ONLY: diamond with small diamond attached to its top vertex, two orthogonal strokes crossing through the bottom-left edge"
+P394,U+E18A,"description only, no verified exemplar","DESCRIPTION-ONLY: diamond with small diamond in top vertex, jar handles (style variant chosen over trees) coming from top vertex, one on each side"
+P395,U+E18B,"description only, no verified exemplar","DESCRIPTION-ONLY: diamond with small diamond in top vertex, rakes (3 teeth each, count ambiguous) coming from top vertex, one on each side"
