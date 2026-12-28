@@ -98,3 +98,15 @@ count the same occurrence under each parent sign.
   M-2065 pottery graffito, text `+956+`; M-2000 pottery,
   `+790-005-956+`; Karanpura pottery, `]411-956[`, no CISI number.
   No out-of-range legacy ID; the 1977-scope note stands.
+
+## Hold sub-status (2026-12-28)
+
+CONFLICT_HOLD split in the reconciliation table so redrawn glyphs
+are not re-queued: HOLD_PENDING_PHOTO_REDRAWN (12, v6 redrawn,
+awaiting photograph) and HOLD_PENDING_PHOTO_TEXT_CONFLICT (9:
+5 kept mismatches, 2 kept uncertain, P319, P328 — catalogue
+description backs our drawing over Mahadevan's, or near-match).
+Wells numbers exist for P317/P388/P130 but no Wells drawings are
+available here to settle shape; P171/P248 have no Wells number.
+P118 and P394 redraws were verified enlarged in the v6 visual
+audits (successive rounds, 0 defects).
