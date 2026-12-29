@@ -1,6 +1,6 @@
-# Indus Script Font (TTF) — Mohenjo-daro, Harappa and the Indus Valley Civilisation
+# Indus Script Font (TTF + WOFF2) — Mohenjo-daro, Harappa and the Indus Valley Civilisation
 
-**Download the Indus script font: [Regular](font/IndusScript-Regular.ttf) · [Bold](font/IndusScript-Bold.ttf) · [Italic](font/IndusScript-Italic.ttf) · [Bold Italic](font/IndusScript-BoldItalic.ttf)**
+**Download the Indus script font: [Regular](font/IndusScript-Regular.ttf) · [Bold](font/IndusScript-Bold.ttf) · [Italic](font/IndusScript-Italic.ttf) · [Bold Italic](font/IndusScript-BoldItalic.ttf)** — TTF for desktop, [WOFF2](font/) for websites.
 
 This TrueType font (TTF) holds 396 glyphs, including a placeholder for damaged or lost signs, from the undeciphered Indus script, in Regular, Bold, Italic, and Bold Italic, so anyone can type Harappan inscriptions on a normal computer. Each glyph is drawn as a human would write it with a modern fine black pen. The glyphs run from U+E000 to U+E18B in the Unicode Private Use Area, with the first 182 in sign-unit order and the added signs after them.
 
@@ -20,7 +20,7 @@ This repo publishes the undeciphered Harappan script as a working typeface, with
 
 ## Download the Indus script font and Harappan glyphs
 
-- **[`font/`](font/)** — the Indus script font: four TrueType styles (Regular, Bold, Italic, Bold Italic), 396 glyphs each, for Windows, macOS, and Linux. [`font/IndusScript.ttf`](font/IndusScript.ttf) is the Regular style.
+- **[`font/`](font/)** — the Indus script font: four styles (Regular, Bold, Italic, Bold Italic), 396 glyphs each: TTF for Windows, macOS, and Linux, WOFF2 for websites. [`font/IndusScript.ttf`](font/IndusScript.ttf) is the Regular style.
 - **[`font/font-index.csv`](font/font-index.csv)** — the map from each codepoint to its sign unit and source, with the 88 description-only glyphs marked.
 - **[`glyphs/`](glyphs/)** — 396 pen-drawn SVG glyphs, one file per sign unit, for print, web, and research use. Index: [`glyphs-index.csv`](glyphs-index.csv).
 - **[`svg/`](svg/)** — 182 black-and-white silhouette SVGs from the first pilot range, M-1 to M-199. Index: [`svg-index.csv`](svg-index.csv).
@@ -30,7 +30,7 @@ This repo publishes the undeciphered Harappan script as a working typeface, with
 <details>
 <summary><strong>How to install and use the Indus font</strong></summary>
 
-Download the four style files in [`font/`](font/) and install them as you would any other font; the family name is "Indus Script", with Regular, Bold, Italic, and Bold Italic styles. Each sign has its own codepoint, from P000 at U+E000 to P393 at U+E0B5 for the first range, then the added signs to U+E18B. The full map is in [`font/font-index.csv`](font/font-index.csv).
+Download the four TTF style files in [`font/`](font/) and install them as you would any other font; for a website, use the matching `.woff2` files with CSS `@font-face`. the family name is "Indus Script", with Regular, Bold, Italic, and Bold Italic styles. Each sign has its own codepoint, from P000 at U+E000 to P393 at U+E0B5 for the first range, then the added signs to U+E18B. The full map is in [`font/font-index.csv`](font/font-index.csv).
 
 These codepoints sit in the Unicode Private Use Area, which is reserved for characters that have not yet received official encoding. The Indus script has no official Unicode block, so these codepoints are labels rather than sounds, chosen for stability rather than for any supposed pronunciation. They let you type, search, cite, compare, and share inscriptions in digital form, without pretending that the language behind them has been read.
 
@@ -85,4 +85,4 @@ This release covers the full 396-unit sign catalogue. 308 glyphs were checked ag
 
 Indus script font, Indus font, Harappan font, Indus script TTF, TrueType font, typeface, Unicode font, ancient script font, download Indus font, Indus script, Harappan script, Indus Valley Civilisation, Indus Valley Civilization, Mohenjo-daro, Harappa, undeciphered script, ancient writing systems, Bronze Age South Asia, Indus seals, glyph atlas, SVG sign list, CISI, Mahadevan, Parpola, epigraphy, archaeology, digital humanities.
 
-**SANYALnet Labs** — Indus script font TTF download, glyph atlas, and SVG sign list for the undeciphered Harappan script of Mohenjo-daro and Harappa.
+**SANYALnet Labs** — Indus script font TTF and WOFF2 download, glyph atlas, and SVG sign list for the undeciphered Harappan script of Mohenjo-daro and Harappa.
