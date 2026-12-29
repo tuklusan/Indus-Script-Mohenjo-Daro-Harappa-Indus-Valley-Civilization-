@@ -55,3 +55,25 @@ right-to-left on seals, so "initial" here may be terminal in reading):
 A bilingual, a long inscription, or a claimed system that predicts
 sign sequences in held-out inscriptions better than the structural
 baseline. Until then: undeciphered, with a grammar sketch.
+
+## Round 2 — tests run
+
+- **Jar diversity:** 212 distinct signs follow jar, 91 precede it,
+  with preceding slot concentrated (comb 400 alone 247 times).
+  Consistent with a grammatical frame: [comb]-[jar]-[name/title…].
+  Jar rate is uniform across sites (Mohenjo-daro 10.8%, Harappa
+  10.9%, Lothal 10.6%, Dholavira 9.9%) — one system, not local codes.
+- **U + strokes frame:** sign 700 is followed by stroke signs
+  033/034/032 in 367 of 578 cases. A quantifier frame:
+  [U]-[number]. Stroke frequencies: 002:851, 032:588, 033:523,
+  003:259, 031:258, 001:213, 034:184, 035:37, 036:8. Two-stroke
+  signs dominate — if numerals, "2" is the commonest quantity, or
+  two strokes is a grammatical dual/plural, not a count.
+  385 inscriptions carry more than one stroke sign, so a strict
+  one-numeral-per-inscription rule fails.
+- **Fish frames:** 91 distinct signs before fish, 56 after;
+  commonest frame arrow-fish (67) and fish-415 (91). Behaves like
+  a name/title element inside frames, as predicted.
+- **Verdict so far:** grammar sketch survives its first tests;
+  numeral hypothesis weakened (dual/plural alternative live);
+  no sound values earned yet.
