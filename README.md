@@ -4,6 +4,8 @@
 
 This TrueType font (TTF) holds 396 glyphs, including a placeholder for damaged or lost signs, from the undeciphered Indus script, in Regular, Bold, Italic, and Bold Italic, so anyone can type Harappan inscriptions on a normal computer. Each glyph is drawn as a human would write it with a modern fine black pen. The glyphs run from U+E000 to U+E18B in the Unicode Private Use Area, with the first 182 in sign-unit order and the added signs after them.
 
+[A quiet demonstration of why the script is still called undeciphered](https://tuklusan.github.io/Indus-Script-Mohenjo-Daro-Harappa-Indus-Valley-Civilization-/) — one paragraph under each claimed decipherment.
+
 **SANYALnet Labs**
 
 > **How these glyphs were made:** Muse (Meta's personal AI agent, powered by Muse Spark 1.3 from the Muse model family) processed existing archival photographs to create these glyphs. The photographs are mostly the seal impressions in volumes 1 and 2 of the *Corpus of Indus Seals and Inscriptions* (CISI), the standard published record of these objects, plus 15 found in a later photo hunt.
