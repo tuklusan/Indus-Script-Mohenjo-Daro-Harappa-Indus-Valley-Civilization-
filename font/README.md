@@ -9,3 +9,6 @@ Four TrueType styles — `IndusScript-Regular.ttf`, `IndusScript-Bold.ttf`, `Ind
 - Family name "Indus Script"; made by SANYALnet Labs, which holds the copyright.
 - No sounds or meanings are claimed; codepoints are labels only, as the script is undeciphered.
 - Audited before release: successive independent audits found no defects (codepoint map, glyph order, drawings checked against descriptions, names, spacing, and all four styles).
+
+
+Licence: the TTF and WOFF2 font files in this folder are under the [SIL Open Font License 1.1](OFL.txt), Copyright (c) 2026 SANYALnet Labs, Reserved Font Name "Indus Script". Credit SANYALnet Labs. The ancient Indus signs themselves are not claimed.

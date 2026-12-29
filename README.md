@@ -85,4 +85,6 @@ This release covers the full 396-unit sign catalogue. 308 glyphs were checked ag
 
 Indus script font, Indus font, Harappan font, Indus script TTF, TrueType font, typeface, Unicode font, ancient script font, download Indus font, Indus script, Harappan script, Indus Valley Civilisation, Indus Valley Civilization, Mohenjo-daro, Harappa, undeciphered script, ancient writing systems, Bronze Age South Asia, Indus seals, glyph atlas, SVG sign list, CISI, Mahadevan, Parpola, epigraphy, archaeology, digital humanities.
 
+Font files (TTF and WOFF2 only) are under the [SIL Open Font License 1.1](font/OFL.txt), Reserved Font Name "Indus Script". The ancient signs themselves are not claimed.
+
 **SANYALnet Labs** — Indus script font TTF and WOFF2 download, glyph atlas, and SVG sign list for the undeciphered Harappan script of Mohenjo-daro and Harappa.
