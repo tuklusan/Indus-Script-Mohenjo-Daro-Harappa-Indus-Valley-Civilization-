@@ -77,3 +77,21 @@ baseline. Until then: undeciphered, with a grammar sketch.
 - **Verdict so far:** grammar sketch survives its first tests;
   numeral hypothesis weakened (dual/plural alternative live);
   no sound values earned yet.
+
+## Round 3 — rebus candidates tested
+
+- **Astral fish test (Parpola):** if numeral+fish meant star names
+  (6 fish = Pleiades, 7 fish = Ursa Major), stroke signs should
+  cluster before fish with counts 6/7 prominent. Observed before
+  fish: 002:11, 032:7, 001:6, others 0-1; after fish: 032:69,
+  002:22, 003:20. No 6/7 cluster. Either numerals are written
+  differently, or astral readings are rare/special, not the
+  general explanation of fish compounds.
+- **Grammar sketch (current best):** frames [comb]-[jar]-[X…],
+  [U]-[strokes], [arrow]-[fish]-[415], final-biased wheel/diamond
+  signs as closing markers. Inscriptions read as name/title
+  strings with grammatical markers, not sentences.
+- **Indo-Aryan vs Dravidian:** neither earns sound values from
+  structure alone. The frame grammar is language-neutral; rebus
+  readings must predict compound distributions, and the first
+  such test (astral fish) does not confirm.
